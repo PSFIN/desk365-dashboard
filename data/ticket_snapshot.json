@@ -1,7 +1,28 @@
 {
-  "9752": {
-    "subject": "Guest Feedback \u2013 Unit Inspection & Replacement | Gulf & Bay Bayside - 1206 | Res #: 60345",
-    "assigned_to": "c.nutt@choosegulfcoast.com",
+  "9756": {
+    "subject": "zA Wave from it All | Toilet seat",
+    "assigned_to": "j.rushton@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-02 22:00:00",
+    "priority": 1
+  },
+  "9755": {
+    "subject": "Unit: Flip Flop Retreat | Guest Name: poon siu ping | Extension Request",
+    "assigned_to": "c.hernandez@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-01 18:00:00",
+    "priority": 20
+  },
+  "9754": {
+    "subject": "Bobb Randall (Randy) & Arlis | Unit: YCBR 02 - 1 Bed / 1 Bath | Res #: 58988 | Extension",
+    "assigned_to": "c.hernandez@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-02 22:00:00",
+    "priority": 1
+  },
+  "9753": {
+    "subject": "Moore Lonnie | Unit: Sunny South | Res #: 62057 | Cancellation Request",
+    "assigned_to": "c.hernandez@choosegulfcoast.com",
     "status": "Open",
     "due_date": "2026-12-02 22:00:00",
     "priority": 1
@@ -171,7 +192,7 @@
     "subject": "Assistance Needed: Retrieve & Shred Misdelivered Blank Checks at Marina Sunrise",
     "assigned_to": "j.messasierra@choosegulfcoast.com",
     "status": "Open",
-    "due_date": "2026-11-25 16:48:17",
+    "due_date": "2026-11-30 16:48:00",
     "priority": 1
   },
   "9694": {
@@ -281,9 +302,9 @@
   },
   "9583": {
     "subject": "4 Star Review Feedback | Res #: 43914 | Justin Kemp-Gee | Gulf & Bay 1389 | 10/24/2026 - 11/7/2026",
-    "assigned_to": "j.messasierra@choosegulfcoast.com",
+    "assigned_to": "j.delafuente@choosegulfcoast.com",
     "status": "Open",
-    "due_date": "2026-11-25 22:00:00",
+    "due_date": "2026-11-30 22:00:00",
     "priority": 1
   },
   "9579": {
@@ -344,7 +365,7 @@
   },
   "9451": {
     "subject": "A Shore Thing | Multiple issues",
-    "assigned_to": "j.messasierra@choosegulfcoast.com",
+    "assigned_to": "j.rushton@choosegulfcoast.com",
     "status": "Open",
     "due_date": "2026-11-28 23:00:00",
     "priority": 1
@@ -449,9 +470,9 @@
   },
   "9225": {
     "subject": "PCA - Sans Souci",
-    "assigned_to": "j.messasierra@choosegulfcoast.com",
+    "assigned_to": "j.rushton@choosegulfcoast.com",
     "status": "Open",
-    "due_date": "2026-11-13 16:49:00",
+    "due_date": "2026-12-05 16:49:00",
     "priority": 1
   },
   "9224": {
@@ -498,7 +519,7 @@
   },
   "9216": {
     "subject": "PCA - Beach Breeze",
-    "assigned_to": "j.messasierra@choosegulfcoast.com",
+    "assigned_to": "j.rushton@choosegulfcoast.com",
     "status": "Open",
     "due_date": "2026-11-18 16:42:00",
     "priority": 1
@@ -535,12 +556,12 @@
     "subject": "Longboat Dream - Info sheet",
     "assigned_to": "j.messasierra@choosegulfcoast.com",
     "status": "Open",
-    "due_date": "2026-11-28 16:47:00",
+    "due_date": "2026-11-30 16:47:00",
     "priority": 1
   },
   "9146": {
     "subject": "Longboat Oasis - Info sheet",
-    "assigned_to": "j.messasierra@choosegulfcoast.com",
+    "assigned_to": "j.rushton@choosegulfcoast.com",
     "status": "Open",
     "due_date": "2026-11-14 16:46:00",
     "priority": 1
@@ -717,7 +738,7 @@
     "subject": "Southern Comfort-PCA cleaning request",
     "assigned_to": "j.messasierra@choosegulfcoast.com",
     "status": "Open",
-    "due_date": "2026-11-29 19:18:00",
+    "due_date": "2027-01-02 19:18:00",
     "priority": 10
   },
   "8329": {
