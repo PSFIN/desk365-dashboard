@@ -1,5 +1,28 @@
 [
   {
+    "ts": "2026-11-28T17:53:14+00:00",
+    "ticket_number": 9752,
+    "subject": "Guest Feedback \u2013 Unit Inspection & Replacement | Gulf & Bay Bayside - 1206 | Res #: 60345",
+    "type": "created",
+    "detail": "Created \u2014 assigned to c.nutt@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-11-28T17:53:14+00:00",
+    "ticket_number": 9750,
+    "subject": "Unit: Waterfront Dreamin | Guest Name: Hirsch Jen And Matt | Res #: 52925 | POOL HEAT ON",
+    "type": "reassigned",
+    "detail": "Reassigned from s.soriafrausto@choosegulfcoast.com to j.messasierra@choosegulfcoast.com",
+    "from": "s.soriafrausto@choosegulfcoast.com",
+    "to": "j.messasierra@choosegulfcoast.com"
+  },
+  {
+    "ts": "2026-11-28T17:53:14+00:00",
+    "ticket_number": 9148,
+    "subject": "Lido Del Mare - Info sheet",
+    "type": "closed",
+    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
+  },
+  {
     "ts": "2026-11-28T09:39:47+00:00",
     "ticket_number": 9751,
     "subject": "Rising Tide| Potential guest booking.",
@@ -7817,32 +7840,5 @@
     "detail": "Due date changed from 2026-10-21 14:42:28 to 2026-10-30 14:42:00",
     "from": "2026-10-21 14:42:28",
     "to": "2026-10-30 14:42:00"
-  },
-  {
-    "ts": "2026-10-27T22:47:32+00:00",
-    "ticket_number": 9184,
-    "subject": "Kenney Patrick |   Res#: 60210 | Signal Inn - Unit 06 | Damaged Window Shade",
-    "type": "due_date_changed",
-    "detail": "Due date changed from 2026-10-21 22:00:00 to 2026-10-30 22:00:00",
-    "from": "2026-10-21 22:00:00",
-    "to": "2026-10-30 22:00:00"
-  },
-  {
-    "ts": "2026-10-27T22:47:32+00:00",
-    "ticket_number": 9076,
-    "subject": "Grill",
-    "type": "due_date_changed",
-    "detail": "Due date changed from 2026-10-27 14:52:00 to 2026-10-30 14:52:00",
-    "from": "2026-10-27 14:52:00",
-    "to": "2026-10-30 14:52:00"
-  },
-  {
-    "ts": "2026-10-27T22:47:32+00:00",
-    "ticket_number": 9076,
-    "subject": "Grill",
-    "type": "priority_changed",
-    "detail": "Priority changed from 5 to 1",
-    "from": 5,
-    "to": 1
   }
 ]

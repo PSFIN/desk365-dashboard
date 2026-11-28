@@ -1,4 +1,11 @@
 {
+  "9752": {
+    "subject": "Guest Feedback \u2013 Unit Inspection & Replacement | Gulf & Bay Bayside - 1206 | Res #: 60345",
+    "assigned_to": "c.nutt@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-02 22:00:00",
+    "priority": 1
+  },
   "9751": {
     "subject": "Rising Tide| Potential guest booking.",
     "assigned_to": "h.nomura@choosegulfcoast.com",
@@ -8,7 +15,7 @@
   },
   "9750": {
     "subject": "Unit: Waterfront Dreamin | Guest Name: Hirsch Jen And Matt | Res #: 52925 | POOL HEAT ON",
-    "assigned_to": "s.soriafrausto@choosegulfcoast.com",
+    "assigned_to": "j.messasierra@choosegulfcoast.com",
     "status": "Open",
     "due_date": "2026-12-02 22:00:00",
     "priority": 1
@@ -523,13 +530,6 @@
     "status": "Open",
     "due_date": "2026-11-18 19:02:00",
     "priority": 10
-  },
-  "9148": {
-    "subject": "Lido Del Mare - Info sheet",
-    "assigned_to": "j.messasierra@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-11-25 16:48:00",
-    "priority": 1
   },
   "9147": {
     "subject": "Longboat Dream - Info sheet",
