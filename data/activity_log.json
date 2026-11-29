@@ -1,5 +1,19 @@
 [
   {
+    "ts": "2026-11-29T03:51:32+00:00",
+    "ticket_number": 9758,
+    "subject": "Pier Pressure | Community Grill Inquiry",
+    "type": "created",
+    "detail": "Created \u2014 assigned to j.rushton@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-11-29T03:51:32+00:00",
+    "ticket_number": 9757,
+    "subject": "Chuck | Pier Pressure | Possible Lead",
+    "type": "created",
+    "detail": "Created \u2014 assigned to c.hernandez@choosegulfcoast.com, status Open"
+  },
+  {
     "ts": "2026-11-28T23:11:29+00:00",
     "ticket_number": 9756,
     "subject": "zA Wave from it All | Toilet seat",
@@ -7838,20 +7852,6 @@
     "ts": "2026-10-28T14:47:05+00:00",
     "ticket_number": 9430,
     "subject": "5 Star Review Feedback | Res #: 62625 | Griffith Michelle | Colony Inn C-49 | 10/22/2026 - 10/26/2026",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-10-28T14:47:05+00:00",
-    "ticket_number": 9324,
-    "subject": "Newsletter to owner / Municipal License and Registration Renewal Administration Fee",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-10-28T14:47:05+00:00",
-    "ticket_number": 9273,
-    "subject": "Vehicle wrap quotes",
     "type": "closed",
     "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
   }
