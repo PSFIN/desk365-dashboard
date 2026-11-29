@@ -1,5 +1,40 @@
 [
   {
+    "ts": "2026-11-29T21:03:53+00:00",
+    "ticket_number": 9762,
+    "subject": "Guest-Reported Issues | Carignan Anita | Lily Pad | 60313",
+    "type": "created",
+    "detail": "Created \u2014 assigned to j.banks@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-11-29T21:03:53+00:00",
+    "ticket_number": 9761,
+    "subject": "Palm garden excessive cleaning",
+    "type": "created",
+    "detail": "Created \u2014 assigned to s.soriafrausto@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-11-29T21:03:53+00:00",
+    "ticket_number": 9760,
+    "subject": "A Shore Thing | Owner ARDI request",
+    "type": "created",
+    "detail": "Created \u2014 assigned to j.rushton@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-11-29T21:03:53+00:00",
+    "ticket_number": 9759,
+    "subject": "Be Still Beach Retreat | Frontier cable box not working",
+    "type": "created",
+    "detail": "Created \u2014 assigned to d.husak@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-11-29T21:03:53+00:00",
+    "ticket_number": 9750,
+    "subject": "Unit: Waterfront Dreamin | Guest Name: Hirsch Jen And Matt | Res #: 52925 | POOL HEAT ON",
+    "type": "closed",
+    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
+  },
+  {
     "ts": "2026-11-29T03:51:32+00:00",
     "ticket_number": 9758,
     "subject": "Pier Pressure | Community Grill Inquiry",
@@ -7813,46 +7848,5 @@
     "detail": "Due date changed from 2026-10-28 18:20:27 to 2026-11-06 22:00:00",
     "from": "2026-10-28 18:20:27",
     "to": "2026-11-06 22:00:00"
-  },
-  {
-    "ts": "2026-10-28T14:47:05+00:00",
-    "ticket_number": 9341,
-    "subject": "Newsletter / Owner Account Balance & Carrying Charge Policy",
-    "type": "due_date_changed",
-    "detail": "Due date changed from 2026-10-28 20:38:00 to 2026-11-06 20:38:00",
-    "from": "2026-10-28 20:38:00",
-    "to": "2026-11-06 20:38:00"
-  },
-  {
-    "ts": "2026-10-28T14:47:05+00:00",
-    "ticket_number": 9325,
-    "subject": "Owner facing newsletter / Professional Linen Program",
-    "type": "due_date_changed",
-    "detail": "Due date changed from 2026-10-28 22:00:00 to 2026-11-06 22:00:00",
-    "from": "2026-10-28 22:00:00",
-    "to": "2026-11-06 22:00:00"
-  },
-  {
-    "ts": "2026-10-28T14:47:05+00:00",
-    "ticket_number": 9110,
-    "subject": "City of Sarasota VR License - Beautiful Bayou | 2124 North Tamiami Trail",
-    "type": "due_date_changed",
-    "detail": "Due date changed from 2026-10-27 19:33:00 to 2026-10-30 19:33:00",
-    "from": "2026-10-27 19:33:00",
-    "to": "2026-10-30 19:33:00"
-  },
-  {
-    "ts": "2026-10-28T14:47:05+00:00",
-    "ticket_number": 9431,
-    "subject": "3 Star Review Feedback | Res #: 65044 | Hopkins James | Colony Inn C-54 | 10/20/2026 - 10/24/2026",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-10-28T14:47:05+00:00",
-    "ticket_number": 9430,
-    "subject": "5 Star Review Feedback | Res #: 62625 | Griffith Michelle | Colony Inn C-49 | 10/22/2026 - 10/26/2026",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
   }
 ]

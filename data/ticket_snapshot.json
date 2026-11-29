@@ -1,4 +1,32 @@
 {
+  "9762": {
+    "subject": "Guest-Reported Issues | Carignan Anita | Lily Pad | 60313",
+    "assigned_to": "j.banks@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-02 22:00:00",
+    "priority": 5
+  },
+  "9761": {
+    "subject": "Palm garden excessive cleaning",
+    "assigned_to": "s.soriafrausto@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-02 22:00:00",
+    "priority": 10
+  },
+  "9760": {
+    "subject": "A Shore Thing | Owner ARDI request",
+    "assigned_to": "j.rushton@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-02 22:00:00",
+    "priority": 1
+  },
+  "9759": {
+    "subject": "Be Still Beach Retreat | Frontier cable box not working",
+    "assigned_to": "d.husak@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-02 22:00:00",
+    "priority": 1
+  },
   "9758": {
     "subject": "Pier Pressure | Community Grill Inquiry",
     "assigned_to": "j.rushton@choosegulfcoast.com",
@@ -44,13 +72,6 @@
   "9751": {
     "subject": "Rising Tide| Potential guest booking.",
     "assigned_to": "h.nomura@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-12-02 22:00:00",
-    "priority": 1
-  },
-  "9750": {
-    "subject": "Unit: Waterfront Dreamin | Guest Name: Hirsch Jen And Matt | Res #: 52925 | POOL HEAT ON",
-    "assigned_to": "j.messasierra@choosegulfcoast.com",
     "status": "Open",
     "due_date": "2026-12-02 22:00:00",
     "priority": 1
