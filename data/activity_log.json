@@ -1,5 +1,104 @@
 [
   {
+    "ts": "2026-11-30T12:45:09+00:00",
+    "ticket_number": 9751,
+    "subject": "Rising Tide| Potential guest booking.",
+    "type": "reassigned",
+    "detail": "Reassigned from h.nomura@choosegulfcoast.com to c.hernandez@choosegulfcoast.com",
+    "from": "h.nomura@choosegulfcoast.com",
+    "to": "c.hernandez@choosegulfcoast.com"
+  },
+  {
+    "ts": "2026-11-30T12:45:09+00:00",
+    "ticket_number": 9734,
+    "subject": "Guest Claim of Bed Bug Bites / Request for Financial Compensation",
+    "type": "due_date_changed",
+    "detail": "Due date changed from 2026-11-27 20:45:42 to 2026-12-01 20:45:00",
+    "from": "2026-11-27 20:45:42",
+    "to": "2026-12-01 20:45:00"
+  },
+  {
+    "ts": "2026-11-30T12:45:09+00:00",
+    "ticket_number": 9723,
+    "subject": "Cather Katie | Res #: 66901 | Unit: Pier Pressure | Cancellation Request",
+    "type": "due_date_changed",
+    "detail": "Due date changed from 2026-11-27 14:15:47 to 2026-12-01 14:15:00",
+    "from": "2026-11-27 14:15:47",
+    "to": "2026-12-01 14:15:00"
+  },
+  {
+    "ts": "2026-11-30T12:45:09+00:00",
+    "ticket_number": 9620,
+    "subject": "1 Star Review Feedback | Res #: 62605 | Ralph Cutcher | Compass Point #163 | 11/3/2026 - 11/10/2026",
+    "type": "due_date_changed",
+    "detail": "Due date changed from 2026-11-17 17:38:55 to 2026-12-01 17:38:00",
+    "from": "2026-11-17 17:38:55",
+    "to": "2026-12-01 17:38:00"
+  },
+  {
+    "ts": "2026-11-30T12:45:09+00:00",
+    "ticket_number": 8912,
+    "subject": "City of Sanibel - Business Tax Receipt (BTR) Renewal Due Sept. 30,2026",
+    "type": "due_date_changed",
+    "detail": "Due date changed from 2026-11-29 21:00:00 to 2026-12-30 21:00:00",
+    "from": "2026-11-29 21:00:00",
+    "to": "2026-12-30 21:00:00"
+  },
+  {
+    "ts": "2026-11-30T12:45:09+00:00",
+    "ticket_number": 8866,
+    "subject": "City of Bradenton VR License - Tropical Gulf Retreat | 4325 46th Avenue West, #203",
+    "type": "due_date_changed",
+    "detail": "Due date changed from 2026-11-23 17:42:00 to 2026-12-02 17:42:00",
+    "from": "2026-11-23 17:42:00",
+    "to": "2026-12-02 17:42:00"
+  },
+  {
+    "ts": "2026-11-30T12:45:09+00:00",
+    "ticket_number": 8860,
+    "subject": "City of Bradenton VR License - Don't Worry Beach Happy | 502 Sanderling Circle",
+    "type": "due_date_changed",
+    "detail": "Due date changed from 2026-11-24 15:55:00 to 2026-12-03 15:55:00",
+    "from": "2026-11-24 15:55:00",
+    "to": "2026-12-03 15:55:00"
+  },
+  {
+    "ts": "2026-11-30T12:45:09+00:00",
+    "ticket_number": 8856,
+    "subject": "DR-11 Form : Tee Time | 19116 Scallop Loop, #105",
+    "type": "due_date_changed",
+    "detail": "Due date changed from 2026-11-26 21:00:00 to 2026-12-02 21:00:00",
+    "from": "2026-11-26 21:00:00",
+    "to": "2026-12-02 21:00:00"
+  },
+  {
+    "ts": "2026-11-30T12:45:09+00:00",
+    "ticket_number": 8550,
+    "subject": "DR-11 Form : Putt in Paradise -19116 SCALLOP LOOP, #202",
+    "type": "due_date_changed",
+    "detail": "Due date changed from 2026-11-26 21:00:00 to 2026-12-02 21:00:00",
+    "from": "2026-11-26 21:00:00",
+    "to": "2026-12-02 21:00:00"
+  },
+  {
+    "ts": "2026-11-30T12:45:09+00:00",
+    "ticket_number": 8499,
+    "subject": "Cedar Hammock Fire District Inspection - Multiple Units",
+    "type": "due_date_changed",
+    "detail": "Due date changed from 2026-11-26 21:00:00 to 2026-12-02 21:00:00",
+    "from": "2026-11-26 21:00:00",
+    "to": "2026-12-02 21:00:00"
+  },
+  {
+    "ts": "2026-11-30T12:45:09+00:00",
+    "ticket_number": 8372,
+    "subject": "DR-11 Forms : Multiple Property Units",
+    "type": "due_date_changed",
+    "detail": "Due date changed from 2026-11-26 21:00:00 to 2026-12-02 21:00:00",
+    "from": "2026-11-26 21:00:00",
+    "to": "2026-12-02 21:00:00"
+  },
+  {
     "ts": "2026-11-30T02:49:08+00:00",
     "ticket_number": 9766,
     "subject": "Megan Brockington/Colony Inn C-47/Res #: 67270/Cancellation Request",
@@ -7751,100 +7850,5 @@
     "detail": "Status changed from Open to Pending",
     "from": "Open",
     "to": "Pending"
-  },
-  {
-    "ts": "2026-10-28T20:00:20+00:00",
-    "ticket_number": 9415,
-    "subject": "Name: Malinowski Robert | Res: 54453 | Refund Check Request",
-    "type": "reassigned",
-    "detail": "Reassigned from k.fisher@choosegulfcoast.com to e.morales@choosegulfcoast.com",
-    "from": "k.fisher@choosegulfcoast.com",
-    "to": "e.morales@choosegulfcoast.com"
-  },
-  {
-    "ts": "2026-10-28T20:00:20+00:00",
-    "ticket_number": 9415,
-    "subject": "Name: Malinowski Robert | Res: 54453 | Refund Check Request",
-    "type": "status_changed",
-    "detail": "Status changed from Open to Pending",
-    "from": "Open",
-    "to": "Pending"
-  },
-  {
-    "ts": "2026-10-28T20:00:20+00:00",
-    "ticket_number": 9399,
-    "subject": "Lynx Lock tab-work order dashboard",
-    "type": "due_date_changed",
-    "detail": "Due date changed from 2026-10-29 15:50:53 to 2026-10-29 15:52:24",
-    "from": "2026-10-29 15:50:53",
-    "to": "2026-10-29 15:52:24"
-  },
-  {
-    "ts": "2026-10-28T20:00:20+00:00",
-    "ticket_number": 9384,
-    "subject": "5 Star Review Feedback | Res #: 58843 | Kiehlmann Lara | Dreams Of Paradise | 10/18/2026 - 10/22/2026",
-    "type": "due_date_changed",
-    "detail": "Due date changed from 2026-10-27 22:00:00 to 2026-11-01 22:00:00",
-    "from": "2026-10-27 22:00:00",
-    "to": "2026-11-01 22:00:00"
-  },
-  {
-    "ts": "2026-10-28T20:00:20+00:00",
-    "ticket_number": 9358,
-    "subject": "Raymonds Retreat - Lynx lock",
-    "type": "due_date_changed",
-    "detail": "Due date changed from 2026-10-26 17:59:42 to 2026-10-31 17:59:00",
-    "from": "2026-10-26 17:59:42",
-    "to": "2026-10-31 17:59:00"
-  },
-  {
-    "ts": "2026-10-28T20:00:20+00:00",
-    "ticket_number": 9357,
-    "subject": "GBB1332 - Lynx lock",
-    "type": "due_date_changed",
-    "detail": "Due date changed from 2026-10-26 17:59:00 to 2026-10-31 17:59:00",
-    "from": "2026-10-26 17:59:00",
-    "to": "2026-10-31 17:59:00"
-  },
-  {
-    "ts": "2026-10-28T20:00:20+00:00",
-    "ticket_number": 9119,
-    "subject": "RES#52252 PRITCHETT DAY DREAMER GUEST COMPLAINTS/POTENTIALLY WANTING REFUND",
-    "type": "reassigned",
-    "detail": "Reassigned from s.soriafrausto@choosegulfcoast.com to c.hernandez@choosegulfcoast.com",
-    "from": "s.soriafrausto@choosegulfcoast.com",
-    "to": "c.hernandez@choosegulfcoast.com"
-  },
-  {
-    "ts": "2026-10-28T20:00:20+00:00",
-    "ticket_number": 9119,
-    "subject": "RES#52252 PRITCHETT DAY DREAMER GUEST COMPLAINTS/POTENTIALLY WANTING REFUND",
-    "type": "due_date_changed",
-    "detail": "Due date changed from 2026-10-16 15:35:00 to 2026-10-30 15:35:00",
-    "from": "2026-10-16 15:35:00",
-    "to": "2026-10-30 15:35:00"
-  },
-  {
-    "ts": "2026-10-28T20:00:20+00:00",
-    "ticket_number": 8866,
-    "subject": "City of Bradenton VR License - Tropical Gulf Retreat | 4325 46th Avenue West, #203",
-    "type": "due_date_changed",
-    "detail": "Due date changed from 2026-10-28 17:42:00 to 2026-10-30 17:42:00",
-    "from": "2026-10-28 17:42:00",
-    "to": "2026-10-30 17:42:00"
-  },
-  {
-    "ts": "2026-10-28T20:00:20+00:00",
-    "ticket_number": 7431,
-    "subject": "Name:Sauter Theresa | Res: 54591-HM2RHWK2SM | Cancelled 50% Retained - OTA | Cancelled Funds Retained by GC",
-    "type": "created",
-    "detail": "Created \u2014 assigned to m.johnston@choosegulfcoast.com, status Open"
-  },
-  {
-    "ts": "2026-10-28T20:00:20+00:00",
-    "ticket_number": 9418,
-    "subject": "Email Signatures -Lisa, Josh, Christina, Chris",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
   }
 ]
