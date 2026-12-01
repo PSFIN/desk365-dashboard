@@ -1,5 +1,234 @@
 [
   {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9778,
+    "subject": "Rising Tide | Ripped pool chair",
+    "type": "created",
+    "detail": "Created \u2014 assigned to j.messasierra@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9776,
+    "subject": "Pardon us Golf-pest controll visit",
+    "type": "created",
+    "detail": "Created \u2014 assigned to j.brown@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9773,
+    "subject": "Golfside Escape-garage",
+    "type": "created",
+    "detail": "Created \u2014 assigned to d.penaherrera@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9771,
+    "subject": "C17 Owner Charge",
+    "type": "created",
+    "detail": "Created \u2014 assigned to a.ytac@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9769,
+    "subject": "Grand Getaway-cleaning owner block",
+    "type": "created",
+    "detail": "Created \u2014 assigned to j.messasierra@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9761,
+    "subject": "Palm garden excessive cleaning",
+    "type": "reassigned",
+    "detail": "Reassigned from s.soriafrausto@choosegulfcoast.com to j.messasierra@choosegulfcoast.com",
+    "from": "s.soriafrausto@choosegulfcoast.com",
+    "to": "j.messasierra@choosegulfcoast.com"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9758,
+    "subject": "Pier Pressure | Community Grill Inquiry",
+    "type": "priority_changed",
+    "detail": "Priority changed from 1 to 5",
+    "from": 1,
+    "to": 5
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9735,
+    "subject": "Bali Poolside - Linens, comforters and mattress protector",
+    "type": "reassigned",
+    "detail": "Reassigned from d.husak@choosegulfcoast.com to h.mcnamara@choosegulfcoast.com",
+    "from": "d.husak@choosegulfcoast.com",
+    "to": "h.mcnamara@choosegulfcoast.com"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9731,
+    "subject": "A Hole in one-Lynx lock",
+    "type": "reassigned",
+    "detail": "Reassigned from d.husak@choosegulfcoast.com to j.delafuente@choosegulfcoast.com",
+    "from": "d.husak@choosegulfcoast.com",
+    "to": "j.delafuente@choosegulfcoast.com"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9731,
+    "subject": "A Hole in one-Lynx lock",
+    "type": "due_date_changed",
+    "detail": "Due date changed from 2026-11-27 17:57:18 to 2026-12-07 17:57:00",
+    "from": "2026-11-27 17:57:18",
+    "to": "2026-12-07 17:57:00"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9716,
+    "subject": "Pearl In The Rough- Dishwasher Racks",
+    "type": "due_date_changed",
+    "detail": "Due date changed from 2026-11-26 17:00:25 to 2026-11-30 17:00:00",
+    "from": "2026-11-26 17:00:25",
+    "to": "2026-11-30 17:00:00"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9684,
+    "subject": "Sea La Vie - Please order beach chairs",
+    "type": "due_date_changed",
+    "detail": "Due date changed from 2026-11-24 16:30:35 to 2026-11-30 16:30:00",
+    "from": "2026-11-24 16:30:35",
+    "to": "2026-11-30 16:30:00"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9583,
+    "subject": "4 Star Review Feedback | Res #: 43914 | Justin Kemp-Gee | Gulf & Bay 1389 | 10/24/2026 - 11/7/2026",
+    "type": "reassigned",
+    "detail": "Reassigned from j.delafuente@choosegulfcoast.com to c.nutt@choosegulfcoast.com",
+    "from": "j.delafuente@choosegulfcoast.com",
+    "to": "c.nutt@choosegulfcoast.com"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9579,
+    "subject": "YCBR Project",
+    "type": "due_date_changed",
+    "detail": "Due date changed from 2026-12-01 20:43:00 to 2026-12-08 20:43:00",
+    "from": "2026-12-01 20:43:00",
+    "to": "2026-12-08 20:43:00"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9557,
+    "subject": "Flip Flop Retreat | 2nd bedroom ceiling",
+    "type": "due_date_changed",
+    "detail": "Due date changed from 2026-11-30 21:51:00 to 2026-12-03 21:51:00",
+    "from": "2026-11-30 21:51:00",
+    "to": "2026-12-03 21:51:00"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9310,
+    "subject": "Coastal Oasis | Cracked kitchen floor",
+    "type": "due_date_changed",
+    "detail": "Due date changed from 2026-11-30 23:00:00 to 2026-12-14 23:00:00",
+    "from": "2026-11-30 23:00:00",
+    "to": "2026-12-14 23:00:00"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9075,
+    "subject": "GBB Walk Through Videos",
+    "type": "due_date_changed",
+    "detail": "Due date changed from 2026-12-01 23:00:00 to 2026-12-04 23:00:00",
+    "from": "2026-12-01 23:00:00",
+    "to": "2026-12-04 23:00:00"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9041,
+    "subject": "New photos",
+    "type": "priority_changed",
+    "detail": "Priority changed from 1 to 20",
+    "from": 1,
+    "to": 20
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9766,
+    "subject": "Megan Brockington/Colony Inn C-47/Res #: 67270/Cancellation Request",
+    "type": "closed",
+    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9764,
+    "subject": "Lynn Raymond | Possible Lead",
+    "type": "closed",
+    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9755,
+    "subject": "Unit: Flip Flop Retreat | Guest Name: poon siu ping | Extension Request",
+    "type": "closed",
+    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9754,
+    "subject": "Bobb Randall (Randy) & Arlis | Unit: YCBR 02 - 1 Bed / 1 Bath | Res #: 58988 | Extension",
+    "type": "closed",
+    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9749,
+    "subject": "Cabranes Kate | Unit: Signal Inn - Unit 08 | Res #: 67446 | Cancellation Request",
+    "type": "closed",
+    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9748,
+    "subject": "Guest Name: Wallace Joy | Res #: 67692 | Unit: Sandalfoot 1C3 | Cancellation request",
+    "type": "closed",
+    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9741,
+    "subject": "AI Rank Social post for GCPM",
+    "type": "closed",
+    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9734,
+    "subject": "Guest Claim of Bed Bug Bites / Request for Financial Compensation",
+    "type": "closed",
+    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9713,
+    "subject": "rent rev",
+    "type": "closed",
+    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9710,
+    "subject": "Lake Daze-elock batteries",
+    "type": "closed",
+    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
+  },
+  {
+    "ts": "2026-12-01T03:25:02+00:00",
+    "ticket_number": 9362,
+    "subject": "Manatee/ Sarasota pool report",
+    "type": "closed",
+    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
+  },
+  {
     "ts": "2026-11-30T12:45:09+00:00",
     "ticket_number": 9751,
     "subject": "Rising Tide| Potential guest booking.",
@@ -7625,230 +7854,5 @@
     "subject": "SF Unit 4A1 / Amenities",
     "type": "created",
     "detail": "Created \u2014 assigned to e.buchanan@choosegulfcoast.com, status Open"
-  },
-  {
-    "ts": "2026-10-29T19:05:58+00:00",
-    "ticket_number": 9441,
-    "subject": "Name: Gary & Laurie Smith | Res: 33946 | Refund Check Request",
-    "type": "created",
-    "detail": "Created \u2014 assigned to k.fisher@choosegulfcoast.com, status Open"
-  },
-  {
-    "ts": "2026-10-29T19:05:58+00:00",
-    "ticket_number": 9440,
-    "subject": "Name: Victoria Vila  | Res: 33992 | Refund Check Request",
-    "type": "created",
-    "detail": "Created \u2014 assigned to k.fisher@choosegulfcoast.com, status Open"
-  },
-  {
-    "ts": "2026-10-29T19:05:58+00:00",
-    "ticket_number": 9439,
-    "subject": "GBB 1382 - Front door paint",
-    "type": "created",
-    "detail": "Created \u2014 assigned to j.rushton@choosegulfcoast.com, status Open"
-  },
-  {
-    "ts": "2026-10-29T19:05:58+00:00",
-    "ticket_number": 9406,
-    "subject": "Keys Please - Photos",
-    "type": "due_date_changed",
-    "detail": "Due date changed from 2026-11-06 20:54:00 to 2026-11-13 20:54:00",
-    "from": "2026-11-06 20:54:00",
-    "to": "2026-11-13 20:54:00"
-  },
-  {
-    "ts": "2026-10-29T19:05:58+00:00",
-    "ticket_number": 9354,
-    "subject": "Raymonds Retreat - Photos",
-    "type": "due_date_changed",
-    "detail": "Due date changed from 2026-11-02 18:55:00 to 2026-11-03 18:55:00",
-    "from": "2026-11-02 18:55:00",
-    "to": "2026-11-03 18:55:00"
-  },
-  {
-    "ts": "2026-10-29T19:05:58+00:00",
-    "ticket_number": 8754,
-    "subject": "#1364 owner --reimburse",
-    "type": "reassigned",
-    "detail": "Reassigned from c.nutt@choosegulfcoast.com to j.rushton@choosegulfcoast.com",
-    "from": "c.nutt@choosegulfcoast.com",
-    "to": "j.rushton@choosegulfcoast.com"
-  },
-  {
-    "ts": "2026-10-29T19:05:58+00:00",
-    "ticket_number": 9429,
-    "subject": "Name: Turcotte Jan And Russ | Res: 33984 | Refund Check",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Pending) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-10-29T19:05:58+00:00",
-    "ticket_number": 9415,
-    "subject": "Name: Malinowski Robert | Res: 54453 | Refund Check Request",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Pending) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-10-29T19:05:58+00:00",
-    "ticket_number": 9398,
-    "subject": "The Cortusa | Mid-stay Cleaning Request",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-10-29T19:05:58+00:00",
-    "ticket_number": 9385,
-    "subject": "Charlotte Dream- no cleanning",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-10-29T19:05:58+00:00",
-    "ticket_number": 9359,
-    "subject": "Par than Bar-cleaning",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-10-29T19:05:58+00:00",
-    "ticket_number": 9217,
-    "subject": "PCA - Breeze By The Sea",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-10-29T19:05:58+00:00",
-    "ticket_number": 9119,
-    "subject": "RES#52252 PRITCHETT DAY DREAMER GUEST COMPLAINTS/POTENTIALLY WANTING REFUND",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-10-29T13:27:04+00:00",
-    "ticket_number": 9336,
-    "subject": "Cranes Galore \u2013 Owner Contribution (Check Payment)",
-    "type": "due_date_changed",
-    "detail": "Due date changed from 2026-10-28 18:54:00 to 2026-10-30 18:54:00",
-    "from": "2026-10-28 18:54:00",
-    "to": "2026-10-30 18:54:00"
-  },
-  {
-    "ts": "2026-10-29T13:27:04+00:00",
-    "ticket_number": 9420,
-    "subject": "Genwright Lee | Unit: Sandy Pointe | Res #: 65000 | Cancellation Request",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-10-29T00:07:40+00:00",
-    "ticket_number": 9438,
-    "subject": "5 Star Review Feedback | Res #: 60051 | Myrtle Lois Taylor | Sanibel Inn 513 | 10/24/2026 - 10/27/2026",
-    "type": "created",
-    "detail": "Created \u2014 assigned to l.costa@choosegulfcoast.com, status Open"
-  },
-  {
-    "ts": "2026-10-29T00:07:40+00:00",
-    "ticket_number": 9437,
-    "subject": "Name: Robbins Deborah | Res: 64411 | Request for 2 Lounge Chairs for Upcoming Guest",
-    "type": "created",
-    "detail": "Created \u2014 assigned to d.husak@choosegulfcoast.com, status Open"
-  },
-  {
-    "ts": "2026-10-29T00:07:40+00:00",
-    "ticket_number": 9217,
-    "subject": "PCA - Breeze By The Sea",
-    "type": "due_date_changed",
-    "detail": "Due date changed from 2026-10-29 15:43:00 to 2026-11-06 16:43:00",
-    "from": "2026-10-29 15:43:00",
-    "to": "2026-11-06 16:43:00"
-  },
-  {
-    "ts": "2026-10-29T00:07:40+00:00",
-    "ticket_number": 9216,
-    "subject": "PCA - Beach Breeze",
-    "type": "reassigned",
-    "detail": "Reassigned from j.rushton@choosegulfcoast.com to j.messasierra@choosegulfcoast.com",
-    "from": "j.rushton@choosegulfcoast.com",
-    "to": "j.messasierra@choosegulfcoast.com"
-  },
-  {
-    "ts": "2026-10-29T00:07:40+00:00",
-    "ticket_number": 9146,
-    "subject": "Longboat Oasis - Info sheet",
-    "type": "reassigned",
-    "detail": "Reassigned from j.rushton@choosegulfcoast.com to j.messasierra@choosegulfcoast.com",
-    "from": "j.rushton@choosegulfcoast.com",
-    "to": "j.messasierra@choosegulfcoast.com"
-  },
-  {
-    "ts": "2026-10-29T00:07:40+00:00",
-    "ticket_number": 9119,
-    "subject": "RES#52252 PRITCHETT DAY DREAMER GUEST COMPLAINTS/POTENTIALLY WANTING REFUND",
-    "type": "reassigned",
-    "detail": "Reassigned from c.hernandez@choosegulfcoast.com to s.paulin@choosegulfcoast.com",
-    "from": "c.hernandez@choosegulfcoast.com",
-    "to": "s.paulin@choosegulfcoast.com"
-  },
-  {
-    "ts": "2026-10-29T00:07:40+00:00",
-    "ticket_number": 8575,
-    "subject": "The Duffers Retreat-PCA Deep clean",
-    "type": "reassigned",
-    "detail": "Reassigned from d.husak@choosegulfcoast.com to s.soriafrausto@choosegulfcoast.com",
-    "from": "d.husak@choosegulfcoast.com",
-    "to": "s.soriafrausto@choosegulfcoast.com"
-  },
-  {
-    "ts": "2026-10-29T00:07:40+00:00",
-    "ticket_number": 9435,
-    "subject": "Unit: Cyprina Beach #10 | Guest Name: Fink Peter | Cancel Res #: 49348",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-10-29T00:07:40+00:00",
-    "ticket_number": 9434,
-    "subject": "The Duffers Retreat - Cleaning",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-10-28T20:00:20+00:00",
-    "ticket_number": 9436,
-    "subject": "Marina Sunrise - Need plumber",
-    "type": "created",
-    "detail": "Created \u2014 assigned to h.mcnamara@choosegulfcoast.com, status Open"
-  },
-  {
-    "ts": "2026-10-28T20:00:20+00:00",
-    "ticket_number": 9435,
-    "subject": "Unit: Cyprina Beach #10 | Guest Name: Fink Peter | Cancel Res #: 49348",
-    "type": "created",
-    "detail": "Created \u2014 assigned to c.hernandez@choosegulfcoast.com, status Open"
-  },
-  {
-    "ts": "2026-10-28T20:00:20+00:00",
-    "ticket_number": 9434,
-    "subject": "The Duffers Retreat - Cleaning",
-    "type": "created",
-    "detail": "Created \u2014 assigned to j.messasierra@choosegulfcoast.com, status Open"
-  },
-  {
-    "ts": "2026-10-28T20:00:20+00:00",
-    "ticket_number": 9429,
-    "subject": "Name: Turcotte Jan And Russ | Res: 33984 | Refund Check",
-    "type": "reassigned",
-    "detail": "Reassigned from k.fisher@choosegulfcoast.com to e.morales@choosegulfcoast.com",
-    "from": "k.fisher@choosegulfcoast.com",
-    "to": "e.morales@choosegulfcoast.com"
-  },
-  {
-    "ts": "2026-10-28T20:00:20+00:00",
-    "ticket_number": 9429,
-    "subject": "Name: Turcotte Jan And Russ | Res: 33984 | Refund Check",
-    "type": "status_changed",
-    "detail": "Status changed from Open to Pending",
-    "from": "Open",
-    "to": "Pending"
   }
 ]
