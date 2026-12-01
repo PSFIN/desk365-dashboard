@@ -1,10 +1,38 @@
 {
-  "9778": {
-    "subject": "Rising Tide | Ripped pool chair",
-    "assigned_to": "j.messasierra@choosegulfcoast.com",
+  "9786": {
+    "subject": "Town of Longboat Key Residential Rental Registry (RRR) Application | Multiple Units",
+    "assigned_to": "e.morales@choosegulfcoast.com",
     "status": "Open",
-    "due_date": "2026-12-03 21:24:26",
-    "priority": 1
+    "due_date": "2026-12-04 21:26:29",
+    "priority": 10
+  },
+  "9785": {
+    "subject": "Peaceful Woods-tax issue",
+    "assigned_to": "e.morales@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-04 19:16:20",
+    "priority": 10
+  },
+  "9784": {
+    "subject": "Top 20 Blog Posts",
+    "assigned_to": "d.pontejo@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-04 18:41:00",
+    "priority": 10
+  },
+  "9783": {
+    "subject": "rent rev",
+    "assigned_to": "s.paulin@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-04 18:21:27",
+    "priority": 10
+  },
+  "9781": {
+    "subject": "YCBR Units 13 - 28",
+    "assigned_to": "b.meyer@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-04 16:30:07",
+    "priority": 10
   },
   "9776": {
     "subject": "Pardon us Golf-pest controll visit",
@@ -27,34 +55,6 @@
     "due_date": "2026-12-03 16:00:33",
     "priority": 1
   },
-  "9769": {
-    "subject": "Grand Getaway-cleaning owner block",
-    "assigned_to": "j.messasierra@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-12-01 19:01:40",
-    "priority": 20
-  },
-  "9765": {
-    "subject": "Sokolik Lindsay/Sandpebble 1D/Res #: 65242/ Compensation Request",
-    "assigned_to": "j.banks@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-12-02 22:00:00",
-    "priority": 1
-  },
-  "9762": {
-    "subject": "Guest-Reported Issues | Carignan Anita | Lily Pad | 60313",
-    "assigned_to": "j.banks@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-12-02 22:00:00",
-    "priority": 5
-  },
-  "9761": {
-    "subject": "Palm garden excessive cleaning",
-    "assigned_to": "j.messasierra@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-12-02 22:00:00",
-    "priority": 10
-  },
   "9760": {
     "subject": "A Shore Thing | Owner ARDI request",
     "assigned_to": "j.rushton@choosegulfcoast.com",
@@ -64,7 +64,7 @@
   },
   "9759": {
     "subject": "Be Still Beach Retreat | Frontier cable box not working",
-    "assigned_to": "d.husak@choosegulfcoast.com",
+    "assigned_to": "j.messasierra@choosegulfcoast.com",
     "status": "Open",
     "due_date": "2026-12-02 22:00:00",
     "priority": 1
@@ -134,23 +134,16 @@
   },
   "9742": {
     "subject": "Name: Lile Jerry | Res: 48546 | Refund Check Request",
-    "assigned_to": "k.fisher@choosegulfcoast.com",
+    "assigned_to": "e.morales@choosegulfcoast.com",
     "status": "Open",
     "due_date": "2026-11-30 18:05:26",
     "priority": 1
-  },
-  "9737": {
-    "subject": "Website update / RBP to $45 from $35",
-    "assigned_to": "e.buchanan@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-11-30 14:54:02",
-    "priority": 10
   },
   "9735": {
     "subject": "Bali Poolside - Linens, comforters and mattress protector",
     "assigned_to": "h.mcnamara@choosegulfcoast.com",
     "status": "Open",
-    "due_date": "2026-11-27 21:33:54",
+    "due_date": "2026-12-06 21:33:00",
     "priority": 5
   },
   "9732": {
@@ -169,7 +162,7 @@
   },
   "9730": {
     "subject": "Name: Kathy Smith | Res: 33982 | Refund Check Request",
-    "assigned_to": "k.fisher@choosegulfcoast.com",
+    "assigned_to": "e.morales@choosegulfcoast.com",
     "status": "Open",
     "due_date": "2026-11-27 16:39:31",
     "priority": 1
@@ -181,18 +174,11 @@
     "due_date": "2026-11-27 14:36:56",
     "priority": 1
   },
-  "9723": {
-    "subject": "Cather Katie | Res #: 66901 | Unit: Pier Pressure | Cancellation Request",
-    "assigned_to": "c.hernandez@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-12-01 14:15:00",
-    "priority": 1
-  },
   "9716": {
     "subject": "Pearl In The Rough- Dishwasher Racks",
     "assigned_to": "h.mcnamara@choosegulfcoast.com",
     "status": "Open",
-    "due_date": "2026-11-30 17:00:00",
+    "due_date": "2026-12-01 17:00:00",
     "priority": 1
   },
   "9712": {
@@ -207,20 +193,6 @@
     "assigned_to": "b.evans@choosegulfcoast.com",
     "status": "Open",
     "due_date": "2026-11-25 22:00:00",
-    "priority": 1
-  },
-  "9698": {
-    "subject": "Assistance Needed: Retrieve & Shred Misdelivered Blank Checks at Marina Sunrise",
-    "assigned_to": "j.messasierra@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-11-30 16:48:00",
-    "priority": 1
-  },
-  "9694": {
-    "subject": "GBB1326 - Add to linen program",
-    "assigned_to": "s.soriafrausto@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-11-24 21:16:59",
     "priority": 1
   },
   "9690": {
@@ -246,16 +218,9 @@
   },
   "9684": {
     "subject": "Sea La Vie - Please order beach chairs",
-    "assigned_to": "h.mcnamara@choosegulfcoast.com",
+    "assigned_to": "j.messasierra@choosegulfcoast.com",
     "status": "Open",
     "due_date": "2026-11-30 16:30:00",
-    "priority": 1
-  },
-  "9667": {
-    "subject": "1 Star Review Feedback | Res #: 62174 | Wilburn George | Enjoy Sarasota | 10/31/2026 - 11/14/2026",
-    "assigned_to": "s.soriafrausto@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-11-20 22:00:00",
     "priority": 1
   },
   "9659": {
@@ -339,7 +304,7 @@
     "subject": "The Cortusa | Bourgeois Yvon | Res#: 65263 | Unidentified Package Left at Property",
     "assigned_to": "s.soriafrausto@choosegulfcoast.com",
     "status": "Open",
-    "due_date": "2026-11-24 22:00:00",
+    "due_date": "2026-12-06 22:00:00",
     "priority": 1
   },
   "9557": {
@@ -370,13 +335,6 @@
     "due_date": "2026-12-07 17:06:00",
     "priority": 1
   },
-  "9480": {
-    "subject": "My Great Escape-Black flow testing",
-    "assigned_to": "h.mcnamara@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-12-01 19:19:00",
-    "priority": 10
-  },
   "9471": {
     "subject": "4 Star Review Feedback | Res #: 59381 | Jenette Van den Heerik | Turtle House | 10/23/2026 - 10/28/2026",
     "assigned_to": "j.rushton@choosegulfcoast.com",
@@ -405,13 +363,6 @@
     "due_date": "2026-11-30 16:49:00",
     "priority": 10
   },
-  "9368": {
-    "subject": "Flip Flop Retreat - excessive cleaning charge 10-22-26",
-    "assigned_to": "h.nomura@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-12-15 23:00:00",
-    "priority": 5
-  },
   "9364": {
     "subject": "Emailing inspection reports to Owner (Signal Inn Unit #5) - Owner receives an error message and unable to open the PDF",
     "assigned_to": "m.mccartney@choosegulfcoast.com",
@@ -423,7 +374,7 @@
     "subject": "Guest Mail & Package Delivery Notification \u2013 Ronald Slurkanich",
     "assigned_to": "s.soriafrausto@choosegulfcoast.com",
     "status": "Open",
-    "due_date": "2026-12-02 16:37:00",
+    "due_date": "2026-12-04 16:37:00",
     "priority": 1
   },
   "9340": {
@@ -468,13 +419,6 @@
     "due_date": "2026-12-04 23:00:00",
     "priority": 1
   },
-  "9228": {
-    "subject": "PCA - Tropic Treasure",
-    "assigned_to": "d.husak@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-12-18 16:51:00",
-    "priority": 1
-  },
   "9227": {
     "subject": "PCA - Serenity Garden",
     "assigned_to": "j.messasierra@choosegulfcoast.com",
@@ -505,14 +449,14 @@
   },
   "9221": {
     "subject": "PCA - Flip Flop Retreat",
-    "assigned_to": "d.husak@choosegulfcoast.com",
+    "assigned_to": "h.mcnamara@choosegulfcoast.com",
     "status": "Open",
     "due_date": "2026-12-18 16:45:00",
     "priority": 1
   },
   "9220": {
     "subject": "PCA - Edgewater Bungalow",
-    "assigned_to": "d.husak@choosegulfcoast.com",
+    "assigned_to": "c.thayer@choosegulfcoast.com",
     "status": "Open",
     "due_date": "2026-12-18 16:45:00",
     "priority": 1
@@ -538,13 +482,6 @@
     "due_date": "2026-11-18 16:42:00",
     "priority": 1
   },
-  "9214": {
-    "subject": "PCA - Array of Sunshine",
-    "assigned_to": "d.husak@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-12-18 16:40:00",
-    "priority": 1
-  },
   "9213": {
     "subject": "Sunnyside Up-carpet quote",
     "assigned_to": "h.mcnamara@choosegulfcoast.com",
@@ -563,15 +500,8 @@
     "subject": "admirals watch-cleaning",
     "assigned_to": "s.soriafrausto@choosegulfcoast.com",
     "status": "Open",
-    "due_date": "2026-11-18 19:02:00",
+    "due_date": "2026-12-13 19:02:00",
     "priority": 10
-  },
-  "9147": {
-    "subject": "Longboat Dream - Info sheet",
-    "assigned_to": "j.messasierra@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-11-30 16:47:00",
-    "priority": 1
   },
   "9146": {
     "subject": "Longboat Oasis - Info sheet",
@@ -585,13 +515,6 @@
     "assigned_to": "j.messasierra@choosegulfcoast.com",
     "status": "Open",
     "due_date": "2026-12-01 15:19:00",
-    "priority": 1
-  },
-  "9135": {
-    "subject": "Birdie - Info sheet",
-    "assigned_to": "j.messasierra@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-12-02 15:17:00",
     "priority": 1
   },
   "9076": {
@@ -622,6 +545,13 @@
     "due_date": "2026-11-04 22:00:00",
     "priority": 10
   },
+  "9021": {
+    "subject": "Shower Glass - Rental insurance claim",
+    "assigned_to": "a.ytac@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-10-06 13:38:50",
+    "priority": 10
+  },
   "8951": {
     "subject": "Sanibel HOA Email",
     "assigned_to": "b.evans@choosegulfcoast.com",
@@ -649,13 +579,6 @@
     "status": "Open",
     "due_date": "2026-12-30 21:00:00",
     "priority": 10
-  },
-  "8908": {
-    "subject": "Name: kudenchak karl | Res: 51575 | Door Code Request",
-    "assigned_to": "s.soriafrausto@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-11-30 19:07:51",
-    "priority": 1
   },
   "8866": {
     "subject": "City of Bradenton VR License - Tropical Gulf Retreat | 4325 46th Avenue West, #203",
@@ -764,9 +687,9 @@
   },
   "8179": {
     "subject": "PCA for Little Bit Of Heaven Due Date: 9/8/2026",
-    "assigned_to": "d.husak@choosegulfcoast.com",
+    "assigned_to": "c.thayer@choosegulfcoast.com",
     "status": "Open",
-    "due_date": "2026-11-21 15:46:00",
+    "due_date": "2026-12-18 15:46:00",
     "priority": 5
   },
   "7797": {
