@@ -1384,7 +1384,7 @@ function formatDate(str) {
 }
 
 function formatLastUpdated(t) {
-  const raw = t.updated_at || t.last_updated || t.modified_at;
+  const raw = t.updated_on || t.updated_at || t.last_updated || t.modified_at;
   if (!raw) return '<span class="date-cell">—</span>';
   const d = Math.floor((Date.now() - new Date(raw)) / 86400000);
   if (t.status === 'Open' && d >= 3) {
@@ -1414,8 +1414,8 @@ function renderTable() {
     let av, bv;
     if (sortKey === '_daysOpen') { av = daysOpen(a) ?? -1; bv = daysOpen(b) ?? -1; }
     else if (sortKey === 'updated_at') {
-      av = a.updated_at || a.last_updated || a.modified_at || '';
-      bv = b.updated_at || b.last_updated || b.modified_at || '';
+      av = a.updated_on || a.updated_at || a.last_updated || a.modified_at || '';
+      bv = b.updated_on || b.updated_at || b.last_updated || b.modified_at || '';
     } else { av = a[sortKey]; bv = b[sortKey]; }
     if (av == null) av = ''; if (bv == null) bv = '';
     if (typeof av === 'number') return sortDir * (av - bv);
@@ -1481,7 +1481,7 @@ async function openModal(ticketNum) {
     }
   }
   if (!t) { showStatus(`⚠️ Ticket #${ticketNum} not found`, 'error'); return; }
-  const lastUpd = t.updated_at || t.last_updated || t.modified_at;
+  const lastUpd = t.updated_on || t.updated_at || t.last_updated || t.modified_at;
   document.getElementById('modalTitle').innerHTML = `#${t.ticket_number} — ${t.subject || '(no subject)'} <a href="https://gulfcoast.desk365.io/app/tickets/ticketdetails?viewNumber=1&tktNum=${t.ticket_number}" target="_blank" style="font-size:13px;font-weight:400;color:#EA7A1E;text-decoration:none;margin-left:8px" title="Open in Desk365">↗ Open in Desk365</a>`;
   document.getElementById('modalBody').innerHTML = `
     <div class="modal-grid">
