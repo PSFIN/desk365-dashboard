@@ -3,7 +3,7 @@
    Every chart / number links to #/tickets?... so a click always lands on the matching tickets. */
 
 const VIEW_LABELS = {
-  all: 'All tickets', active: 'Active tickets', open: 'Open', pending: 'Pending', mine: 'Assigned to me',
+  all: 'All tickets', active: 'Active tickets', open: 'Open', pending: 'Pending', mine: 'Assigned to me', watching: 'Watching',
   unassigned: 'Unassigned', urgent: 'Urgent & High', resolved: 'Resolved', closed: 'Closed', trash: 'Trash',
 };
 const VIEW_HINTS = {
@@ -12,6 +12,7 @@ const VIEW_HINTS = {
   open: 'Tickets waiting for someone to pick them up or reply.',
   pending: 'Tickets waiting on someone else before work can continue.',
   mine: 'Every ticket assigned to you: Open, Pending, Resolved and Closed.',
+  watching: 'Every ticket you are watching, whatever its status. Open a ticket and press Watch to add it; Stop watching removes it.',
   unassigned: 'Open and Pending tickets that nobody owns yet.',
   urgent: 'Open and Pending tickets at High or Urgent priority.',
   resolved: 'Tickets marked resolved.',
@@ -79,6 +80,7 @@ function renderSidebar() {
       ${view('open', 'dot', 'Open', 'open')}
       ${view('pending', 'clock', 'Pending', 'pending')}
       ${view('mine', 'user', 'Assigned to me', 'mine_all')}
+      ${view('watching', 'eye', 'Watching', 'watching')}
       ${view('unassigned', 'userx', 'Unassigned', 'unassigned')}
       ${view('urgent', 'flame', 'Urgent & High', 'urgent', true)}
       ${view('resolved', 'check', 'Resolved', 'resolved')}

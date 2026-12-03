@@ -198,7 +198,7 @@ async function loadTickets() {
   const th = $('thLast'); th.dataset.sort = trashView ? 'deleted_at' : 'updated_on'; th.textContent = trashView ? 'Moved to Trash' : 'Updated';
   if (trashView && state.sort === 'updated_on') state.sort = 'deleted_at';
   if (!trashView && state.sort === 'deleted_at') state.sort = 'updated_on';
-  let q = applyQuickView(sb.from(trashView ? 'trashed_tickets' : 'all_tickets').select(LIST_COLS + (trashView ? ',deleted_at,deleted_by' : ''), { count: 'exact' }));   // Desk365 archive + tickets created here (Trash = the ones moved to Trash)
+  let q = applyQuickView(sb.from(trashView ? 'trashed_tickets' : state.view === 'watching' ? 'watched_tickets' : 'all_tickets').select(LIST_COLS + (trashView ? ',deleted_at,deleted_by' : ''), { count: 'exact' }));   // Desk365 archive + tickets created here (Trash = the ones moved to Trash)
   if ($('fStatus').value) q = q.eq('status', $('fStatus').value);
   if ($('fCategory').value === '_none') q = q.is('category', null);
   else if ($('fCategory').value) q = q.eq('category', $('fCategory').value);
@@ -256,7 +256,7 @@ async function openTicket(n) {
   $('drawer').innerHTML = drawerSkeleton();
   show('overlay', true); show('drawer', true);
   if (n >= NATIVE_FROM) return openNativeTicket(n);
-  const [{ data: t, error }, trow] = await Promise.all([sb.from('desk365_tickets').select(DETAIL_COLS).eq('ticket_number', n).maybeSingle(), getTrashRow(n)]);
+  const [{ data: t, error }, trow, watchers] = await Promise.all([sb.from('desk365_tickets').select(DETAIL_COLS).eq('ticket_number', n).maybeSingle(), getTrashRow(n), getWatchers(n)]);
   if (error || !t) { $('drawer').innerHTML = `<button class="close" id="closeBtn">Close</button><p>${esc(error ? error.message : 'Ticket not found or not visible to you.')}</p>`; $('closeBtn').onclick = closeTicket; return; }
   const meta = (label, val) => `<div><span>${label}</span>${val == null || val === '' ? '—' : esc(val)}</div>`;
   const custom = Object.entries(t.custom_fields || {}).filter(([k, v]) => v !== false)
@@ -266,6 +266,7 @@ async function openTicket(n) {
     <div class="note">Ticket #${t.ticket_number}</div>
     <h2>${esc(t.subject) || '(no subject)'}</h2>
     ${trashBanner(trow)}
+    ${watchBar(watchers)}
     <span class="badge st-${esc(t.status)}">${esc(t.status)}</span>
     <span class="pr pr-${t.priority}"> ${esc(PRIORITY[t.priority] || '')}</span>
     <div class="meta">
@@ -276,14 +277,37 @@ async function openTicket(n) {
       ${meta('First response', fmt(t.first_response_time))}${meta('Due', fmt(t.due_date))}
       ${meta('Resolved', fmt(t.resolved_on))}${meta('Closed', fmt(t.closed_on))}
       ${meta('Form', t.form_name)}${meta('Replies / notes', t.conversation_count)}
-      ${meta('Watchers', (t.watchers || []).join(', '))}${meta('Shared with', (t.share_to || []).join(', '))}
+      ${meta('Shared with', (t.share_to || []).join(', '))}
     </div>
     <h3>Description</h3>
     <div class="desc">${esc(t.description_text) || '<span class="note">(empty)</span>'}</div>
     ${custom ? `<h3>Custom fields</h3><div class="meta">${custom}</div>` : ''}
     <p class="note">This is the archived copy from Desk365. Replies, notes and attachments aren't in the archive yet.</p>
     ${trashFooter(trow)}`;
-  $('closeBtn').onclick = closeTicket; bindTrash(n);
+  $('closeBtn').onclick = closeTicket; bindTrash(n); bindWatch(n, watchers);
+}
+
+/* ---------- Watching: follow a ticket without owning it. Kept by ticket number, so it works for archive and new tickets ---------- */
+const getWatchers = async n => { const { data } = await sb.from('ticket_watchers').select('email').eq('ticket_number', n).order('added_at'); return (data || []).map(r => r.email); };
+const watchBar = list => {
+  const me = (state.email || '').toLowerCase(), on = list.includes(me);
+  const names = [...(on ? ['You'] : []), ...list.filter(e => e !== me).map(e => personName(e))];
+  return `<div class="watchbar" id="watchBar"><div><span class="note">Watching:</span> ${names.length ? names.map(esc).join(', ') : '<span class="note">nobody yet</span>'}</div>` +
+    `<button type="button" id="watchBtn" class="mini${on ? '' : ' primary'}">${on ? 'Stop watching' : 'Watch this ticket'}</button></div>`;
+};
+function bindWatch(n, list) {
+  const b = $('watchBtn'); if (!b) return;
+  const me = (state.email || '').toLowerCase(), on = list.includes(me);
+  b.onclick = async () => {
+    b.disabled = true;
+    const { error } = await sb.rpc(on ? 'unwatch_ticket' : 'watch_ticket', { p_n: n });
+    if (error) { toast(`Couldn't ${on ? 'stop watching' : 'watch'}: ${error.message}`); b.disabled = false; return; }
+    const next = on ? list.filter(e => e !== me) : [...list, me];
+    if (state.openTicket === n && $('watchBar')) { $('watchBar').outerHTML = watchBar(next); bindWatch(n, next); }
+    loadCounts();
+    if (state.route === 'tickets' && state.view === 'watching') loadTickets();
+    toast(on ? `You stopped watching #${n}` : `You are watching #${n}`);
+  };
 }
 
 /* ---------- Trash: nothing is deleted; a trashed ticket is hidden everywhere until restored ---------- */
@@ -395,11 +419,12 @@ async function openNativeTicket(n, keepScroll) {
   const scroller = $('drawer'), top = scroller.scrollTop;
   let opts;
   try { opts = await loadFormOptions(); } catch (e) { opts = { categories: [], staff: [] }; }
-  const [tr, ar, fr, trow] = await Promise.all([
+  const [tr, ar, fr, trow, watchers] = await Promise.all([
     sb.from('tickets').select(NATIVE_COLS).eq('ticket_number', n).maybeSingle(),
     sb.from('ticket_activity').select('id,kind,body,meta,actor,created_at').eq('ticket_number', n).order('created_at').order('id'),
     sb.from('ticket_attachments').select(ATT_COLS).eq('ticket_number', n).order('created_at'),
     getTrashRow(n),
+    getWatchers(n),
   ]);
   const t = tr.data, error = tr.error || ar.error;
   const atts = fr.error ? [] : fr.data;
@@ -415,6 +440,7 @@ async function openNativeTicket(n, keepScroll) {
     <div class="note">Ticket #${t.ticket_number} <span class="chip">created in the new system</span></div>
     <h2>${esc(t.subject)}</h2>
     ${trashBanner(trow)}
+    ${watchBar(watchers)}
     ${flash ? `<div class="msg err">${esc(flash)}</div>` : ''}
     <div class="controls form">
       ${sel('cStatus', 'Status', STATUSES.map(x => [x, x]), t.status)}
@@ -443,7 +469,7 @@ async function openNativeTicket(n, keepScroll) {
       </div>
     </form>
     ${trashFooter(trow)}`;
-  $('closeBtn').onclick = closeTicket; bindTrash(n);
+  $('closeBtn').onclick = closeTicket; bindTrash(n); bindWatch(n, watchers);
   if (trow) $('drawer').querySelectorAll('.controls select, .controls input, #replyForm textarea, #replyForm input, #replyForm button').forEach(el => { el.disabled = true; });   // restore first, then edit
   if (keepScroll) scroller.scrollTop = top;
   $('drawer').querySelectorAll('a.att').forEach(a => a.onclick = ev => { ev.preventDefault(); downloadAttachment(a.dataset.path, a.dataset.name, a); });

@@ -49,13 +49,22 @@ async function signInAsStub() {
   };
   // chainable query builder for the ticket tables; records the filters it was given in window.__queries
   window.__trash = window.__trash || new Map();
+  const ME = 's.vengaloor@choosegulfcoast.com';
+  // who watches what: ticket number -> Set of emails (two tickets I already watch, one with a colleague as well)
+  window.__watchers = window.__watchers || new Map(rows.slice(0, 2).map((r, i) => [r.ticket_number, new Set(i ? [ME, 'j.rushton@choosegulfcoast.com'] : [ME])]));
+  const watchingCount = () => rows.filter(r => !window.__trash.has(r.ticket_number) && (window.__watchers.get(r.ticket_number) || new Set()).has(ME)).length;
   const trashedRows = () => rows.filter(r => window.__trash.has(r.ticket_number)).map(r => ({ ...r, deleted_at: window.__trash.get(r.ticket_number).at, deleted_by: window.__trash.get(r.ticket_number).by }));
   sb.from = ((prev) => t => {
-    if (!['all_tickets', 'trashed_tickets', 'desk365_tickets'].includes(t)) return prev(t);
+    if (t === 'ticket_watchers') {   // select('email').eq('ticket_number', n).order(...) -> the people watching that ticket
+      let n = null; const c = { select: () => c, eq: (k, v) => { n = Number(v); return c; }, order: () => c,
+        then: (ok, bad) => Promise.resolve({ data: [...(window.__watchers.get(n) || [])].map(email => ({ email })), error: null }).then(ok, bad) };
+      return c;
+    }
+    if (!['all_tickets', 'trashed_tickets', 'desk365_tickets', 'watched_tickets'].includes(t)) return prev(t);
     const rec = []; let num = null;
     const q = new Proxy({}, { get: (_, m) => m === 'then' ? undefined : (...a) => {
       if (m === 'eq' && a[0] === 'ticket_number') num = Number(a[1]);
-      if (m === 'range') { window.__queries.push(t + ' ' + rec.filter(x => !/^(select|order)/.test(x)).join(' ')); const data = t === 'trashed_tickets' ? trashedRows() : rows.filter(r => !window.__trash.has(r.ticket_number)); return Promise.resolve({ data, count: data.length, error: null }); }
+      if (m === 'range') { window.__queries.push(t + ' ' + rec.filter(x => !/^(select|order)/.test(x)).join(' ')); const data = t === 'trashed_tickets' ? trashedRows() : t === 'watched_tickets' ? rows.filter(r => !window.__trash.has(r.ticket_number) && (window.__watchers.get(r.ticket_number) || new Set()).has(ME)) : rows.filter(r => !window.__trash.has(r.ticket_number)); return Promise.resolve({ data, count: data.length, error: null }); }
       if (m === 'maybeSingle') {
         if (t === 'trashed_tickets') { const x = trashedRows().find(r => r.ticket_number === num); return Promise.resolve({ data: x || null, error: null }); }
         const x = rows.find(r => r.ticket_number === num); return Promise.resolve({ data: x ? { ...x, description_text: 'Sample description for the archived ticket.', custom_fields: {}, watchers: [], share_to: [] } : null, error: null });
@@ -66,7 +75,9 @@ async function signInAsStub() {
   sb.rpc = async (name, args) => {
     window.__rpcCalls.push(name + (args ? ' ' + JSON.stringify(args) : ''));
     if (name === 'ticket_dashboard') return { data: dash(), error: null };
-    if (name === 'ticket_view_counts') return { data: { ...counts, trash: window.__trash.size, all: counts.all - window.__trash.size }, error: null };
+    if (name === 'ticket_view_counts') return { data: { ...counts, trash: window.__trash.size, all: counts.all - window.__trash.size, watching: watchingCount() }, error: null };
+    if (name === 'watch_ticket') { const s = window.__watchers.get(args.p_n) || new Set(); s.add(ME); window.__watchers.set(args.p_n, s); return { data: null, error: null }; }
+    if (name === 'unwatch_ticket') { (window.__watchers.get(args.p_n) || new Set()).delete(ME); return { data: null, error: null }; }
     if (name === 'trash_ticket') { window.__trash.set(args.p_n, { at: new Date().toISOString(), by: 's.vengaloor@choosegulfcoast.com' }); return { data: null, error: null }; }
     if (name === 'restore_ticket') { window.__trash.delete(args.p_n); return { data: null, error: null }; }
     if (name === 'ticket_filter_options') return { data: { status: ['Closed', 'Open', 'Resolved'], category: ['Accounting', 'Maintenance', 'Marketing'], assigned: ['j.rushton@choosegulfcoast.com'], group: [] }, error: null };
