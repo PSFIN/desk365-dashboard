@@ -11,7 +11,7 @@ const VIEW_HINTS = {
   active: 'Tickets that are still being worked: Open and Pending.',
   open: 'Tickets waiting for someone to pick them up or reply.',
   pending: 'Tickets waiting on someone else before work can continue.',
-  mine: 'Open and Pending tickets assigned to you.',
+  mine: 'Every ticket assigned to you: Open, Pending, Resolved and Closed.',
   unassigned: 'Open and Pending tickets that nobody owns yet.',
   urgent: 'Open and Pending tickets at High or Urgent priority.',
   resolved: 'Tickets marked resolved.',
@@ -78,7 +78,7 @@ function renderSidebar() {
       ${view('active', 'active', 'Open + Pending', 'active')}
       ${view('open', 'dot', 'Open', 'open')}
       ${view('pending', 'clock', 'Pending', 'pending')}
-      ${view('mine', 'user', 'Assigned to me', 'mine')}
+      ${view('mine', 'user', 'Assigned to me', 'mine_all')}
       ${view('unassigned', 'userx', 'Unassigned', 'unassigned')}
       ${view('urgent', 'flame', 'Urgent & High', 'urgent', true)}
       ${view('resolved', 'check', 'Resolved', 'resolved')}
@@ -203,7 +203,7 @@ function paintDashboard(d) {
     Charts.kpi({ href: ticketsHref({ view: 'active' }), label: 'Active tickets', value: t.active, icon: 'active', tone: 'accent', sub: `Open ${Charts.nf(t.open)} · Pending ${Charts.nf(t.pending)}` }),
     Charts.kpi({ href: ticketsHref({ view: 'urgent' }), label: 'Urgent & High', value: t.urgent, icon: 'flame', tone: 'bad', sub: 'need attention first' }),
     Charts.kpi({ href: ticketsHref({ view: 'unassigned' }), label: 'Unassigned', value: t.unassigned, icon: 'userx', tone: 'warn', sub: t.unassigned ? 'waiting for an owner' : 'everything has an owner' }),
-    Charts.kpi({ href: ticketsHref({ view: 'mine' }), label: 'Assigned to me', value: t.mine, icon: 'user', tone: 'good', sub: 'your open + pending tickets' }),
+    Charts.kpi({ href: ticketsHref({ view: 'active', assignee: state.email || '__me__' }), label: 'Assigned to me', value: t.mine, icon: 'user', tone: 'good', sub: 'your open + pending tickets' }),
     Charts.kpi({ href: ticketsHref(since ? { view: 'all', from: since } : { view: 'all' }), label: 'Created', value: p.created, icon: 'plus', tone: 'brass', delta: days ? delta(p.created, p.created_prev, null) : null, sub: periodName }),
     Charts.kpi({ href: ticketsHref({ view: 'closed' }), label: 'Closed or resolved', value: p.closed, icon: 'check', tone: 'good', delta: days ? delta(p.closed, p.closed_prev, true) : null, sub: p.median_days_to_close != null ? `typically in ${p.median_days_to_close} days` : periodName }),
     Charts.kpi({ href: '#/meetings?tab=items&items=open&mine=1', label: 'My meeting action items', value: mt == null ? '…' : mt, icon: 'checks', tone: 'accent', sub: 'open, from meetings you attended' }),

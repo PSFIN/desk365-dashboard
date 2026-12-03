@@ -162,7 +162,7 @@ function applyQuickView(q) {
     case 'pending':    return q.eq('status', 'Pending');
     case 'resolved':   return q.eq('status', 'Resolved');
     case 'closed':     return q.eq('status', 'Closed');
-    case 'mine':       return q.in('status', ACTIVE).eq('assigned_to', state.email || '');
+    case 'mine':       return q.eq('assigned_to', state.email || '');   // every status: Open, Pending, Resolved and Closed
     case 'unassigned': return q.in('status', ACTIVE).is('assigned_to', null);
     case 'urgent':     return q.in('status', ACTIVE).gte('priority', 10);
     default:           return q;

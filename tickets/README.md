@@ -33,6 +33,7 @@ not by the page. The page contains only Supabase's public key.
 | `supabase/phase3d_attachments.sql` | Private storage bucket + `ticket_attachments`. |
 | `supabase/phase3f_view_counts.sql` | `ticket_view_counts()`: the live counts on the quick-view pills (All, Open, Pending, Assigned to me, Unassigned, Urgent & High, Resolved, Closed). Counts only what the caller may see. |
 | `supabase/phase3g_dashboard.sql` | `ticket_dashboard(days)`: every dashboard number in one call (respects row-level security); `ticket_view_counts()` now also returns active + per-category counts; `meeting_item_status` + `set_meeting_item()` (attendees mark action items / questions resolved; the server records who and when). |
+| `supabase/phase3i_mine_all.sql` | "Assigned to me" lists every status you own (Open, Pending, Resolved, Closed); `ticket_view_counts()` adds `mine_all` for its count. The dashboard card still counts Open + Pending and opens that subset. |
 | `supabase/phase3h_trash.sql` | `ticket_trash` (history of trash / restore), `all_tickets` now hides trashed tickets, `trashed_tickets` view, `trash_ticket()` / `restore_ticket()`, `ticket_view_counts()` also returns `trash`. Anyone who can see a ticket can trash or restore it. |
 | `supabase/phase3e_timezones.sql` | Desk365 times are UTC; the combined view returns real timestamps. |
 | `archive/sync_desk365.py` + `archive/deploy_sync.sh` | The Desk365 -> in-house mirror (runs on the server every 10 minutes). |

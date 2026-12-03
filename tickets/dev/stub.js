@@ -21,7 +21,7 @@ async function signInAsStub() {
     attention: [[8860, 20, 'Pool heater not working at Seaside 4B', 'j.messasierra', 118], [8866, 20, 'Owner statement dispute: October payout', 'b.evans', 117], [9710, 20, 'Guest locked out, Lynx lock offline', 'h.mcnamara', 3], [8355, 10, 'Update vendor insurance certificates', 'j.rushton', 95]]
       .map(([n, p, s, a, ageDays]) => ({ n, priority: p, subject: s, assigned_to: a + '@choosegulfcoast.com', created_on: new Date(Date.now() - ageDays * 86400000).toISOString() })),
   });
-  const counts = { all: 9706, active: 105, open: 105, pending: 0, resolved: 1, closed: 9600, mine: 11, unassigned: 0, urgent: 24,
+  const counts = { all: 9706, active: 105, open: 105, pending: 0, resolved: 1, closed: 9600, mine: 11, mine_all: 17, unassigned: 0, urgent: 24,
     cats: { Maintenance: 31, Accounting: 22, 'Sales & Revenue Management': 18, 'Customer Service': 14, Marketing: 9, 'Technology Request': 6, Other: 5 } };
   const mk = (k, title, daysAgo, speakers, summary, actions, questions, decisions) => ({ key: k, title, ended_at: new Date(Date.now() - daysAgo * 86400000).toISOString(), speakers, recap: { summary, topics: [], decisions: decisions || [], action_items: actions, open_questions: questions || [] } });
   const mts = [
