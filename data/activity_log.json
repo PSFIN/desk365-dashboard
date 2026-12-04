@@ -1,5 +1,130 @@
 [
   {
+    "ts": "2026-12-04T09:51:32+00:00",
+    "ticket_number": 9872,
+    "subject": "Richard Lisa/Gulf & Bay Bayside - 1373/ Res #: 67921/ Compensation Inquiry",
+    "type": "created",
+    "detail": "Created \u2014 assigned to m.eronico@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-12-04T09:51:32+00:00",
+    "ticket_number": 9871,
+    "subject": "Stoffel Robert/Southern Exposure/Res #: 67248/Owner's Mail Received at Property \u2013 Assistance Needed",
+    "type": "created",
+    "detail": "Created \u2014 assigned to d.husak@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-12-04T09:51:32+00:00",
+    "ticket_number": 9870,
+    "subject": "Westwood Alan/Owner/Bellevue",
+    "type": "created",
+    "detail": "Created \u2014 assigned to d.husak@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-12-04T09:51:32+00:00",
+    "ticket_number": 9869,
+    "subject": "Name: Chabala Brian | Res: 33967 | Refund Check Request",
+    "type": "created",
+    "detail": "Created \u2014 assigned to k.fisher@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-12-04T09:51:32+00:00",
+    "ticket_number": 9868,
+    "subject": "Bellevue- garage keys",
+    "type": "created",
+    "detail": "Created \u2014 assigned to d.husak@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-12-04T09:51:32+00:00",
+    "ticket_number": 9867,
+    "subject": "Unit: Villa In The Clouds | Guest Name: Knitter Kathleen | Res #: 63554 | CANCEL REQUEST",
+    "type": "created",
+    "detail": "Created \u2014 assigned to c.hernandez@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-12-04T09:51:32+00:00",
+    "ticket_number": 9866,
+    "subject": "test",
+    "type": "created",
+    "detail": "Created \u2014 assigned to b.evans@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-12-04T09:51:32+00:00",
+    "ticket_number": 9864,
+    "subject": "Deposit Refund for Res #: 33958",
+    "type": "created",
+    "detail": "Created \u2014 assigned to k.fisher@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-12-04T09:51:32+00:00",
+    "ticket_number": 9863,
+    "subject": "Sunny South- alarm",
+    "type": "created",
+    "detail": "Created \u2014 assigned to h.mcnamara@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-12-04T09:51:32+00:00",
+    "ticket_number": 9862,
+    "subject": "Deposit Refund for Res #34725 and #33944",
+    "type": "created",
+    "detail": "Created \u2014 assigned to k.fisher@choosegulfcoast.com, status Open"
+  },
+  {
+    "ts": "2026-12-04T09:51:32+00:00",
+    "ticket_number": 9851,
+    "subject": "Owner requesting new pics",
+    "type": "due_date_changed",
+    "detail": "Due date changed from 2026-12-07 21:43:21 to 2026-12-19 21:43:00",
+    "from": "2026-12-07 21:43:21",
+    "to": "2026-12-19 21:43:00"
+  },
+  {
+    "ts": "2026-12-04T09:51:32+00:00",
+    "ticket_number": 9579,
+    "subject": "YCBR Project",
+    "type": "due_date_changed",
+    "detail": "Due date changed from 2026-12-08 20:43:00 to 2026-12-09 20:43:00",
+    "from": "2026-12-08 20:43:00",
+    "to": "2026-12-09 20:43:00"
+  },
+  {
+    "ts": "2026-12-04T09:51:32+00:00",
+    "ticket_number": 9075,
+    "subject": "GBB Walk Through Videos",
+    "type": "due_date_changed",
+    "detail": "Due date changed from 2026-12-04 23:00:00 to 2026-12-09 23:00:00",
+    "from": "2026-12-04 23:00:00",
+    "to": "2026-12-09 23:00:00"
+  },
+  {
+    "ts": "2026-12-04T09:51:32+00:00",
+    "ticket_number": 9859,
+    "subject": "Kindler Laurie | Sandalfoot 5A3 | Res #: 61858 | Cancellation",
+    "type": "closed",
+    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
+  },
+  {
+    "ts": "2026-12-04T09:51:32+00:00",
+    "ticket_number": 9856,
+    "subject": "Dolphins Reach | Potential Guest Inquiry via AIRBNB",
+    "type": "closed",
+    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
+  },
+  {
+    "ts": "2026-12-04T09:51:32+00:00",
+    "ticket_number": 9854,
+    "subject": "Guest Name: Rathgeb Joe | Res #: 55824 | Unit: The Cortusa | Cancellation request",
+    "type": "closed",
+    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
+  },
+  {
+    "ts": "2026-12-04T09:51:32+00:00",
+    "ticket_number": 9312,
+    "subject": "Colony unit photos",
+    "type": "closed",
+    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
+  },
+  {
     "ts": "2026-12-03T18:57:19+00:00",
     "ticket_number": 9861,
     "subject": "Golfers Grove living room rug",
@@ -7689,124 +7814,5 @@
     "subject": "Guest Name: Lentini Janelle | Res #: 65053 | Unit: Pineapple Way | Compensation request",
     "type": "closed",
     "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-11-04T21:06:20+00:00",
-    "ticket_number": 9437,
-    "subject": "Name: Robbins Deborah | Res: 64411 | Request for 2 Lounge Chairs for Upcoming Guest",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-11-04T21:06:20+00:00",
-    "ticket_number": 9427,
-    "subject": "YCBR Res#33997",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-11-04T21:06:20+00:00",
-    "ticket_number": 9425,
-    "subject": "YCBR Res#33998",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-11-04T21:06:20+00:00",
-    "ticket_number": 9424,
-    "subject": "YCBR Res#33999",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-11-04T21:06:20+00:00",
-    "ticket_number": 9423,
-    "subject": "YCBR Res#34000",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-11-04T21:06:20+00:00",
-    "ticket_number": 9422,
-    "subject": "YCBR Res#33995",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-11-04T21:06:20+00:00",
-    "ticket_number": 9421,
-    "subject": "YCBR Res#34001",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-11-04T21:06:20+00:00",
-    "ticket_number": 9419,
-    "subject": "YCBR Res#33996",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-11-04T21:06:20+00:00",
-    "ticket_number": 9259,
-    "subject": "Name: Rosar Elijah | Res: 64139 | Property: Tee Time | Cancelled Funds Retained by GC",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-11-04T21:06:20+00:00",
-    "ticket_number": 9046,
-    "subject": "1260 broken fridge shelf-ARDI?",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-11-04T21:06:20+00:00",
-    "ticket_number": 8754,
-    "subject": "#1364 owner --reimburse",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-11-04T21:06:20+00:00",
-    "ticket_number": 7431,
-    "subject": "Name:Sauter Theresa | Res: 54591-HM2RHWK2SM | Cancelled 50% Retained - OTA | Cancelled Funds Retained by GC",
-    "type": "closed",
-    "detail": "Left the open/pending list (last status: Open) \u2014 likely closed or resolved"
-  },
-  {
-    "ts": "2026-11-04T14:59:07+00:00",
-    "ticket_number": 9508,
-    "subject": "GBB1344 - New photos",
-    "type": "created",
-    "detail": "Created \u2014 assigned to b.meyer@choosegulfcoast.com, status Open"
-  },
-  {
-    "ts": "2026-11-04T14:59:07+00:00",
-    "ticket_number": 9507,
-    "subject": "Update form on GCAM webiste",
-    "type": "created",
-    "detail": "Created \u2014 assigned to e.buchanan@choosegulfcoast.com, status Open"
-  },
-  {
-    "ts": "2026-11-04T14:59:07+00:00",
-    "ticket_number": 9506,
-    "subject": "Looby Susan | Golfer Grove |  Res #: 51582 | Cancellation",
-    "type": "created",
-    "detail": "Created \u2014 assigned to c.hernandez@choosegulfcoast.com, status Open"
-  },
-  {
-    "ts": "2026-11-04T14:59:07+00:00",
-    "ticket_number": 9505,
-    "subject": "Barfels Thomas  | Colony Inn C11 | Cancellation | Res #: 63141",
-    "type": "created",
-    "detail": "Created \u2014 assigned to h.nomura@choosegulfcoast.com, status Open"
-  },
-  {
-    "ts": "2026-11-04T14:59:07+00:00",
-    "ticket_number": 9504,
-    "subject": "Cancellation Request - Res #: 63141",
-    "type": "created",
-    "detail": "Created \u2014 assigned to h.nomura@choosegulfcoast.com, status Open"
   }
 ]

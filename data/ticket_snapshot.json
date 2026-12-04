@@ -1,4 +1,74 @@
 {
+  "9872": {
+    "subject": "Richard Lisa/Gulf & Bay Bayside - 1373/ Res #: 67921/ Compensation Inquiry",
+    "assigned_to": "m.eronico@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-16 22:00:00",
+    "priority": 1
+  },
+  "9871": {
+    "subject": "Stoffel Robert/Southern Exposure/Res #: 67248/Owner's Mail Received at Property \u2013 Assistance Needed",
+    "assigned_to": "d.husak@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-16 22:00:00",
+    "priority": 1
+  },
+  "9870": {
+    "subject": "Westwood Alan/Owner/Bellevue",
+    "assigned_to": "d.husak@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-16 22:00:00",
+    "priority": 1
+  },
+  "9869": {
+    "subject": "Name: Chabala Brian | Res: 33967 | Refund Check Request",
+    "assigned_to": "k.fisher@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-16 21:54:36",
+    "priority": 1
+  },
+  "9868": {
+    "subject": "Bellevue- garage keys",
+    "assigned_to": "d.husak@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-04 21:42:40",
+    "priority": 10
+  },
+  "9867": {
+    "subject": "Unit: Villa In The Clouds | Guest Name: Knitter Kathleen | Res #: 63554 | CANCEL REQUEST",
+    "assigned_to": "c.hernandez@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-16 21:03:37",
+    "priority": 1
+  },
+  "9866": {
+    "subject": "test",
+    "assigned_to": "b.evans@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-16 20:38:12",
+    "priority": 1
+  },
+  "9864": {
+    "subject": "Deposit Refund for Res #: 33958",
+    "assigned_to": "k.fisher@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-08 20:06:45",
+    "priority": 1
+  },
+  "9863": {
+    "subject": "Sunny South- alarm",
+    "assigned_to": "h.mcnamara@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-08 19:43:45",
+    "priority": 10
+  },
+  "9862": {
+    "subject": "Deposit Refund for Res #34725 and #33944",
+    "assigned_to": "k.fisher@choosegulfcoast.com",
+    "status": "Open",
+    "due_date": "2026-12-08 19:40:31",
+    "priority": 1
+  },
   "9861": {
     "subject": "Golfers Grove living room rug",
     "assigned_to": "h.mcnamara@choosegulfcoast.com",
@@ -13,13 +83,6 @@
     "due_date": "2026-12-04 20:39:10",
     "priority": 20
   },
-  "9859": {
-    "subject": "Kindler Laurie | Sandalfoot 5A3 | Res #: 61858 | Cancellation",
-    "assigned_to": "h.nomura@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-12-08 16:30:08",
-    "priority": 1
-  },
   "9858": {
     "subject": "Blog Post",
     "assigned_to": "d.penaherrera@choosegulfcoast.com",
@@ -27,23 +90,9 @@
     "due_date": "2026-12-08 15:59:39",
     "priority": 1
   },
-  "9856": {
-    "subject": "Dolphins Reach | Potential Guest Inquiry via AIRBNB",
-    "assigned_to": "j.banks@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-12-07 22:00:00",
-    "priority": 1
-  },
   "9855": {
     "subject": "Property: The Cortusa | Guest Name: Rathgeb Joe | RESERVATION CANCELLATION REQUEST",
     "assigned_to": "c.hernandez@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-12-07 22:00:00",
-    "priority": 1
-  },
-  "9854": {
-    "subject": "Guest Name: Rathgeb Joe | Res #: 55824 | Unit: The Cortusa | Cancellation request",
-    "assigned_to": "h.nomura@choosegulfcoast.com",
     "status": "Open",
     "due_date": "2026-12-07 22:00:00",
     "priority": 1
@@ -59,7 +108,7 @@
     "subject": "Owner requesting new pics",
     "assigned_to": "b.meyer@choosegulfcoast.com",
     "status": "Open",
-    "due_date": "2026-12-07 21:43:21",
+    "due_date": "2026-12-19 21:43:00",
     "priority": 10
   },
   "9842": {
@@ -346,7 +395,7 @@
     "subject": "YCBR Project",
     "assigned_to": "b.meyer@choosegulfcoast.com",
     "status": "Open",
-    "due_date": "2026-12-08 20:43:00",
+    "due_date": "2026-12-09 20:43:00",
     "priority": 1
   },
   "9560": {
@@ -425,13 +474,6 @@
     "status": "Open",
     "due_date": "2026-12-04 23:00:00",
     "priority": 1
-  },
-  "9312": {
-    "subject": "Colony unit photos",
-    "assigned_to": "b.meyer@choosegulfcoast.com",
-    "status": "Open",
-    "due_date": "2026-12-04 15:06:00",
-    "priority": 5
   },
   "9310": {
     "subject": "Coastal Oasis | Cracked kitchen floor",
@@ -556,7 +598,7 @@
     "subject": "GBB Walk Through Videos",
     "assigned_to": "b.meyer@choosegulfcoast.com",
     "status": "Open",
-    "due_date": "2026-12-04 23:00:00",
+    "due_date": "2026-12-09 23:00:00",
     "priority": 1
   },
   "9041": {
