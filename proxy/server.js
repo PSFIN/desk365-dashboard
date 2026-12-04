@@ -4,8 +4,10 @@ const dns   = require('dns');
 // Force IPv4 so Streamline whitelist works (IPv6 is blocked)
 dns.setDefaultResultOrder('ipv4first');
 
-const TOKEN_KEY    = 'bd07583225f23e47137ef98f15851eca';
-const TOKEN_SECRET = 'd98e90b24cbd19e5bfb94b4dc8bb3b8ff2249c57';
+// Credentials come from the environment (never commit them to this repo).
+const TOKEN_KEY    = process.env.STREAMLINE_TOKEN_KEY;
+const TOKEN_SECRET = process.env.STREAMLINE_TOKEN_SECRET;
+if (!TOKEN_KEY || !TOKEN_SECRET) { console.error('Set STREAMLINE_TOKEN_KEY and STREAMLINE_TOKEN_SECRET'); process.exit(1); }
 
 require('http').createServer((req, res) => {
   res.setHeader('Access-Control-Allow-Origin', '*');
