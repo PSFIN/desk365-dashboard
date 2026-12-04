@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T08:51:35+00:00",
+ "generated": "2026-12-04T18:38:02+00:00",
  "as_of": "2026-12-04",
  "inspections_since": "2025-11-12",
  "units": [
@@ -623,7 +623,7 @@
    "occupied_now": true,
    "last_checkout": "2026-11-30",
    "days_vacant": null,
-   "next_arrival": "2027-02-15",
+   "next_arrival": "2026-12-07",
    "last_inspection": "2026-11-03",
    "last_inspector": "Front Desk Colony"
   },
@@ -634,7 +634,7 @@
    "community": null,
    "status": "Active",
    "occupied_now": true,
-   "last_checkout": "2026-11-26",
+   "last_checkout": "2026-12-04",
    "days_vacant": null,
    "next_arrival": "2027-01-08",
    "last_inspection": null,
@@ -1092,7 +1092,7 @@
    "last_checkout": "2026-12-04",
    "days_vacant": null,
    "next_arrival": "2027-01-16",
-   "last_inspection": "2026-11-23",
+   "last_inspection": "2026-12-04",
    "last_inspector": "McGlinchey Glenn"
   },
   {
@@ -1339,8 +1339,8 @@
    "last_checkout": "2026-12-04",
    "days_vacant": 0,
    "next_arrival": "2026-12-19",
-   "last_inspection": "2026-11-08",
-   "last_inspector": "McGlinchey Glenn"
+   "last_inspection": "2026-12-04",
+   "last_inspector": "Randall Cararese"
   },
   {
    "id": 929589,
@@ -2207,8 +2207,8 @@
    "community": null,
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": "2026-11-24",
-   "days_vacant": 10,
+   "last_checkout": "2026-12-04",
+   "days_vacant": 0,
    "next_arrival": "2026-12-05",
    "last_inspection": "2026-11-24",
    "last_inspector": "Randall Cararese"
@@ -2353,8 +2353,8 @@
    "last_checkout": "2026-11-30",
    "days_vacant": 4,
    "next_arrival": "2026-12-28",
-   "last_inspection": "2026-10-03",
-   "last_inspector": "Moritz Matt"
+   "last_inspection": "2026-12-04",
+   "last_inspector": "McGlinchey Glenn"
   },
   {
    "id": 1153579,
@@ -2951,8 +2951,8 @@
    "last_checkout": "2026-12-04",
    "days_vacant": 0,
    "next_arrival": "2026-12-05",
-   "last_inspection": "2026-11-25",
-   "last_inspector": "Dallman Autumn"
+   "last_inspection": "2026-12-04",
+   "last_inspector": "Armstrong Norman"
   },
   {
    "id": 899113,
@@ -3523,8 +3523,8 @@
    "last_checkout": "2026-12-04",
    "days_vacant": null,
    "next_arrival": "2026-12-09",
-   "last_inspection": "2026-11-28",
-   "last_inspector": "Johnson Michelle"
+   "last_inspection": "2026-12-04",
+   "last_inspector": "McCartney Michelle"
   },
   {
    "id": 929736,
@@ -3588,8 +3588,8 @@
    "last_checkout": "2026-12-04",
    "days_vacant": 0,
    "next_arrival": "2026-12-05",
-   "last_inspection": "2026-11-28",
-   "last_inspector": "Johnson Michelle"
+   "last_inspection": "2026-12-04",
+   "last_inspector": "McCartney Michelle"
   },
   {
    "id": 929740,
@@ -3611,8 +3611,8 @@
    "community": null,
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": "2026-11-28",
-   "days_vacant": 6,
+   "last_checkout": "2026-12-04",
+   "days_vacant": 0,
    "next_arrival": "2026-12-07",
    "last_inspection": "2026-11-29",
    "last_inspector": "Johnson Michelle"
@@ -4172,7 +4172,7 @@
    "occupied_now": false,
    "last_checkout": "2026-12-03",
    "days_vacant": 1,
-   "next_arrival": "2027-01-01",
+   "next_arrival": "2026-12-25",
    "last_inspection": null,
    "last_inspector": null
   },
