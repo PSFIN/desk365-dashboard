@@ -82,6 +82,20 @@ async function signInAsStub() {
     if (name === 'restore_ticket') { window.__trash.delete(args.p_n); return { data: null, error: null }; }
     if (name === 'ticket_filter_options') return { data: { status: ['Closed', 'Open', 'Resolved'], category: ['Accounting', 'Maintenance', 'Marketing'], assigned: ['j.rushton@choosegulfcoast.com'], group: [] }, error: null };
     if (name === 'staff_directory') return { data: people, error: null };
+    if (name === 'meeting_items_about_me') {   // items naming me; outside = from meetings I was not in
+      const L = 'lead-1204', when = new Date(Date.now() - 1 * 86400000).toISOString();
+      const st = (k, i) => stat.find(x => x.meeting_key === k && x.kind === 'action' && x.idx === i);
+      const out = [[L, 'Leadership Meeting', 7, 'Beth', 'Follow up with Shinod on automatically pulling the to-do completion percentage into the leadership scorecard', 'This afternoon'], [L, 'Leadership Meeting', 18, null, "Review Shinod's dashboard and send feedback", 'Early next week']]
+        .map(([k, t, i, o, task, due]) => ({ meeting_key: k, title: t, ended_at: when, kind: 'action', idx: i, task, owner: o, due, outside: true, resolved: !!(st(k, i) || {}).resolved, resolved_by: (st(k, i) || {}).resolved_by || null, resolved_at: null }));
+      const inside = [{ meeting_key: 'm3', title: 'Revenue Management Weekly Huddle', ended_at: when, kind: 'action', idx: 1, task: 'Check owner statement dates', owner: 'Shinod', due: null, outside: false, resolved: false, resolved_by: null, resolved_at: null },
+                      { meeting_key: 'm5', title: 'Leadership Meeting', ended_at: when, kind: 'action', idx: 0, task: 'Share the budget deck with Shinod', owner: 'Beth Evans', due: null, outside: false, resolved: false, resolved_by: null, resolved_at: null }];
+      return { data: [...out, ...inside], error: null };
+    }
+    if (name === 'set_meeting_item_about_me') {
+      const i = stat.findIndex(s => s.meeting_key === args.p_key && s.kind === 'action' && s.idx === args.p_idx);
+      if (i >= 0) stat[i].resolved = args.p_resolved; else stat.push({ meeting_key: args.p_key, kind: 'action', idx: args.p_idx, resolved: args.p_resolved, resolved_by: 's.vengaloor@choosegulfcoast.com', resolved_at: new Date().toISOString() });
+      return { data: null, error: null };
+    }
     if (name === 'set_meeting_item') {
       const i = stat.findIndex(s => s.meeting_key === args.p_key && s.kind === args.p_kind && s.idx === args.p_idx);
       if (i >= 0) stat[i].resolved = args.p_resolved; else stat.push({ meeting_key: args.p_key, kind: args.p_kind, idx: args.p_idx, resolved: args.p_resolved, resolved_by: 's.vengaloor@choosegulfcoast.com', resolved_at: new Date().toISOString() });

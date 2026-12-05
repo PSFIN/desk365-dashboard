@@ -208,7 +208,7 @@ function paintDashboard(d) {
     Charts.kpi({ href: ticketsHref({ view: 'active', assignee: state.email || '__me__' }), label: 'Assigned to me', value: t.mine, icon: 'user', tone: 'good', sub: 'your open + pending tickets' }),
     Charts.kpi({ href: ticketsHref(since ? { view: 'all', from: since } : { view: 'all' }), label: 'Created', value: p.created, icon: 'plus', tone: 'brass', delta: days ? delta(p.created, p.created_prev, null) : null, sub: periodName }),
     Charts.kpi({ href: ticketsHref({ view: 'closed' }), label: 'Closed or resolved', value: p.closed, icon: 'check', tone: 'good', delta: days ? delta(p.closed, p.closed_prev, true) : null, sub: p.median_days_to_close != null ? `typically in ${p.median_days_to_close} days` : periodName }),
-    Charts.kpi({ href: '#/meetings?tab=items&items=open&mine=1', label: 'My meeting action items', value: mt == null ? '…' : mt, icon: 'checks', tone: 'accent', sub: 'open, from meetings you attended' }),
+    Charts.kpi({ href: '#/meetings?tab=items&items=open&mine=1', label: 'My meeting action items', value: mt == null ? '…' : mt, icon: 'checks', tone: 'accent', sub: 'open, owned by or naming you' }),
   ].join('');
 
   const gran = d.gran;
