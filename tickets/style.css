@@ -351,3 +351,36 @@ button.mini { padding: 3px 11px; font-size: 12px; border-radius: 999px; }
 button.mini.danger { color: var(--bad); border-color: color-mix(in srgb, var(--bad) 35%, transparent); }
 button.mini.danger:hover:not(:disabled) { background: color-mix(in srgb, var(--bad) 10%, transparent); }
 td .note { font-size: 11px; margin: 1px 0 3px; }
+
+/* =====================  tabs and My day  ===================== */
+.tabs { display: inline-flex; gap: 2px; max-width: 100%; margin-bottom: 20px; padding: 3px; border: 1px solid var(--hair); border-radius: 999px; background: var(--paper-2); }
+.tabs a { padding: 7px 20px; border-radius: 999px; color: var(--muted); font-weight: 700; text-decoration: none; white-space: nowrap; }
+.tabs a:hover { color: var(--ink); }
+.tabs a.on { background: var(--brand-grad); color: #fff; box-shadow: 0 2px 10px var(--brand-glow); }
+body.authed.nopanel .shell { display: block; }
+body.nopanel #app { max-width: 1240px; margin: 0 auto; }
+.md-date { margin-left: 6px; font-size: 16px; font-weight: 600; letter-spacing: 0; color: var(--muted); white-space: nowrap; }
+.md-kpis .kpi.tone-bad .kpi-value { color: var(--bad); }
+#viewMyday .card h3 { margin-bottom: 10px; }
+#viewMyday .card h3 + .hint { margin-top: -8px; }
+#viewMyday .attn a { grid-template-columns: auto minmax(0, 1fr) auto; }
+#viewMyday .attn.two a { grid-template-columns: minmax(0, 1fr) auto; }
+.badge.pb-item { color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); border-color: color-mix(in srgb, var(--accent) 25%, transparent); }
+.md-attention .badge { min-width: 92px; justify-content: center; }
+.mditem { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 10px; align-items: start; padding: 8px; border-radius: 10px; }
+.mditem .task { font-weight: 700; font-size: 13.5px; overflow-wrap: anywhere; }
+.mditem .sub { color: var(--muted); font-size: 12px; font-weight: 600; }
+.mditem .sub a { color: var(--accent); text-decoration: none; } .mditem .sub a:hover { text-decoration: underline; }
+.mditem.done .task { text-decoration: line-through; color: var(--muted); }
+.md-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 10px; }
+.md-foot .more { margin-top: 0; }
+.md-empty { margin: 0; padding: 14px 0; color: var(--muted); font-weight: 600; text-align: center; }
+.md-end { margin: 22px 0 0; text-align: center; color: var(--muted); font-weight: 600; }
+.md-end a { color: var(--accent); font-weight: 700; text-decoration: none; } .md-end a:hover { text-decoration: underline; }
+@media (max-width: 600px) {
+  .md-date { display: block; margin-left: 0; font-size: 14px; } .md-dot { display: none; }
+  .tabs { display: flex; } .tabs a { flex: 1; padding: 7px 8px; text-align: center; }
+  #viewMyday .attn .t b, #viewMyday .attn .t span { white-space: normal; overflow-wrap: anywhere; }
+  #viewMyday .md-attention .attn a { grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "pill age" "text text"; row-gap: 4px; }
+  .md-attention .badge { grid-area: pill; min-width: 0; justify-self: start; } .md-attention .age { grid-area: age; justify-self: end; } .md-attention .t { grid-area: text; }
+}

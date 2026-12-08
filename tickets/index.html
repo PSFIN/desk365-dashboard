@@ -20,7 +20,7 @@
   <button id="menuBtn" class="icon menu-btn hidden" type="button" aria-label="Open menu" aria-controls="side" aria-expanded="false">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
   </button>
-  <a class="brand" href="#/dashboard" aria-label="Dashboard">
+  <a class="brand" href="#/myday" aria-label="My day">
     <img src="/gulf-coast-logo.png" alt="Gulf Coast Property Management">
     <span><span class="t1">Tickets</span><span class="t2">Gulf Coast Property Management</span></span>
   </a>
@@ -58,13 +58,20 @@
       <p id="deniedText">Your email isn't on the staff list. Ask an admin to add you.</p>
     </section>
 
-    <!-- the app: three screens -->
+    <!-- the app: three tabs. My day (home); All tickets (dashboard + ticket list); Meetings -->
     <section id="app" class="hidden">
-      <div id="viewDashboard" class="view"></div>
+      <nav class="tabs" id="tabs" aria-label="Sections">
+        <a href="#/myday" data-tab="myday">My day</a>
+        <a href="#/dashboard" data-tab="all">All tickets</a>
+        <a href="#/meetings" data-tab="meetings">Meetings</a>
+      </nav>
+      <div id="viewMyday" class="view"></div>
+
+      <div id="viewDashboard" class="view hidden"></div>
 
       <div id="viewTickets" class="view hidden">
         <div class="pagehead">
-          <div><p class="eyebrow" id="listEyebrow">Tickets</p><h1 id="listTitle">All tickets</h1><p class="sub" id="listSub"></p></div>
+          <div><p class="eyebrow" id="listEyebrow">Tickets</p><h1 id="listTitle">Every ticket</h1><p class="sub" id="listSub"></p></div>
           <div class="actions"><button class="primary" id="newTicket">+ New ticket</button></div>
         </div>
         <div class="activefilters" id="activeFilters"></div>
@@ -107,7 +114,7 @@
 
       <div id="viewMeetings" class="view hidden">
         <div class="pagehead">
-          <div><p class="eyebrow">Meetings</p><h1>Meeting insights</h1><p class="sub">AI notes from the meetings you attended. Only you and the other attendees can see them. If a meeting you were not in names you in an action item, just that one line appears under Action items.</p></div>
+          <div><p class="eyebrow">Meetings</p><h1>Meeting insights</h1><p class="sub">AI notes from the meetings you attended. Only you and the other attendees can see them. If an action item from a meeting you were not in is yours, just that one line appears under Action items.</p></div>
           <div class="seg" id="mPeriod" role="group" aria-label="Time period"></div>
         </div>
         <div id="mDash"></div>
@@ -136,5 +143,6 @@
 <script src="/app.js"></script>
 <script src="/dashboard.js"></script>
 <script src="/meetings.js"></script>
+<script src="/myday.js"></script>
 </body>
 </html>

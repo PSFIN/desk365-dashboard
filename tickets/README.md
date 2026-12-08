@@ -1,6 +1,6 @@
 # Gulf Coast ticket system (replacement for Desk365)
 
-A static single-page app (`tickets/index.html` + `style.css` + four small scripts) backed by the Supabase project `gulfcoast-tickets`. No build step.
+A static single-page app (`tickets/index.html` + `style.css` + five small scripts) backed by the Supabase project `gulfcoast-tickets`. No build step.
 Sign-in is **Microsoft** (company work accounts, via Supabase's Azure provider, like the meetings tool); what each person can do is decided by the database (row-level security),
 not by the page. The page contains only Supabase's public key.
 
@@ -11,7 +11,8 @@ not by the page. The page contains only Supabase's public key.
 | Desk365 history and live mirror (9,704 tickets so far) | Done. Search, filter, sort, open any ticket. A timer on the server copies new and changed Desk365 tickets every 10 minutes (see "Moving off Desk365"). |
 | Create a ticket (subject, description, category, priority, assignee, contact, files) | Done. Numbers start at **100001**. |
 | Work a ticket: reply, internal note, status, priority, category, assignee, due date, files | Done. Every change is logged in the conversation. |
-| Dashboard (the default screen): KPI cards, tickets-over-time, status / priority donuts, categories, workload per person, ticket age, needs-attention list. **Every number, bar and slice is a link** to the matching ticket list. | Done. |
+| **My day** (the default screen): greeting, four counters (my open tickets, due or overdue, my action items, watching), needs attention, my tickets, my action items with tick-off, watching, recent meetings; admins also get open tickets per person. One database call, `my_day()`. | Built, **not yet published** (see "Publishing My day"). |
+| Dashboard (the "All tickets" tab): KPI cards, tickets-over-time, status / priority donuts, categories, workload per person, ticket age, needs-attention list. **Every number, bar and slice is a link** to the matching ticket list. | Done. |
 | Trash: "Move to Trash" in any ticket, Trash view in the left panel (with count), Restore from the list or the ticket, Undo toast. Nothing is deleted; every trash/restore keeps who and when. Trashed tickets vanish from lists, counts and charts. | Done. |
 | Left panel: Overview, ticket views with live counts, active tickets per category, meetings links | Done. Menu button + slide-out on phones. |
 | Meetings tab: AI notes from the meeting notes tool, private to attendees. Opens on charts (meetings per week, open vs resolved, items per person, most frequent meetings, "follow up first"); every chart filters the lists below. **Action items and open questions can be marked resolved** (with Undo). | Done. |
@@ -23,7 +24,7 @@ not by the page. The page contains only Supabase's public key.
 
 | File | What |
 |---|---|
-| `tickets/index.html`, `style.css`, `app.js` (sign-in, ticket list, ticket drawer, new ticket), `dashboard.js` (router, left panel, dashboard), `charts.js` (SVG/HTML charts: donut, bars, columns, KPI cards), `meetings.js` (meetings screens and resolve) (+ `gulf-coast-logo.png`, `fonts/`) | The whole UI. Same look as the meetings tool (Plus Jakarta Sans, coastal blue / sunset accent, frosted cards, light + dark). Fonts are self-hosted. Loading feedback: a top progress bar tied to real network requests, skeleton placeholders, button spinners, and a splash while sign-in is checked. |
+| `tickets/index.html`, `style.css`, `app.js` (sign-in, ticket list, ticket drawer, new ticket), `dashboard.js` (router, left panel, dashboard), `charts.js` (SVG/HTML charts: donut, bars, columns, KPI cards), `meetings.js` (meetings screens and resolve), `myday.js` (the home page) (+ `gulf-coast-logo.png`, `fonts/`) | The whole UI. Same look as the meetings tool (Plus Jakarta Sans, coastal blue / sunset accent, frosted cards, light + dark). Fonts are self-hosted. Loading feedback: a top progress bar tied to real network requests, skeleton placeholders, button spinners, and a splash while sign-in is checked. |
 | `supabase/phase1_access.sql` | Staff allow-list, helper functions, archive read access. |
 | `supabase/phase1b_meetings.sql` | `meeting_notes` (private to attendees). |
 | `supabase/phase1c_staff_sync.sql` | Columns for the daily Microsoft 365 staff sync. |
@@ -37,12 +38,47 @@ not by the page. The page contains only Supabase's public key.
 | `supabase/phase3j_watchers.sql` | **Watching**: `ticket_watchers` (who watches which ticket number), `watch_ticket()` / `unwatch_ticket()`, `watched_tickets` view, `ticket_view_counts()` also returns `watching`. Desk365's watcher lists were copied in, and anyone newly added in Desk365 is copied by a trigger while the mirror runs (removals in Desk365 are not mirrored). You can add or remove only yourself. |
 | `supabase/phase3i_mine_all.sql` | "Assigned to me" lists every status you own (Open, Pending, Resolved, Closed); `ticket_view_counts()` adds `mine_all` for its count. The dashboard card still counts Open + Pending and opens that subset. |
 | `supabase/phase3h_trash.sql` | `ticket_trash` (history of trash / restore), `all_tickets` now hides trashed tickets, `trashed_tickets` view, `trash_ticket()` / `restore_ticket()`, `ticket_view_counts()` also returns `trash`. Anyone who can see a ticket can trash or restore it. |
+| `supabase/phase5a_action_items.sql` | `meeting_action_items` (one row per action item, written by the Gulf Coast Notes worker; each person can read only the rows that list them), `my_action_items()` (the one rule for what is "mine"), owner-name matching. See "The worker's table". |
+| `supabase/phase5b_my_day.sql` | `due_date` on `all_tickets` / `watched_tickets`; `my_day()`. Run after 5a (and again if phase3g or 3h is ever re-run). |
+| `supabase/tests/run_phase5.sh` | Tests 5a + 5b against the project inside one transaction that is always undone. |
 | `supabase/phase3e_timezones.sql` | Desk365 times are UTC; the combined view returns real timestamps. |
 | `archive/sync_desk365.py` + `archive/deploy_sync.sh` | The Desk365 -> in-house mirror (runs on the server every 10 minutes). |
 | `deploy/tickets/` | Caddy block + `deploy.sh` that publishes the page. |
 
-All SQL is already applied to the live project and is safe to re-run. The notes server (repo `gulf-coast-notes`)
+All SQL except `phase5a` and `phase5b` is already applied to the live project; all of it is safe to re-run. The notes server (repo `gulf-coast-notes`)
 does the Microsoft 365 work: daily staff sync, copying meeting recaps, and (when enabled) sending notifications.
+
+## Publishing My day
+
+Database first, then the page (the page calls `my_day()` and `my_action_items()`, which do not exist before):
+
+1. Apply `supabase/phase5a_action_items.sql`, then `supabase/phase5b_my_day.sql`.
+2. `deploy/tickets/deploy.sh`.
+
+The old page keeps working between the two steps.
+
+## The worker's table: `public.meeting_action_items`
+
+Written by the Gulf Coast Notes worker with the **service key**. Signed-in people can only read rows that list them.
+
+| Column | Type | Notes |
+|---|---|---|
+| `id` | text, primary key | `<meeting_key>#<index>`; index = 0-based position in `recap.action_items` |
+| `meeting_key` | text, required | must already exist in `meeting_notes` (save the meeting first) |
+| `idx` | integer | filled by the database from `id`; do not send it |
+| `meeting_title` | text, required | |
+| `meeting_start` | timestamptz, required | |
+| `task` | text, required | |
+| `due` | text | as written in the notes |
+| `due_date` | date | optional; send it when the due date is certain |
+| `owner_name` | text | |
+| `assignee_emails` | text[] | stored lowercased |
+| `created_at` | timestamptz | filled by the database |
+
+* When a meeting is reprocessed, keep the item order and delete rows that no longer exist (done marks are tied to the position).
+* Send rows for **every** item of a meeting, or none: once a meeting has any rows here, only these rows decide who the items belong to.
+* **Done** is stored in `meeting_item_status` as (`meeting_key`, `kind = 'action'`, `idx`), the same record the Meetings tab uses.
+  Attendees and listed assignees can read and change it; an assignee who did not attend can touch only their own items.
 
 ## Who can do what
 
@@ -54,7 +90,7 @@ does the Microsoft 365 work: daily staff sync, copying meeting recaps, and (when
 * The server, not the page, sets who did something and when, so it can't be faked.
 * **Files**: up to 5 per upload, 10 MB each; PDF, images, Word, Excel, PowerPoint, CSV, text only. Private bucket,
   60-second download links. Only people who can see the ticket can open its files.
-* **Meetings**: only attendees, no admin override. Transcripts are never stored here.
+* **Meetings**: only attendees, no admin override. Someone who did not attend sees only the single action-item lines that are theirs. Transcripts are never stored here.
 
 ## Notifications
 

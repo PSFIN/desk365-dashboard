@@ -1,14 +1,18 @@
 /* Navigation: hash router, left panel, ticket dashboard, ticket-list header.
-   Screens: #/dashboard (home), #/tickets?...filters, #/meetings?...filters, and #123 for a ticket on top of any screen.
+   Screens: #/myday (home), #/dashboard and #/tickets?...filters (the "All tickets" tab), #/meetings?...filters,
+   and #123 for a ticket on top of any screen.
    Every chart / number links to #/tickets?... so a click always lands on the matching tickets. */
 
 const VIEW_LABELS = {
-  all: 'All tickets', active: 'Active tickets', open: 'Open', pending: 'Pending', mine: 'Assigned to me', watching: 'Watching',
+  all: 'Every ticket', myopen: 'My open tickets', due: 'Due or overdue', watchopen: 'Watching, assigned to others', active: 'Active tickets', open: 'Open', pending: 'Pending', mine: 'Assigned to me', watching: 'Watching',
   unassigned: 'Unassigned', urgent: 'Urgent & High', resolved: 'Resolved', closed: 'Closed', trash: 'Trash',
 };
 const VIEW_HINTS = {
   all: 'Everything, newest first: the Desk365 history plus tickets created here.',
   active: 'Tickets that are still being worked: Open and Pending.',
+  myopen: 'Open and Pending tickets assigned to you.',
+  due: 'Your Open and Pending tickets that are due today or earlier.',
+  watchopen: 'Open and Pending tickets you watch that are assigned to someone else, or to nobody.',
   open: 'Tickets waiting for someone to pick them up or reply.',
   pending: 'Tickets waiting on someone else before work can continue.',
   mine: 'Every ticket assigned to you: Open, Pending, Resolved and Closed.',
@@ -25,7 +29,7 @@ const CAT_COLORS = ['#0a73e0', '#f26f21', '#0ea5a4', '#8b5cf6', '#e11d48', '#16a
 const AGE_COLORS = ['var(--good)', '#84cc16', '#eab308', '#f97316', 'var(--bad)'];
 const DASH_PERIODS = [[7, '7 days'], [30, '30 days'], [90, '90 days'], [365, '12 months'], [0, 'All time']];
 
-state.route = null; state.routeHash = '#/dashboard'; state.dashDays = 30; state.dash = null;
+state.route = null; state.routeHash = '#/myday'; state.dashDays = 30; state.dash = null;
 const ticketsHref = obj => '#/tickets?' + new URLSearchParams(obj).toString();
 const etToday = () => new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
 const who = email => email ? (typeof personName === 'function' ? personName(email) : name(email)) : 'Unassigned';
@@ -35,24 +39,30 @@ function parseRoute() {
   const raw = location.hash.replace(/^#\/?/, '');
   if (/^\d+$/.test(raw)) return { ticket: Number(raw) };
   const [path, qs = ''] = raw.split('?');
-  return { route: ['dashboard', 'tickets', 'meetings'].includes(path) ? path : 'dashboard', params: new URLSearchParams(qs) };
+  return { route: ['myday', 'dashboard', 'tickets', 'meetings'].includes(path) ? path : 'myday', params: new URLSearchParams(qs) };
 }
 function applyRoute() {
   if (!state.staff) return;
   const r = parseRoute();
   if (r.ticket) {                                   // #123: the ticket opens over whatever screen is underneath
     if (state.openTicket !== r.ticket) openTicket(r.ticket);
-    if (!state.route) showRoute('dashboard', new URLSearchParams());
+    if (!state.route) showRoute('myday', new URLSearchParams());
     return;
   }
   if (state.openTicket) { show('overlay', false); show('drawer', false); state.openTicket = null; }
-  state.routeHash = r.route === 'dashboard' && !location.hash ? '#/dashboard' : (location.hash || '#/dashboard');
+  state.routeHash = location.hash || '#/myday';
   showRoute(r.route, r.params);
 }
 function showRoute(route, params) {
   state.route = route;
-  ['dashboard', 'tickets', 'meetings'].forEach(v => show('view' + v[0].toUpperCase() + v.slice(1), v === route));
-  if (route === 'dashboard') renderDashboard();
+  ['myday', 'dashboard', 'tickets', 'meetings'].forEach(v => show('view' + v[0].toUpperCase() + v.slice(1), v === route));
+  const tab = route === 'myday' ? 'myday' : route === 'meetings' ? 'meetings' : 'all';
+  document.querySelectorAll('#tabs a').forEach(a => { const on = a.dataset.tab === tab; a.classList.toggle('on', on); on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
+  const panel = route !== 'myday';                  // My day is just yours: no left panel
+  show('side', panel); show('menuBtn', panel); document.body.classList.toggle('nopanel', !panel);
+  if (panel) loadPanelData();
+  if (route === 'myday') renderMyDay();
+  else if (route === 'dashboard') renderDashboard();
   else if (route === 'tickets') applyTicketParams(params);
   else applyMeetingParams(params);
   renderSidebar(); closeSide();
@@ -75,7 +85,7 @@ function renderSidebar() {
     <button class="primary newbtn" id="sideNew" type="button">${Charts.icon('plus', 17)} New ticket</button>
     <div class="grp"><h4>Overview</h4>${nav({ href: '#/dashboard', ic: 'layout', label: 'Dashboard', active: state.route === 'dashboard' })}</div>
     <div class="grp"><h4>Tickets</h4>
-      ${view('all', 'inbox', 'All tickets', 'all')}
+      ${view('all', 'inbox', 'Every ticket', 'all')}
       ${view('active', 'active', 'Open + Pending', 'active')}
       ${view('open', 'dot', 'Open', 'open')}
       ${view('pending', 'clock', 'Pending', 'pending')}
@@ -159,7 +169,7 @@ function updateListHeader() {
 // the list's own controls update the address as they change (app.js calls loadTickets, which calls syncTicketsHash)
 
 /* ---------------------------------------------------------------- ticket dashboard */
-function invalidateDash() { state.dash = null; if (state.route === 'dashboard') renderDashboard(); }
+function invalidateDash() { state.dash = null; if (state.route === 'dashboard') renderDashboard(); invalidateMyDay(); }
 $('viewDashboard').addEventListener('click', e => {
   const b = e.target.closest('[data-days]'); if (!b) return;
   state.dashDays = Number(b.dataset.days); state.dash = null; renderDashboard();

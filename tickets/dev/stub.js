@@ -2,7 +2,7 @@
    preview without signing in. Load it in the browser console on the local preview:
        eval(await (await fetch('/dev/stub.js')).text()); await signInAsStub();
    deploy/tickets/deploy.sh does not upload this folder. */
-async function signInAsStub() {
+async function signInAsStub(opts = {}) {     // { empty: true } = a person with no tickets, items or meetings
   document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') === 'dark' ? 'dark' : 'light');
   const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
   const dayList = Array.from({ length: 31 }, (_, i) => Charts.addDays(today, i - 30));
@@ -40,7 +40,7 @@ async function signInAsStub() {
   const realFrom = window.__realFrom || (window.__realFrom = sb.from.bind(sb));
   window.__queries = []; window.__rpcCalls = []; window.__stubStatus = stat; window.__stubMeetings = mts;
   sb.from = t => {
-    if (t === 'staff') { const c = { select: () => c, eq: () => c, maybeSingle: async () => ({ data: { email: 's.vengaloor@choosegulfcoast.com', full_name: 'Shinod Vengaloor', is_admin: true }, error: null }) }; return c; }
+    if (t === 'staff') { const c = { select: () => c, eq: () => c, maybeSingle: async () => ({ data: { email: 's.vengaloor@choosegulfcoast.com', full_name: 'Shinod Vengaloor', is_admin: !opts.empty }, error: null }) }; return c; }
     if (t === 'meeting_notes') return { select: () => ({ order: () => ({ limit: async () => ({ data: mts, error: null }) }) }) };
     if (t === 'meeting_item_status') return { select: () => ({ limit: async () => ({ data: stat, error: null }) }) };
     if (t === 'ticket_categories') return { select: () => ({ eq: () => ({ order: async () => ({ data: [{ name: 'Maintenance' }, { name: 'Accounting' }], error: null }) }) }) };
@@ -72,6 +72,35 @@ async function signInAsStub() {
       rec.push(m + '(' + a.map(x => JSON.stringify(x)).join(',') + ')'); return q; } });
     return q;
   })(sb.from);
+  // My day and "my action items", the way the database functions answer. opts.empty = someone with nothing at all.
+  const myItems = () => {
+    if (opts.empty) return [];
+    const st = (k, i) => stat.find(x => x.meeting_key === k && x.kind === 'action' && x.idx === i) || {};
+    const row = (key, title, ended_at, idx, owner, task, due, attended, due_date) => ({ meeting_key: key, idx, title, ended_at, task, owner, due, due_date: due_date || null, attended,
+      owner_is_me: /^shinod/i.test(owner || ''), resolved: !!st(key, idx).resolved, resolved_by: st(key, idx).resolved_by || null, resolved_at: st(key, idx).resolved_at || null });
+    const soon = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' }), yesterday = new Date(Date.now() - 86400000).toISOString();
+    const inside = mts.flatMap(m => m.recap.action_items.map((a, i) => /shinod/i.test((a.owner || '') + ' ' + a.task) ? row(m.key, m.title, m.ended_at, i, a.owner, a.task, a.due, true, m.key === 'm1' && i === 0 ? soon : null) : null).filter(Boolean));
+    const outside = [row('lead-1204', 'Leadership Meeting', yesterday, 7, 'Beth', 'Follow up with Shinod on automatically pulling the to-do completion percentage into the leadership scorecard', 'This afternoon', false),
+                     row('lead-1204', 'Leadership Meeting', yesterday, 18, null, "Review Shinod's dashboard and send feedback", 'Early next week', false)];
+    return [...inside, ...outside].sort((a, b) => b.ended_at.localeCompare(a.ended_at));
+  };
+  const myDay = () => {
+    const none = { counts: { mine: 0, due: 0, items: 0, watching: 0 }, attention: [], tickets: [], watching: [], items_open: [], items_done: [], done_total: 0, meetings: [], team: null };
+    if (opts.empty) return none;
+    const all = myItems(), open = all.filter(i => !i.resolved), done = all.filter(i => i.resolved);
+    const t = (n, subject, status, priority, daysAgo) => ({ n, subject, status, priority, updated_on: new Date(Date.now() - daysAgo * 86400000).toISOString(), due_date: new Date(Date.now() + (3 - daysAgo) * 86400000).toISOString() });
+    const tickets = [t(9744, 'Peace In The Palms | Amenities inquiry', 'Open', 20, 0), t(9741, 'Sandy Pointe | Hole in the pool bed', 'Open', 5, 1), t(9733, 'Refund check request', 'Pending', 1, 2), t(9702, 'AI Rank social post for GCPM', 'Open', 10, 4), t(9688, 'Post arrival call', 'Open', 1, 6), t(8866, 'Owner statement dispute: October payout', 'Open', 1, 30)];
+    return { counts: { mine: 11, due: 2, items: open.length, watching: 2 },
+      attention: [{ type: 'overdue', n: 8866, subject: 'Owner statement dispute: October payout', when: new Date(Date.now() - 27 * 86400000).toISOString() },
+        { type: 'high', n: 9744, subject: 'Peace In The Palms | Amenities inquiry', priority: 20, when: new Date().toISOString() },
+        ...open.filter(i => i.due_date).map(i => ({ type: 'item', key: i.meeting_key, idx: i.idx, subject: i.task, title: i.title, due_date: i.due_date, attended: i.attended }))].slice(0, 5),
+      tickets,
+      watching: [{ n: 9744, subject: 'Peace In The Palms | Amenities inquiry', status: 'Open', updated_on: new Date().toISOString(), assigned_to: 'j.rushton@choosegulfcoast.com', assignee: 'Jessica Rushton' },
+        { n: 9743, subject: 'Sandy Pointe | Hole in the pool bed', status: 'Pending', updated_on: new Date(Date.now() - 86400000).toISOString(), assigned_to: null, assignee: null }],
+      items_open: open.slice(0, 8), items_done: done.slice(0, 8), done_total: done.length,
+      meetings: mts.slice(0, 5).map(m => ({ key: m.key, title: m.title, ended_at: m.ended_at })),
+      team: [['Juan Mesa Sierra', 'j.messasierra', 21], ['Jessica Rushton', 'j.rushton', 11], ['Lei Brigida', 'l.brigida', 11], ['Heather McNamara', 'h.mcnamara', 10], [null, null, 8], ['Dave Husak', 'd.husak', 7], ['Beth Evans', 'b.evans', 7], ['Sandra Soria Frausto', 's.soriafrausto', 6]].map(([name, e, n]) => ({ name, email: e ? e + '@choosegulfcoast.com' : null, n })) };
+  };
   sb.rpc = async (name, args) => {
     window.__rpcCalls.push(name + (args ? ' ' + JSON.stringify(args) : ''));
     if (name === 'ticket_dashboard') return { data: dash(), error: null };
@@ -82,15 +111,8 @@ async function signInAsStub() {
     if (name === 'restore_ticket') { window.__trash.delete(args.p_n); return { data: null, error: null }; }
     if (name === 'ticket_filter_options') return { data: { status: ['Closed', 'Open', 'Resolved'], category: ['Accounting', 'Maintenance', 'Marketing'], assigned: ['j.rushton@choosegulfcoast.com'], group: [] }, error: null };
     if (name === 'staff_directory') return { data: people, error: null };
-    if (name === 'meeting_items_about_me') {   // items naming me; outside = from meetings I was not in
-      const L = 'lead-1204', when = new Date(Date.now() - 1 * 86400000).toISOString();
-      const st = (k, i) => stat.find(x => x.meeting_key === k && x.kind === 'action' && x.idx === i);
-      const out = [[L, 'Leadership Meeting', 7, 'Beth', 'Follow up with Shinod on automatically pulling the to-do completion percentage into the leadership scorecard', 'This afternoon'], [L, 'Leadership Meeting', 18, null, "Review Shinod's dashboard and send feedback", 'Early next week']]
-        .map(([k, t, i, o, task, due]) => ({ meeting_key: k, title: t, ended_at: when, kind: 'action', idx: i, task, owner: o, due, outside: true, resolved: !!(st(k, i) || {}).resolved, resolved_by: (st(k, i) || {}).resolved_by || null, resolved_at: null }));
-      const inside = [{ meeting_key: 'm3', title: 'Revenue Management Weekly Huddle', ended_at: when, kind: 'action', idx: 1, task: 'Check owner statement dates', owner: 'Shinod', due: null, outside: false, resolved: false, resolved_by: null, resolved_at: null },
-                      { meeting_key: 'm5', title: 'Leadership Meeting', ended_at: when, kind: 'action', idx: 0, task: 'Share the budget deck with Shinod', owner: 'Beth Evans', due: null, outside: false, resolved: false, resolved_by: null, resolved_at: null }];
-      return { data: [...out, ...inside], error: null };
-    }
+    if (name === 'my_action_items') return { data: myItems(), error: null };
+    if (name === 'my_day') return { data: myDay(), error: null };
     if (name === 'set_meeting_item_about_me') {
       const i = stat.findIndex(s => s.meeting_key === args.p_key && s.kind === 'action' && s.idx === args.p_idx);
       if (i >= 0) stat[i].resolved = args.p_resolved; else stat.push({ meeting_key: args.p_key, kind: 'action', idx: args.p_idx, resolved: args.p_resolved, resolved_by: 's.vengaloor@choosegulfcoast.com', resolved_at: new Date().toISOString() });
@@ -103,7 +125,7 @@ async function signInAsStub() {
     }
     return { data: null, error: null };
   };
-  if (!location.hash) location.hash = '#/dashboard';
+  if (!location.hash) location.hash = '#/myday';
   await route({ user: { id: 'u1', email: 's.vengaloor@choosegulfcoast.com' } });
   await new Promise(r => setTimeout(r, 900));
   return 'signed in as stub';

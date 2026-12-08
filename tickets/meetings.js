@@ -4,7 +4,8 @@
 let meetings = null;            // meeting_notes rows (only meetings the signed-in person attended)
 let itemStatus = new Map();     // "meetingKey|kind|idx" -> { resolved, by, at }
 let allItems = [];              // every action item / open question, flattened (+ items from meetings you were not in that name you)
-let aboutMe = new Set();        // itemKeys of action items that name you (owner or task), from any meeting
+let aboutMe = new Set();        // itemKeys of your action items (from any meeting), as decided by the database
+let ownedByMe = new Set();      // ... and of those, the ones you are the owner of
 const MP = { period: 30, tab: 'meetings', items: 'all', owner: '', mine: false, week: '', series: '', q: '' };
 const MPERIODS = [[30, '30 days'], [90, '90 days'], [0, 'All time']];
 const whenFmtMeeting = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', dateStyle: 'medium', timeStyle: 'short' });
@@ -12,25 +13,21 @@ const mdate = ts => whenFmtMeeting.format(new Date(ts));
 const etDate = ts => new Date(ts).toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
 function weekStart(d) { const dow = new Date(d + 'T00:00:00Z').getUTCDay(); return Charts.addDays(d, -((dow + 6) % 7)); }   // Monday of that week
 
-function resetMeetings() { meetings = null; itemStatus = new Map(); allItems = []; aboutMe = new Set(); Object.assign(MP, { period: 30, tab: 'meetings', items: 'all', owner: '', mine: false, week: '', series: '', q: '' }); $('meetingList').innerHTML = ''; $('itemsList').innerHTML = ''; $('mDash').innerHTML = ''; }
+function resetMeetings() { meetings = null; itemStatus = new Map(); allItems = []; aboutMe = new Set(); ownedByMe = new Set(); Object.assign(MP, { period: 30, tab: 'meetings', items: 'all', owner: '', mine: false, week: '', series: '', q: '' }); $('meetingList').innerHTML = ''; $('itemsList').innerHTML = ''; $('mDash').innerHTML = ''; }
 
-// An action item is "yours" when its owner is your full name, or just your first name.
-function isMine(owner) {
-  const me = ((state.staff && state.staff.full_name) || '').trim().toLowerCase(), o = (owner || '').trim().toLowerCase();
-  if (!me || !o) return false;
-  return o === me || o === me.split(/\s+/)[0];
-}
 const itemKey = (key, kind, idx) => `${key}|${kind}|${idx}`;
 const statusOf = i => itemStatus.get(itemKey(i.key, i.kind, i.idx)) || { resolved: false };
-// "Mine" = you own it, OR the notes name you in it (e.g. owner Beth, "follow up with Shinod ..."). The server decides who is named.
-const mineItem = i => i.kind === 'action' && (isMine(i.owner) || aboutMe.has(itemKey(i.key, i.kind, i.idx)));
+// "Mine" = you own it, OR it names you (e.g. owner Beth, "follow up with Shinod ..."). One rule, in the database
+// (my_action_items), shared with My day so the counts agree.
+const mineItem = i => i.kind === 'action' && aboutMe.has(itemKey(i.key, i.kind, i.idx));
+const isMine = i => ownedByMe.has(itemKey(i.key, i.kind, i.idx));
 function meetingsOpenForMe() { return meetings == null ? null : allItems.filter(i => mineItem(i) && !statusOf(i).resolved).length; }
 
 async function loadMeetingsData() {
   const [m, s, about] = await Promise.all([
     sb.from('meeting_notes').select('key,title,ended_at,speakers,recap').order('ended_at', { ascending: false }).limit(500),
     sb.from('meeting_item_status').select('meeting_key,kind,idx,resolved,resolved_by,resolved_at').limit(10000),
-    sb.rpc('meeting_items_about_me'),      // only the single lines that name you; never the rest of a meeting you did not attend
+    sb.rpc('my_action_items'),             // only the single lines that are yours; never the rest of a meeting you did not attend
   ]);
   if (m.error) { meetings = []; $('mDash').innerHTML = `<div class="card w12"><h3>Couldn't load meetings</h3><p class="hint">${Charts.esc(m.error.message)}</p></div>`; return; }
   meetings = m.data;
@@ -45,6 +42,7 @@ async function loadMeetingsData() {
   itemStatus =new Map((s.data || []).map(r => [itemKey(r.meeting_key, r.kind, r.idx), { resolved: r.resolved, by: r.resolved_by, at: r.resolved_at }]));
   const aboutRows = about.error ? [] : (about.data || []);
   aboutMe = new Set(aboutRows.map(r => itemKey(r.meeting_key, 'action', r.idx)));
+  ownedByMe = new Set(aboutRows.filter(r => r.owner_is_me).map(r => itemKey(r.meeting_key, 'action', r.idx)));
   allItems = meetings.flatMap(mt => {
     const r = mt.recap || {};
     return [
@@ -52,8 +50,8 @@ async function loadMeetingsData() {
       ...(r.open_questions || []).map((q, idx) => ({ key: mt.key, title: mt.title, ended_at: mt.ended_at, kind: 'question', idx, task: q, owner: null, due: null })),
     ];
   });
-  // Items that name you from meetings you were NOT in: just the line, with the meeting's title and date for context.
-  aboutRows.filter(r => r.outside).forEach(r => {
+  // Your items from meetings you were NOT in: just the line, with the meeting's title and date for context.
+  aboutRows.filter(r => !r.attended).forEach(r => {
     allItems.push({ key: r.meeting_key, title: r.title, ended_at: r.ended_at, kind: 'action', idx: r.idx, task: r.task, owner: canon(r.owner), due: r.due || null, outside: true });
     itemStatus.set(itemKey(r.meeting_key, 'action', r.idx), { resolved: !!r.resolved, by: r.resolved_by, at: r.resolved_at });
   });
@@ -71,8 +69,10 @@ function applyMeetingParams(p) {
     period: p.has('days') ? Number(p.get('days')) : MP.period,
   });
   $('mq').value = MP.q;
+  jumpToList = p.get('show') === 'list';     // arrived from a My day card: land on the list, not on the charts above it
   renderMeetingsView();
 }
+let jumpToList = false;
 function mParams() {
   const o = {};
   if (MP.tab === 'items') o.tab = 'items';
@@ -130,6 +130,7 @@ function renderMeetingsView() {
   paintMeetingsFilters();
   paintMeetingsLists();
   syncMeetingsHash();
+  if (jumpToList) { jumpToList = false; setTimeout(() => window.scrollTo({ top: $('mTabs').getBoundingClientRect().top + window.scrollY - 80 }), 0); }
 }
 
 function paintMeetingsDash() {
@@ -200,7 +201,7 @@ function itemRow(i, compact) {
   return `<div class="irow ${done ? 'done' : ''}" data-ik="${Charts.esc(i.key)}" data-kind="${i.kind}" data-idx="${i.idx}">
     <button type="button" class="tick ${done ? 'on' : ''}" data-tick aria-pressed="${done}" aria-label="${done ? 'Re-open this item' : 'Mark this item resolved'}" title="${done ? 'Re-open' : 'Mark resolved'}">${Charts.icon('check', 14)}</button>
     <div><div class="task">${Charts.esc(i.task)}</div>
-      <div class="sub">${i.kind === 'question' ? 'Open question · ' : ''}${i.owner ? '<b>' + Charts.esc(i.owner) + '</b>' + (isMine(i.owner) ? ' (you)' : mineItem(i) ? ' (names you)' : '') + ' · ' : mineItem(i) ? '<b>No owner named</b> (names you) · ' : ''}${i.due ? 'due ' + Charts.esc(i.due) + ' · ' : ''}${i.outside ? `<span title="You were not in this meeting, so only this line is shown to you.">${Charts.esc(i.title)}</span>` : `<a href="#" data-open-meeting="${Charts.esc(i.key)}">${Charts.esc(i.title)}</a>`} · ${Charts.esc(mdate(i.ended_at).split(',').slice(0, 2).join(','))}${i.outside ? ' · <span class="chip" title="You were not in this meeting, so only this line is shown to you.">not your meeting</span>' : ''}</div></div>
+      <div class="sub">${i.kind === 'question' ? 'Open question · ' : ''}${i.owner ? '<b>' + Charts.esc(i.owner) + '</b>' + (isMine(i) ? ' (you)' : mineItem(i) ? ' (names you)' : '') + ' · ' : mineItem(i) ? '<b>No owner named</b> (names you) · ' : ''}${i.due ? 'due ' + Charts.esc(i.due) + ' · ' : ''}${i.outside ? `<span title="You were not in this meeting, so only this line is shown to you.">${Charts.esc(i.title)}</span>` : `<a href="#" data-open-meeting="${Charts.esc(i.key)}">${Charts.esc(i.title)}</a>`} · ${Charts.esc(mdate(i.ended_at).split(',').slice(0, 2).join(','))}${i.outside ? ' · <span class="chip" title="You were not in this meeting, so only this line is shown to you.">not your meeting</span>' : ''}</div></div>
     <div class="side-info">${done ? `Resolved${by ? ' by ' + Charts.esc(by) : ''}${st.at ? '<br>' + Charts.esc(mdate(st.at).split(',').slice(0, 2).join(',')) : ''}` : compact ? '' : 'Open'}</div></div>`;
 }
 
@@ -241,6 +242,7 @@ async function setItem(key, kind, idx, resolved, quiet) {
   const { error } = outside ? await sb.rpc('set_meeting_item_about_me', { p_key: key, p_idx: idx, p_resolved: resolved })
                             : await sb.rpc('set_meeting_item', { p_key: key, p_kind: kind, p_idx: idx, p_resolved: resolved });
   if (error) { before ? itemStatus.set(k, before) : itemStatus.delete(k); refreshMeetingScreens(key); toast("Couldn't save that: " + error.message); return; }
+  invalidateMyDay();
   if (!quiet) toast(resolved ? 'Marked resolved' : 'Re-opened', () => setItem(key, kind, idx, !resolved, true));
 }
 function refreshMeetingScreens(openKey) {
@@ -276,7 +278,7 @@ function openMeeting(key, keepScroll) {
     const i = { key, kind, idx, task: text, owner, due }, st = statusOf(i), on = st.resolved;
     return `<div class="ai ${mineItem(i) ? 'mine' : ''} ${on ? 'done' : ''}" data-ik="${Charts.esc(key)}" data-kind="${kind}" data-idx="${idx}">
       <button type="button" class="tick ${on ? 'on' : ''}" data-tick aria-pressed="${on}" aria-label="${on ? 'Re-open' : 'Mark resolved'}" title="${on ? 'Re-open' : 'Mark resolved'}">${Charts.icon('check', 14)}</button>
-      <div><div class="t">${Charts.esc(text)}</div><small>${owner ? Charts.esc(owner) + (isMine(owner) ? ' (you)' : mineItem(i) ? ' (names you)' : '') : kind === 'question' ? 'Open question' : mineItem(i) ? 'Unassigned (names you)' : 'Unassigned'}${due ? ' · due ' + Charts.esc(due) : ''}${on ? ' · resolved' + (st.by ? ' by ' + Charts.esc(who(st.by)) : '') : ''}</small></div></div>`;
+      <div><div class="t">${Charts.esc(text)}</div><small>${owner ? Charts.esc(owner) + (isMine(i) ? ' (you)' : mineItem(i) ? ' (names you)' : '') : kind === 'question' ? 'Open question' : mineItem(i) ? 'Unassigned (names you)' : 'Unassigned'}${due ? ' · due ' + Charts.esc(due) : ''}${on ? ' · resolved' + (st.by ? ' by ' + Charts.esc(who(st.by)) : '') : ''}</small></div></div>`;
   };
   const actions = (r.action_items || []).map((a, idx) => rowFor('action', idx, a.task, a.owner, a.due)).join('');
   const questions = (r.open_questions || []).map((q, idx) => rowFor('question', idx, q, null, null)).join('');

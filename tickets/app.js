@@ -97,7 +97,7 @@ async function route(session) {
   hideBoot();
   const uid = session ? session.user.id : null;
   if (state.uid !== uid) {                      // a different person (or sign-out): drop anything cached for the last one
-    state.uid = uid; formOpts = null; state.counts = null; state.view = 'all'; state.dash = null; state.staff = null; state.openTicket = null;
+    state.uid = uid; formOpts = null; state.counts = null; state.view = 'all'; state.dash = null; state.myday = null; state.mydayDone = false; state.panelLoaded = false; state.meetingsLoad = null; state.optionsLoaded = false; state.staff = null; state.openTicket = null;
     if (typeof resetMeetings === 'function') resetMeetings();
     $('drawer').innerHTML = ''; show('drawer', false); show('overlay', false);
   }
@@ -114,9 +114,26 @@ async function route(session) {
   state.staff = data;
   $('who').textContent = `${data.full_name || email}${data.is_admin ? ' · admin' : ''}`;
   document.body.classList.add('authed');
-  show('side', true); show('menuBtn', true); show('app', true);
+  show('app', true);
+  try {                                           // a link opened before sign-in comes back after it
+    const saved = sessionStorage.getItem('post_login_hash'); sessionStorage.removeItem('post_login_hash');
+    if (saved && (!location.hash || location.hash === '#')) history.replaceState(null, '', location.pathname + saved);
+  } catch (e) { /* nothing saved */ }
+  applyRoute();
+}
+/* What the other two tabs need (left-panel counts, meetings, filter lists, staff names). Fetched the first time one of
+   them is opened, so My day stays a single request. */
+function ensureMeetings() {
+  if (!state.meetingsLoad) state.meetingsLoad = loadMeetingsData();
+  return state.meetingsLoad;
+}
+function loadPanelData() {
+  if (state.panelLoaded) return;
+  state.panelLoaded = true;
+  const uid = state.uid;
   loadCounts();
-  if (typeof loadMeetingsData === 'function') loadMeetingsData();
+  ensureMeetings();
+  loadOptions();
   loadFormOptions().then(() => {                  // staff names, so charts say "Beth Evans" instead of "b.evans"
     if (state.uid !== uid) return;
     Charts.countUp.skip = true;
@@ -125,12 +142,6 @@ async function route(session) {
       if (state.route === 'meetings' && typeof renderMeetingsView === 'function' && meetings) renderMeetingsView();
     } finally { Charts.countUp.skip = false; }
   }).catch(() => { /* names fall back to the email prefix */ });
-  if (!state.optionsLoaded) await loadOptions();
-  try {                                           // a link opened before sign-in comes back after it
-    const saved = sessionStorage.getItem('post_login_hash'); sessionStorage.removeItem('post_login_hash');
-    if (saved && (!location.hash || location.hash === '#')) history.replaceState(null, '', location.pathname + saved);
-  } catch (e) { /* nothing saved */ }
-  applyRoute();
 }
 sb.auth.onAuthStateChange((_evt, session) => { setTimeout(() => route(session), 0); });
 setTimeout(() => { if (!booted) route(null); }, 8000);   // safety net: never leave the splash up forever
@@ -139,10 +150,12 @@ setTimeout(() => { if (!booted) route(null); }, 8000);   // safety net: never le
 async function loadOptions() {
   const { data, error } = await sb.rpc('ticket_filter_options');
   if (error || !data) return;
+  const chosen = ['fStatus', 'fCategory', 'fAssigned'].map(id => [id, $(id).value]);   // a link may already have set a filter
   ['fStatus', 'fCategory', 'fAssigned'].forEach(id => [...$(id).options].forEach(o => { if (o.value !== '' && o.value !== '__me__') o.remove(); }));
   const fill = (id, vals) => vals.forEach(v => { const o = document.createElement('option'); o.value = v; o.textContent = id === 'fAssigned' ? name(v) : v; $(id).appendChild(o); });
   fill('fStatus', data.status); fill('fCategory', data.category); fill('fAssigned', data.assigned);
   $('fCategory').insertAdjacentHTML('beforeend', '<option value="_none">(no category)</option>');
+  chosen.forEach(([id, value]) => setSelect(id, value));
   state.optionsLoaded = true;
 }
 state.view = 'all'; state.counts = null;
@@ -165,6 +178,9 @@ function applyQuickView(q) {
     case 'mine':       return q.eq('assigned_to', state.email || '');   // every status: Open, Pending, Resolved and Closed
     case 'unassigned': return q.in('status', ACTIVE).is('assigned_to', null);
     case 'urgent':     return q.in('status', ACTIVE).gte('priority', 10);
+    case 'myopen':     return q.in('status', ACTIVE).eq('assigned_to', state.email || '');
+    case 'due':        return q.in('status', ACTIVE).eq('assigned_to', state.email || '').lte('due_date', etDay(etToday(), true));
+    case 'watchopen':  return q.in('status', ACTIVE).or(`assigned_to.is.null,assigned_to.neq."${state.email || ''}"`);   // read from watched_tickets
     default:           return q;
   }
 }
@@ -198,7 +214,7 @@ async function loadTickets() {
   const th = $('thLast'); th.dataset.sort = trashView ? 'deleted_at' : 'updated_on'; th.textContent = trashView ? 'Moved to Trash' : 'Updated';
   if (trashView && state.sort === 'updated_on') state.sort = 'deleted_at';
   if (!trashView && state.sort === 'deleted_at') state.sort = 'updated_on';
-  let q = applyQuickView(sb.from(trashView ? 'trashed_tickets' : state.view === 'watching' ? 'watched_tickets' : 'all_tickets').select(LIST_COLS + (trashView ? ',deleted_at,deleted_by' : ''), { count: 'exact' }));   // Desk365 archive + tickets created here (Trash = the ones moved to Trash)
+  let q = applyQuickView(sb.from(trashView ? 'trashed_tickets' : state.view === 'watching' || state.view === 'watchopen' ? 'watched_tickets' : 'all_tickets').select(LIST_COLS + (trashView ? ',deleted_at,deleted_by' : ''), { count: 'exact' }));   // Desk365 archive + tickets created here (Trash = the ones moved to Trash)
   if ($('fStatus').value) q = q.eq('status', $('fStatus').value);
   if ($('fCategory').value === '_none') q = q.is('category', null);
   else if ($('fCategory').value) q = q.eq('category', $('fCategory').value);
@@ -305,7 +321,8 @@ function bindWatch(n, list) {
     const next = on ? list.filter(e => e !== me) : [...list, me];
     if (state.openTicket === n && $('watchBar')) { $('watchBar').outerHTML = watchBar(next); bindWatch(n, next); }
     loadCounts();
-    if (state.route === 'tickets' && state.view === 'watching') loadTickets();
+    if (state.route === 'tickets' && (state.view === 'watching' || state.view === 'watchopen')) loadTickets();
+    invalidateMyDay();
     toast(on ? `You stopped watching #${n}` : `You are watching #${n}`);
   };
 }
@@ -575,7 +592,7 @@ $('newTicket').addEventListener('click', openNewTicket);
 
 function closeTicket() {
   show('overlay', false); show('drawer', false); state.openTicket = null; state.openMeeting = null;
-  history.replaceState(null, '', location.pathname + (state.routeHash || '#/dashboard'));   // back to the screen underneath
+  history.replaceState(null, '', location.pathname + (state.routeHash || '#/myday'));   // back to the screen underneath
 }
 $('overlay').addEventListener('click', closeTicket);
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeTicket(); });
