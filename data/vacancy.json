@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T04:38:54+00:00",
+ "generated": "2026-12-16T19:46:12+00:00",
  "as_of": "2026-12-16",
  "inspections_since": "2025-11-12",
  "units": [
@@ -845,7 +845,7 @@
    "last_checkout": "2026-12-12",
    "days_vacant": 4,
    "next_arrival": "2026-12-19",
-   "last_inspection": "2026-11-28",
+   "last_inspection": "2026-12-16",
    "last_inspector": "Banks Jen"
   },
   {
@@ -1442,7 +1442,7 @@
    "occupied_now": false,
    "last_checkout": "2026-11-29",
    "days_vacant": 17,
-   "next_arrival": null,
+   "next_arrival": "2028-02-05",
    "last_inspection": "2026-11-29",
    "last_inspector": "Monteforte Gavin"
   },
@@ -1660,9 +1660,9 @@
    "area": "Siesta Key Vacation Rentals",
    "community": "Gulf & Bay Club Bayside",
    "status": "Active",
-   "occupied_now": true,
+   "occupied_now": false,
    "last_checkout": "2026-11-21",
-   "days_vacant": null,
+   "days_vacant": 25,
    "next_arrival": "2026-12-26",
    "last_inspection": "2026-11-21",
    "last_inspector": "Randall Cararese"
@@ -1729,8 +1729,8 @@
    "last_checkout": "2026-12-14",
    "days_vacant": 2,
    "next_arrival": "2026-12-19",
-   "last_inspection": "2026-12-06",
-   "last_inspector": "Monteforte Gavin"
+   "last_inspection": "2026-12-16",
+   "last_inspector": "McGlinchey Glenn"
   },
   {
    "id": 929627,
@@ -1755,8 +1755,8 @@
    "last_checkout": "2026-12-10",
    "days_vacant": null,
    "next_arrival": "2026-12-19",
-   "last_inspection": "2026-12-09",
-   "last_inspector": "Randall Cararese"
+   "last_inspection": "2026-12-16",
+   "last_inspector": "McGlinchey Glenn"
   },
   {
    "id": 929614,
@@ -1768,7 +1768,7 @@
    "last_checkout": "2026-12-16",
    "days_vacant": null,
    "next_arrival": "2026-12-21",
-   "last_inspection": "2026-11-28",
+   "last_inspection": "2026-12-16",
    "last_inspector": "McGlinchey Glenn"
   },
   {
@@ -2054,7 +2054,7 @@
    "last_checkout": "2026-12-12",
    "days_vacant": 4,
    "next_arrival": "2026-12-19",
-   "last_inspection": "2026-11-28",
+   "last_inspection": "2026-12-16",
    "last_inspector": "Banks Jen"
   },
   {
@@ -2691,8 +2691,8 @@
    "last_checkout": "2026-12-16",
    "days_vacant": null,
    "next_arrival": "2026-12-26",
-   "last_inspection": "2026-11-14",
-   "last_inspector": "Dallman Autumn"
+   "last_inspection": "2026-12-16",
+   "last_inspector": "Calderon Greg"
   },
   {
    "id": 899076,
@@ -2847,8 +2847,8 @@
    "last_checkout": "2026-12-14",
    "days_vacant": 2,
    "next_arrival": "2026-12-23",
-   "last_inspection": "2026-11-08",
-   "last_inspector": "Urroz Cesar"
+   "last_inspection": "2026-12-14",
+   "last_inspector": "Armstrong Norman"
   },
   {
    "id": 899092,
@@ -3003,8 +3003,8 @@
    "last_checkout": "2026-12-13",
    "days_vacant": 3,
    "next_arrival": "2026-12-26",
-   "last_inspection": "2026-12-02",
-   "last_inspector": "Garcia Kyle"
+   "last_inspection": "2026-12-16",
+   "last_inspector": "Armstrong Norman"
   },
   {
    "id": 899119,
@@ -3120,7 +3120,7 @@
    "last_checkout": "2026-12-13",
    "days_vacant": 3,
    "next_arrival": "2026-12-17",
-   "last_inspection": "2026-11-23",
+   "last_inspection": "2026-12-16",
    "last_inspector": "Armstrong Norman"
   },
   {
@@ -3431,7 +3431,7 @@
    "occupied_now": false,
    "last_checkout": "2026-12-14",
    "days_vacant": 2,
-   "next_arrival": "2026-12-23",
+   "next_arrival": "2026-12-18",
    "last_inspection": "2026-12-15",
    "last_inspector": "McCartney Michelle"
   },
@@ -4211,7 +4211,7 @@
    "occupied_now": false,
    "last_checkout": "2026-12-03",
    "days_vacant": 13,
-   "next_arrival": "2027-02-27",
+   "next_arrival": "2027-02-17",
    "last_inspection": null,
    "last_inspector": null
   },
