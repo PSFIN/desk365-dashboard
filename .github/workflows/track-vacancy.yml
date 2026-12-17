@@ -19,6 +19,8 @@ jobs:
           python-version: '3.11'
 
       - name: Build vacancy data from Streamline
+        env:
+          STREAMLINE_PROXY_KEY: ${{ secrets.STREAMLINE_PROXY_KEY }}
         run: python3 scripts/build_vacancy.py
 
       - name: Commit changes, if any

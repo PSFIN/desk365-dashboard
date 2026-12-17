@@ -24,7 +24,8 @@ def call(method, params=None):
     req = urllib.request.Request(
         API_URL,
         data=json.dumps({"methodName": method, "params": params or {}}).encode(),
-        headers={"Content-Type": "application/json", "User-Agent": "gulfcoast-dashboard-vacancy/1.0"},
+        headers={"Content-Type": "application/json", "User-Agent": "gulfcoast-dashboard-vacancy/1.0",
+                 "X-Proxy-Key": os.environ.get("STREAMLINE_PROXY_KEY", "")},
     )
     with urllib.request.urlopen(req, timeout=180) as res:
         body = json.load(res)
