@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T15:19:19+00:00",
+ "generated": "2026-12-19T19:29:53+00:00",
  "as_of": "2026-12-19",
  "inspections_since": "2025-11-12",
  "units": [
@@ -363,7 +363,7 @@
    "occupied_now": true,
    "last_checkout": "2026-12-16",
    "days_vacant": null,
-   "next_arrival": "2026-12-28",
+   "next_arrival": "2026-12-24",
    "last_inspection": null,
    "last_inspector": null
   },
@@ -1154,7 +1154,7 @@
    "community": null,
    "status": "Active",
    "occupied_now": true,
-   "last_checkout": "2026-12-05",
+   "last_checkout": "2026-12-19",
    "days_vacant": null,
    "next_arrival": "2027-01-16",
    "last_inspection": "2026-12-05",
@@ -1560,8 +1560,8 @@
    "last_checkout": "2026-12-19",
    "days_vacant": null,
    "next_arrival": "2026-12-26",
-   "last_inspection": "2026-11-23",
-   "last_inspector": "Moritz Matt"
+   "last_inspection": "2026-12-19",
+   "last_inspector": "McGlinchey Glenn"
   },
   {
    "id": 929800,
@@ -1621,9 +1621,9 @@
    "area": "Siesta Key Vacation Rentals",
    "community": "Gulf & Bay Club Bayside",
    "status": "Active",
-   "occupied_now": false,
+   "occupied_now": true,
    "last_checkout": "2026-11-28",
-   "days_vacant": 21,
+   "days_vacant": null,
    "next_arrival": "2027-01-16",
    "last_inspection": "2026-11-29",
    "last_inspector": "Monteforte Gavin"
@@ -1650,7 +1650,7 @@
    "occupied_now": false,
    "last_checkout": "2026-12-11",
    "days_vacant": 8,
-   "next_arrival": "2026-12-26",
+   "next_arrival": "2027-02-06",
    "last_inspection": "2026-12-12",
    "last_inspector": "Randall Cararese"
   },
@@ -1794,8 +1794,8 @@
    "last_checkout": "2026-12-19",
    "days_vacant": null,
    "next_arrival": "2026-12-26",
-   "last_inspection": "2026-11-28",
-   "last_inspector": "Randall Cararese"
+   "last_inspection": "2026-12-19",
+   "last_inspector": "McGlinchey Glenn"
   },
   {
    "id": 929617,
@@ -2860,8 +2860,8 @@
    "last_checkout": "2026-12-19",
    "days_vacant": 0,
    "next_arrival": "2026-12-26",
-   "last_inspection": "2026-12-13",
-   "last_inspector": "Calderon Greg"
+   "last_inspection": "2026-12-19",
+   "last_inspector": "Urroz Cesar"
   },
   {
    "id": 899093,
@@ -3198,8 +3198,8 @@
    "last_checkout": "2026-12-19",
    "days_vacant": null,
    "next_arrival": "2026-12-26",
-   "last_inspection": "2026-11-22",
-   "last_inspector": "Dallman Autumn"
+   "last_inspection": "2026-12-19",
+   "last_inspector": "Urroz Cesar"
   },
   {
    "id": 1042422,
@@ -3471,8 +3471,8 @@
    "last_checkout": "2026-12-19",
    "days_vacant": null,
    "next_arrival": "2026-12-26",
-   "last_inspection": "2026-12-11",
-   "last_inspector": "Dallman Autumn"
+   "last_inspection": "2026-12-19",
+   "last_inspector": "Johnson Michelle"
   },
   {
    "id": 929733,
@@ -4196,8 +4196,8 @@
    "community": "Yacht Club Apartments",
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": "2026-12-03",
-   "days_vacant": 16,
+   "last_checkout": "2026-12-19",
+   "days_vacant": 0,
    "next_arrival": "2027-02-25",
    "last_inspection": "2026-09-11",
    "last_inspector": "Matthews Travis"
