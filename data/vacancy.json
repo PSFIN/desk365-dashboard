@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T15:31:37+00:00",
+ "generated": "2026-12-20T19:45:23+00:00",
  "as_of": "2026-12-20",
  "inspections_since": "2025-11-12",
  "units": [
@@ -389,7 +389,7 @@
    "occupied_now": true,
    "last_checkout": "2026-12-15",
    "days_vacant": null,
-   "next_arrival": "2027-01-13",
+   "next_arrival": "2026-12-23",
    "last_inspection": "2026-04-17",
    "last_inspector": "Soria Frausto Sandra"
   },
@@ -1050,8 +1050,8 @@
    "community": null,
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": "2026-12-05",
-   "days_vacant": 15,
+   "last_checkout": "2026-12-20",
+   "days_vacant": 0,
    "next_arrival": "2026-12-29",
    "last_inspection": "2026-12-05",
    "last_inspector": "McGlinchey Glenn"
@@ -1661,8 +1661,8 @@
    "community": "Gulf & Bay Club Bayside",
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": "2026-11-21",
-   "days_vacant": 29,
+   "last_checkout": "2026-12-20",
+   "days_vacant": 0,
    "next_arrival": "2026-12-26",
    "last_inspection": "2026-11-21",
    "last_inspector": "Randall Cararese"
@@ -2155,8 +2155,8 @@
    "community": null,
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": "2026-12-07",
-   "days_vacant": 13,
+   "last_checkout": "2026-12-20",
+   "days_vacant": 0,
    "next_arrival": "2026-12-26",
    "last_inspection": "2026-12-08",
    "last_inspector": "Moritz Matt"
@@ -2717,8 +2717,8 @@
    "last_checkout": "2026-12-20",
    "days_vacant": 0,
    "next_arrival": "2026-12-23",
-   "last_inspection": "2026-12-12",
-   "last_inspector": "Armstrong Norman"
+   "last_inspection": "2026-12-20",
+   "last_inspector": "Urroz Cesar"
   },
   {
    "id": 899079,
@@ -3145,7 +3145,7 @@
    "occupied_now": false,
    "last_checkout": "2026-12-14",
    "days_vacant": 6,
-   "next_arrival": "2026-12-26",
+   "next_arrival": "2027-01-05",
    "last_inspection": "2026-12-14",
    "last_inspector": "Armstrong Norman"
   },
@@ -3159,7 +3159,7 @@
    "last_checkout": "2026-12-20",
    "days_vacant": 0,
    "next_arrival": "2026-12-26",
-   "last_inspection": "2026-12-12",
+   "last_inspection": "2026-12-20",
    "last_inspector": "Urroz Cesar"
   },
   {
@@ -3650,8 +3650,8 @@
    "community": null,
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": "2026-12-12",
-   "days_vacant": 8,
+   "last_checkout": "2026-12-20",
+   "days_vacant": 0,
    "next_arrival": "2026-12-21",
    "last_inspection": "2026-12-15",
    "last_inspector": "Johnson Michelle"
