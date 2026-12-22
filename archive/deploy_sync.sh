@@ -4,7 +4,7 @@
 #
 # * Copies sync_desk365.py + load_supabase.py to ~/desk365-sync on the server.
 # * First time only: creates ~/desk365-sync/.env from the Supabase settings in ~/desk365-archive/.env on this Mac
-#   (never printed) and points the sync at the server's own read-only Desk365 proxy, so the Desk365 key is not copied.
+#   (never printed). The Desk365 key is added separately with deploy/desk365/install_key.sh.
 # * Installs a systemd service + timer. To stop the sync (the day Desk365 is switched off):
 #     ssh ... 'sudo systemctl disable --now desk365-sync.timer'
 set -euo pipefail
@@ -16,8 +16,7 @@ ssh -i "$KEY" "$HOST" 'mkdir -p ~/desk365-sync && chmod 700 ~/desk365-sync'
 scp -q -i "$KEY" sync_desk365.py load_supabase.py "$HOST:desk365-sync/"
 
 if ! ssh -i "$KEY" "$HOST" 'test -f ~/desk365-sync/.env'; then
-  { grep -E '^(SUPABASE_URL|SUPABASE_SERVICE_KEY)=' "$HOME/desk365-archive/.env"
-    echo 'DESK365_BASE=https://desk365.choosegulfcoast.com/desk365-api'; } \
+  grep -E '^(SUPABASE_URL|SUPABASE_SERVICE_KEY)=' "$HOME/desk365-archive/.env" \
     | ssh -i "$KEY" "$HOST" 'cat > ~/desk365-sync/.env && chmod 600 ~/desk365-sync/.env'
   echo "created ~/desk365-sync/.env on the server"
 fi

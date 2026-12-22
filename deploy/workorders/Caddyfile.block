@@ -1,0 +1,19 @@
+# workorders.choosegulfcoast.com: the work orders page and its one read-only data call.
+# Microsoft sign-in comes from the Gulf Coast Hub gate (repo PSFIN/gulf-coast-hub): "import hub_gate" covers the page
+# AND /api/workorders. Who may open it is set at https://hub.choosegulfcoast.com/admin (default: everyone at the company).
+# The (hub_gate) snippet is defined at the top of /etc/caddy/Caddyfile.
+workorders.choosegulfcoast.com {
+	import hub_gate
+	# Only this one read-only call is exposed; the Streamline key stays on the server.
+	handle /api/workorders {
+		reverse_proxy 127.0.0.1:8005
+	}
+	handle {
+		root * /var/www/workorders
+		@oldurl path /work-orders.html
+		redir @oldurl / 301
+		@home path /
+		rewrite @home /work-orders.html
+		file_server
+	}
+}

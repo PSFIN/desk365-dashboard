@@ -515,7 +515,7 @@
     <img src="logo.jpeg" alt="Gulf Coast Property Management" style="height:52px;width:auto;border-radius:4px;flex-shrink:0">
     <div>
       <h1>Gulf Coast Property Management — Support Dashboard</h1>
-      <p>Live Desk365 Ticket Analytics &nbsp;·&nbsp; Click any card or chart to filter tickets</p>
+      <p>Desk365 Ticket Analytics &nbsp;·&nbsp; Click any card or chart to filter tickets</p>
     </div>
   </div>
   <div class="header-right">
@@ -680,6 +680,8 @@
 
 <footer>Gulf Coast Property Management &nbsp;|&nbsp; Desk365 Live Dashboard v4 &nbsp;|&nbsp; <a href="https://github.com/PSFIN/desk365-dashboard" target="_blank" style="color:#aaa">GitHub</a></footer>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="auth.js"></script>
 <script>
 // Dynamic global palettes mapped dynamically on mode toggle
 let PALETTE = ['#2e6da4','#e74c3c','#27ae60','#f39c12','#8e44ad','#16a085','#d35400','#2980b9','#c0392b','#1abc9c'];
@@ -691,8 +693,7 @@ const DARK_PALETTE = ['#3b82f6', '#ec4899', '#10b981', '#f59e0b', '#8b5cf6', '#0
 const LIGHT_DEPT_PALETTE = ['#2e6da4','#e74c3c','#27ae60','#f39c12','#8e44ad','#16a085','#d35400','#c0392b','#1abc9c','#7f8c8d'];
 const DARK_DEPT_PALETTE = ['#3b82f6', '#ef4444', '#10b981', '#f59e0b', '#8b5cf6', '#06b6d4', '#f97316', '#6366f1', '#14b8a6', '#64748b'];
 
-// The Desk365 key now lives on the server; this page talks to /desk365-api (read-only).
-const API_BASE = '/desk365-api';
+// Tickets come from the database behind Microsoft sign-in (auth.js); there is no Desk365 feed behind this page.
 const FETCH_PER_CALL = 100;
 
 let allTickets = [];
@@ -721,11 +722,7 @@ function showStatus(msg, type = 'info') {
 }
 
 async function apiFetch(path) {
-  const res = await fetch(`${API_BASE}${path}`, {
-    headers: { 'Accept': 'application/json' }
-  });
-  if (!res.ok) throw new Error(`API error ${res.status}: ${res.statusText}`);
-  return res.json();
+  return GC.fetch(path);
 }
 
 function updateLoadMoreBtn() {
@@ -820,14 +817,14 @@ async function loadData() {
     buildDeptColors(allTickets);
     renderKPIsFromCounts(statusCounts, allTickets);
 
-    const now = new Date().toLocaleString('en-US', { month:'short', day:'numeric', year:'numeric', hour:'2-digit', minute:'2-digit', timeZoneName:'short' });
-    document.getElementById('lastUpdated').innerHTML = `Last updated: <span>${now}</span>`;
+    const asOf = await GC.dataAsOf();
+    document.getElementById('lastUpdated').innerHTML = `Data as of: <span>${asOf}</span>`;
     renderCharts(allTickets.filter(t => t.status === 'Open'));
     clearFilter();
     updateLoadMoreBtn();
     showStatus(`✅ Loaded ${allTickets.length.toLocaleString()} open/pending tickets`, 'success');
   } catch(err) {
-    showStatus(`⚠️ Could not load from Desk365 API: ${err.message}`, 'error');
+    showStatus(`⚠️ Could not load tickets: ${err.message}`, 'error');
     console.error(err);
   } finally {
     document.getElementById('loadingOverlay').classList.remove('show');
@@ -1883,7 +1880,7 @@ function renderThroughput(tickets) {
 }
 
 // ─── Boot ──────────────────────────────────────────────────────────
-window.addEventListener('load', loadData);
+window.addEventListener('load', () => GC.start(loadData));
 </script>
 <!-- Go to top button -->
 <button id="goTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top"

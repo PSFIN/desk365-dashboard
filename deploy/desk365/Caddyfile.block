@@ -1,0 +1,21 @@
+# desk365.choosegulfcoast.com: the support dashboard. Static files only: Microsoft sign-in (auth.js) and data go straight to
+# Supabase, whose row-level security decides who sees what. There is deliberately NO Desk365 proxy here any more: it had no
+# sign-in, so anyone on the internet could read tickets through it.
+desk365.choosegulfcoast.com {
+	root * /var/www/desk365
+	encode zstd gzip
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "DENY"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		X-Robots-Tag "noindex, nofollow"
+		Cache-Control "no-cache"
+		Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://sfxaaxdkfmddisnntcty.supabase.co wss://sfxaaxdkfmddisnntcty.supabase.co; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
+	}
+	@oldurl path /dashboard.html
+	redir @oldurl / 301
+	@home path /
+	rewrite @home /dashboard.html
+	file_server
+}

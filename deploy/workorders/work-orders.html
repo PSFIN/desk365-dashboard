@@ -1107,6 +1107,8 @@ async function loadFromAPI() {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ methodName: 'GetWorkOrders' })
     });
+    // The Microsoft sign-in ran out while the page was open: reloading goes back through sign-in.
+    if (res.status === 401) { location.reload(); return; }
     const json = await res.json();
     if (json.status && json.status.code && json.status.code !== 'S0000') {
       throw new Error(json.status.description || 'API error');

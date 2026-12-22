@@ -4,6 +4,7 @@
 Every run asks Desk365 for the tickets changed recently (newest update first), and upserts them into
 Supabase `public.desk365_tickets` (the table the ticket page reads Desk365 tickets from). New Desk365
 tickets and changes to old ones (status, assignee, ...) therefore show up in the new system within minutes.
+It also re-reads every Open and Pending ticket, because a due-date edit does not change `updated_on`.
 
   python3 -I archive/sync_desk365.py --dry-run             # show what would change, write nothing
   python3 -I archive/sync_desk365.py                       # normal run (what the timer does)
@@ -39,6 +40,7 @@ import load_supabase as ls  # row mapping + upsert (same code as the one-off loa
 DEFAULT_BASE = "https://gulfcoast.desk365.io/apis/v3"
 PAGE = 100            # Desk365 allows 30, 50 or 100
 MAX_PAGES = 20        # at most 2,000 tickets per run
+MAX_OPEN_PAGES = 5    # open + pending refresh: at most 500 tickets (about 130 today, so 2 calls)
 OVERLAP_MINUTES = 60
 MIN_REMAINING = 8     # stop when Desk365 says fewer calls than this remain this hour
 
@@ -81,6 +83,34 @@ def minus_minutes(ts, minutes):
     return time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(time.mktime(t) - minutes * 60))
 
 
+def open_tickets():
+    """Every Open and Pending ticket, changed or not.
+
+    Desk365 does not move `updated_on` when only the due date is edited, so the "changed since" fetch never sees
+    that kind of change. If anything goes wrong here, say so and return nothing: the normal copy still happens.
+    """
+    found = []
+    for page in range(MAX_OPEN_PAGES):
+        q = urllib.parse.urlencode({
+            "ticket_count": PAGE, "offset": page * PAGE, "filters": json.dumps({"status": ["Open", "Pending"]}),
+            "include_custom_fields": 1, "include_description": 1,
+        })
+        try:
+            data, remaining = desk365_get("/tickets?" + q)
+        except (urllib.error.URLError, TimeoutError, ValueError) as e:
+            log(f"open-ticket refresh skipped: {getattr(e, 'code', e)}")
+            return []
+        tickets = data.get("tickets", [])
+        found += tickets
+        if len(tickets) < PAGE:
+            return found
+        if remaining is not None and remaining < MIN_REMAINING:
+            log(f"open-ticket refresh stopped early: only {remaining} Desk365 calls left this hour")
+            return found
+    log(f"open-ticket refresh reached its {MAX_OPEN_PAGES}-page limit")
+    return found
+
+
 def main():
     dry = "--dry-run" in sys.argv
     since = sys.argv[sys.argv.index("--since") + 1] if "--since" in sys.argv else None
@@ -98,7 +128,7 @@ def main():
     cutoff = since or minus_minutes(top[0]["updated_on"], OVERLAP_MINUTES)
     log(f"newest stored update {top[0]['updated_on']}; fetching tickets updated since {cutoff}")
 
-    collected, pages = {}, 0
+    collected, pages, done = {}, 0, False
     while pages < MAX_PAGES:
         q = urllib.parse.urlencode({
             "ticket_count": PAGE, "offset": pages * PAGE, "order_by": "updated_time", "order_type": "desc",
@@ -121,9 +151,16 @@ def main():
     else:
         log(f"reached the {MAX_PAGES}-page limit; the next run continues from the newest stored update")
 
+    changed = len(collected)
+    new = sum(1 for n in collected if n > max_number)
+    log(f"{changed} changed ticket(s) in {pages} call(s); {new} new (above #{max_number})")
+    # Skipped when the page limit cut the catch-up short: writing newer open tickets would move the starting point.
+    if done:
+        still_open = open_tickets()
+        for t in still_open:
+            collected[t["ticket_number"]] = t
+        log(f"{len(still_open)} open/pending ticket(s) re-read")
     rows = [ls.row(t) for t in sorted(collected.values(), key=lambda t: t.get("updated_on") or "")]  # oldest first
-    new = sum(1 for r in rows if r["ticket_number"] > max_number)
-    log(f"{len(rows)} changed ticket(s) in {pages} call(s); {new} new (above #{max_number})")
     if dry:
         log("dry run: nothing written")
         return
