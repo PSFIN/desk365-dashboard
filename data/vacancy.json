@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T16:00:21+00:00",
+ "generated": "2026-12-26T20:00:05+00:00",
  "as_of": "2026-12-26",
  "inspections_since": "2025-11-12",
  "units": [
@@ -776,9 +776,9 @@
    "area": "Sanibel Island Vacation Rentals",
    "community": null,
    "status": "Active",
-   "occupied_now": false,
+   "occupied_now": true,
    "last_checkout": "2026-12-17",
-   "days_vacant": 9,
+   "days_vacant": null,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-11-05",
    "last_inspector": "Front Desk Colony"
@@ -910,7 +910,7 @@
    "last_checkout": "2026-12-23",
    "days_vacant": 3,
    "next_arrival": "2027-02-04",
-   "last_inspection": "2026-12-15",
+   "last_inspection": "2026-12-26",
    "last_inspector": "Moritz Matt"
   },
   {
@@ -1157,7 +1157,7 @@
    "last_checkout": "2026-12-26",
    "days_vacant": null,
    "next_arrival": "2027-01-16",
-   "last_inspection": "2026-12-19",
+   "last_inspection": "2026-12-26",
    "last_inspector": "Banks Jen"
   },
   {
@@ -1313,8 +1313,8 @@
    "last_checkout": "2026-12-26",
    "days_vacant": null,
    "next_arrival": "2027-01-02",
-   "last_inspection": "2026-11-18",
-   "last_inspector": "Randall Cararese"
+   "last_inspection": "2026-12-26",
+   "last_inspector": "Sierra Mesa Juan"
   },
   {
    "id": 929584,
@@ -1378,8 +1378,8 @@
    "last_checkout": "2026-12-26",
    "days_vacant": null,
    "next_arrival": "2027-01-02",
-   "last_inspection": "2026-11-28",
-   "last_inspector": "McGlinchey Glenn"
+   "last_inspection": "2026-12-26",
+   "last_inspector": "Sierra Mesa Juan"
   },
   {
    "id": 929591,
@@ -1507,7 +1507,7 @@
    "occupied_now": true,
    "last_checkout": "2026-12-12",
    "days_vacant": null,
-   "next_arrival": "2027-01-27",
+   "next_arrival": "2027-01-03",
    "last_inspection": "2026-12-13",
    "last_inspector": "Monteforte Gavin"
   },
@@ -1534,8 +1534,8 @@
    "last_checkout": "2026-12-26",
    "days_vacant": null,
    "next_arrival": "2027-01-05",
-   "last_inspection": "2026-12-03",
-   "last_inspector": "Randall Cararese"
+   "last_inspection": "2026-12-26",
+   "last_inspector": "Sierra Mesa Juan"
   },
   {
    "id": 1162250,
@@ -1638,8 +1638,8 @@
    "last_checkout": "2026-12-26",
    "days_vacant": 0,
    "next_arrival": "2027-02-06",
-   "last_inspection": "2026-12-03",
-   "last_inspector": "Randall Cararese"
+   "last_inspection": "2026-12-26",
+   "last_inspector": "Sierra Mesa Juan"
   },
   {
    "id": 929605,
@@ -1742,8 +1742,8 @@
    "last_checkout": "2026-12-26",
    "days_vacant": null,
    "next_arrival": "2027-01-09",
-   "last_inspection": "2026-11-28",
-   "last_inspector": "McGlinchey Glenn"
+   "last_inspection": "2026-12-26",
+   "last_inspector": "Sierra Mesa Juan"
   },
   {
    "id": 929611,
@@ -1755,8 +1755,8 @@
    "last_checkout": "2026-12-26",
    "days_vacant": 0,
    "next_arrival": "2027-01-02",
-   "last_inspection": "2026-12-16",
-   "last_inspector": "McGlinchey Glenn"
+   "last_inspection": "2026-12-26",
+   "last_inspector": "Sierra Mesa Juan"
   },
   {
    "id": 929627,
@@ -1781,8 +1781,8 @@
    "last_checkout": "2026-12-26",
    "days_vacant": null,
    "next_arrival": "2027-01-09",
-   "last_inspection": "2026-12-16",
-   "last_inspector": "McGlinchey Glenn"
+   "last_inspection": "2026-12-26",
+   "last_inspector": "Sierra Mesa Juan"
   },
   {
    "id": 929614,
@@ -1820,8 +1820,8 @@
    "last_checkout": "2026-12-26",
    "days_vacant": null,
    "next_arrival": "2027-02-13",
-   "last_inspection": "2026-12-19",
-   "last_inspector": "McGlinchey Glenn"
+   "last_inspection": "2026-12-26",
+   "last_inspector": "Sierra Mesa Juan"
   },
   {
    "id": 929617,
@@ -2531,9 +2531,9 @@
    "area": "Port Charlotte Vacation Rentals",
    "community": null,
    "status": "Active",
-   "occupied_now": true,
+   "occupied_now": false,
    "last_checkout": "2026-12-18",
-   "days_vacant": null,
+   "days_vacant": 8,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-12-24",
    "last_inspector": "Moritz Matt"
@@ -2765,9 +2765,9 @@
    "area": "Sanibel Island Vacation Rentals",
    "community": "Sandalfoot Beachfront Condominiums",
    "status": "Active",
-   "occupied_now": false,
+   "occupied_now": true,
    "last_checkout": "2026-12-20",
-   "days_vacant": 6,
+   "days_vacant": null,
    "next_arrival": "2027-01-15",
    "last_inspection": "2026-12-20",
    "last_inspector": "Armstrong Norman"
@@ -2795,8 +2795,8 @@
    "last_checkout": "2026-12-26",
    "days_vacant": null,
    "next_arrival": "2027-01-02",
-   "last_inspection": "2026-11-11",
-   "last_inspector": "Garcia Kyle"
+   "last_inspection": "2026-12-26",
+   "last_inspector": "Calderon Greg"
   },
   {
    "id": 899084,
@@ -2872,7 +2872,7 @@
    "occupied_now": true,
    "last_checkout": "2026-12-14",
    "days_vacant": null,
-   "next_arrival": "2027-01-04",
+   "next_arrival": "2026-12-30",
    "last_inspection": "2026-12-14",
    "last_inspector": "Armstrong Norman"
   },
@@ -2921,9 +2921,9 @@
    "area": "Sanibel Island Vacation Rentals",
    "community": "Sandalfoot Beachfront Condominiums",
    "status": "Active",
-   "occupied_now": false,
+   "occupied_now": true,
    "last_checkout": "2026-12-06",
-   "days_vacant": 20,
+   "days_vacant": null,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-11-30",
    "last_inspector": "Armstrong Norman"
@@ -3120,8 +3120,8 @@
    "last_checkout": "2026-12-26",
    "days_vacant": 0,
    "next_arrival": "2027-01-09",
-   "last_inspection": "2026-12-05",
-   "last_inspector": "Urroz Cesar"
+   "last_inspection": "2026-12-26",
+   "last_inspector": "Calderon Greg"
   },
   {
    "id": 899135,
@@ -3224,8 +3224,8 @@
    "last_checkout": "2026-12-26",
    "days_vacant": null,
    "next_arrival": "2027-01-02",
-   "last_inspection": "2026-12-19",
-   "last_inspector": "Urroz Cesar"
+   "last_inspection": "2026-12-26",
+   "last_inspector": "Calderon Greg"
   },
   {
    "id": 1042422,
@@ -3276,8 +3276,8 @@
    "last_checkout": "2026-12-26",
    "days_vacant": null,
    "next_arrival": "2027-02-25",
-   "last_inspection": "2026-12-12",
-   "last_inspector": "McGlinchey Glenn"
+   "last_inspection": "2026-12-26",
+   "last_inspector": "Moritz Matt"
   },
   {
    "id": 968843,
@@ -3402,9 +3402,9 @@
    "area": "Sarasota Vacation Rentals",
    "community": null,
    "status": "Active",
-   "occupied_now": true,
+   "occupied_now": false,
    "last_checkout": "2026-12-21",
-   "days_vacant": null,
+   "days_vacant": 5,
    "next_arrival": "2027-01-07",
    "last_inspection": "2026-12-24",
    "last_inspector": "Randall Cararese"
