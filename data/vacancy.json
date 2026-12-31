@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T20:48:09+00:00",
- "as_of": "2026-12-30",
+ "generated": "2026-12-31T17:41:29+00:00",
+ "as_of": "2026-12-31",
  "inspections_since": "2025-11-12",
  "units": [
   {
@@ -10,8 +10,8 @@
    "community": null,
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": "2026-11-28",
-   "days_vacant": 32,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-11-28",
    "last_inspector": "Banks Jen"
@@ -61,9 +61,9 @@
    "area": "Sarasota Vacation Rentals",
    "community": "Siesta Keys",
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": "2026-11-18",
-   "days_vacant": null,
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-11-18",
    "last_inspector": "Moritz Matt"
@@ -89,7 +89,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-09",
-   "days_vacant": 51,
+   "days_vacant": 52,
    "next_arrival": null,
    "last_inspection": "2026-11-19",
    "last_inspector": "McGlinchey Glenn"
@@ -102,7 +102,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-14",
-   "days_vacant": 46,
+   "days_vacant": 47,
    "next_arrival": "2027-01-06",
    "last_inspection": "2026-11-02",
    "last_inspector": "Moritz Matt"
@@ -115,7 +115,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-15",
-   "days_vacant": 15,
+   "days_vacant": 16,
    "next_arrival": "2027-01-15",
    "last_inspection": "2026-12-17",
    "last_inspector": "Moritz Matt"
@@ -128,7 +128,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-27",
-   "days_vacant": 3,
+   "days_vacant": 4,
    "next_arrival": "2027-01-11",
    "last_inspection": "2026-12-27",
    "last_inspector": "Cabrera Yuli"
@@ -141,7 +141,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-29",
-   "days_vacant": 1,
+   "days_vacant": 2,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-11-27",
    "last_inspector": "Moritz Matt"
@@ -154,7 +154,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-25",
-   "days_vacant": 5,
+   "days_vacant": 6,
    "next_arrival": "2027-02-04",
    "last_inspection": "2026-12-25",
    "last_inspector": "Moritz Matt"
@@ -180,7 +180,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-30",
-   "days_vacant": 0,
+   "days_vacant": 1,
    "next_arrival": "2027-02-01",
    "last_inspection": null,
    "last_inspector": null
@@ -193,10 +193,10 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-29",
-   "days_vacant": 1,
+   "days_vacant": 2,
    "next_arrival": "2027-02-01",
-   "last_inspection": "2026-11-07",
-   "last_inspector": "Matthews Travis"
+   "last_inspection": "2026-12-31",
+   "last_inspector": "Sierra Mesa Juan"
   },
   {
    "id": 929657,
@@ -206,7 +206,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-28",
-   "days_vacant": 32,
+   "days_vacant": 33,
    "next_arrival": "2027-01-10",
    "last_inspection": "2026-11-28",
    "last_inspector": "Matthews Travis"
@@ -219,7 +219,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-30",
-   "days_vacant": 30,
+   "days_vacant": 31,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-12-01",
    "last_inspector": "McGlinchey Glenn"
@@ -245,7 +245,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-01",
-   "days_vacant": 29,
+   "days_vacant": 30,
    "next_arrival": "2027-01-31",
    "last_inspection": "2026-12-01",
    "last_inspector": "McGlinchey Glenn"
@@ -258,7 +258,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-27",
-   "days_vacant": 3,
+   "days_vacant": 4,
    "next_arrival": "2027-01-10",
    "last_inspection": "2026-12-12",
    "last_inspector": "McGlinchey Glenn"
@@ -297,7 +297,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-08-07",
-   "days_vacant": 145,
+   "days_vacant": 146,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-07-31",
    "last_inspector": "Sierra Mesa Juan"
@@ -310,7 +310,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-12",
-   "days_vacant": 18,
+   "days_vacant": 19,
    "next_arrival": "2027-03-06",
    "last_inspection": "2026-07-11",
    "last_inspector": "Cabrera Yuli"
@@ -336,7 +336,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-05-03",
-   "days_vacant": 241,
+   "days_vacant": 242,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-05-15",
    "last_inspector": "Randall Cararese"
@@ -347,10 +347,10 @@
    "area": "West Bradenton Vacation Rentals",
    "community": null,
    "status": "Active",
-   "occupied_now": false,
+   "occupied_now": true,
    "last_checkout": "2026-12-25",
-   "days_vacant": 5,
-   "next_arrival": "2026-12-31",
+   "days_vacant": null,
+   "next_arrival": "2027-01-09",
    "last_inspection": "2026-12-29",
    "last_inspector": "Moritz Matt"
   },
@@ -373,10 +373,10 @@
    "area": "Sanibel Island Vacation Rentals",
    "community": null,
    "status": "Active",
-   "occupied_now": false,
-   "last_checkout": "2026-12-13",
-   "days_vacant": 17,
-   "next_arrival": "2026-12-31",
+   "occupied_now": true,
+   "last_checkout": "2026-12-31",
+   "days_vacant": null,
+   "next_arrival": "2027-01-03",
    "last_inspection": "2026-11-09",
    "last_inspector": "Front Desk Colony"
   },
@@ -388,7 +388,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-26",
-   "days_vacant": 4,
+   "days_vacant": 5,
    "next_arrival": "2027-01-13",
    "last_inspection": "2026-04-17",
    "last_inspector": "Soria Frausto Sandra"
@@ -400,9 +400,9 @@
    "community": null,
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": "2026-12-17",
-   "days_vacant": 13,
-   "next_arrival": "2027-01-06",
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
+   "next_arrival": "2027-01-01",
    "last_inspection": "2026-11-05",
    "last_inspector": "Front Desk Colony"
   },
@@ -427,7 +427,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-30",
-   "days_vacant": 0,
+   "days_vacant": 1,
    "next_arrival": "2027-01-08",
    "last_inspection": "2026-11-12",
    "last_inspector": "Front Desk Colony"
@@ -453,7 +453,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-28",
-   "days_vacant": 2,
+   "days_vacant": 3,
    "next_arrival": "2027-01-09",
    "last_inspection": "2026-11-08",
    "last_inspector": "Front Desk Colony"
@@ -464,10 +464,10 @@
    "area": "Sanibel Island Vacation Rentals",
    "community": null,
    "status": "Active",
-   "occupied_now": false,
+   "occupied_now": true,
    "last_checkout": "2026-12-30",
-   "days_vacant": 0,
-   "next_arrival": "2026-12-31",
+   "days_vacant": null,
+   "next_arrival": "2027-01-06",
    "last_inspection": "2026-11-02",
    "last_inspector": "Front Desk Colony"
   },
@@ -477,10 +477,10 @@
    "area": "Sanibel Island Vacation Rentals",
    "community": null,
    "status": "Active",
-   "occupied_now": false,
+   "occupied_now": true,
    "last_checkout": "2026-12-30",
-   "days_vacant": 0,
-   "next_arrival": "2026-12-31",
+   "days_vacant": null,
+   "next_arrival": "2027-01-03",
    "last_inspection": null,
    "last_inspector": null
   },
@@ -504,8 +504,8 @@
    "community": null,
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": "2026-12-27",
-   "days_vacant": 3,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-03",
    "last_inspection": "2026-11-09",
    "last_inspector": "Front Desk Colony"
@@ -517,9 +517,9 @@
    "community": null,
    "status": "Active",
    "occupied_now": true,
-   "last_checkout": "2026-12-28",
+   "last_checkout": "2026-12-31",
    "days_vacant": null,
-   "next_arrival": "2026-12-31",
+   "next_arrival": "2027-01-15",
    "last_inspection": "2026-11-10",
    "last_inspector": "Front Desk Colony"
   },
@@ -531,7 +531,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-30",
-   "days_vacant": 0,
+   "days_vacant": 1,
    "next_arrival": "2027-01-07",
    "last_inspection": null,
    "last_inspector": null
@@ -568,10 +568,10 @@
    "area": "Sanibel Island Vacation Rentals",
    "community": null,
    "status": "Active",
-   "occupied_now": false,
-   "last_checkout": "2026-12-25",
-   "days_vacant": 5,
-   "next_arrival": "2026-12-31",
+   "occupied_now": true,
+   "last_checkout": "2026-12-31",
+   "days_vacant": null,
+   "next_arrival": "2027-01-06",
    "last_inspection": null,
    "last_inspector": null
   },
@@ -583,7 +583,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-30",
-   "days_vacant": 0,
+   "days_vacant": 1,
    "next_arrival": "2027-01-04",
    "last_inspection": "2026-11-01",
    "last_inspector": "Front Desk Colony"
@@ -594,10 +594,10 @@
    "area": "Sanibel Island Vacation Rentals",
    "community": null,
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": "2026-12-29",
-   "days_vacant": null,
-   "next_arrival": "2027-01-11",
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
+   "next_arrival": "2027-01-08",
    "last_inspection": "2026-11-09",
    "last_inspector": "Front Desk Colony"
   },
@@ -621,9 +621,9 @@
    "community": null,
    "status": "Active",
    "occupied_now": true,
-   "last_checkout": "2026-12-14",
+   "last_checkout": "2026-12-31",
    "days_vacant": null,
-   "next_arrival": "2026-12-31",
+   "next_arrival": "2027-01-02",
    "last_inspection": "2026-11-03",
    "last_inspector": "Front Desk Colony"
   },
@@ -634,9 +634,9 @@
    "community": null,
    "status": "Active",
    "occupied_now": true,
-   "last_checkout": "2026-12-17",
+   "last_checkout": "2026-12-31",
    "days_vacant": null,
-   "next_arrival": "2026-12-31",
+   "next_arrival": "2027-01-08",
    "last_inspection": null,
    "last_inspector": null
   },
@@ -648,7 +648,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-19",
-   "days_vacant": 11,
+   "days_vacant": 12,
    "next_arrival": "2027-01-03",
    "last_inspection": "2026-11-10",
    "last_inspector": "Front Desk Colony"
@@ -674,8 +674,8 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-23",
-   "days_vacant": 7,
-   "next_arrival": "2027-01-05",
+   "days_vacant": 8,
+   "next_arrival": "2027-01-14",
    "last_inspection": null,
    "last_inspector": null
   },
@@ -699,9 +699,9 @@
    "community": null,
    "status": "Active",
    "occupied_now": true,
-   "last_checkout": "2026-12-21",
+   "last_checkout": "2026-12-31",
    "days_vacant": null,
-   "next_arrival": "2026-12-31",
+   "next_arrival": "2027-01-08",
    "last_inspection": "2026-11-03",
    "last_inspector": "Inspections Gulf Coast"
   },
@@ -712,8 +712,8 @@
    "community": null,
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": "2026-12-17",
-   "days_vacant": 13,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-07",
    "last_inspection": null,
    "last_inspector": null
@@ -752,7 +752,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-16",
-   "days_vacant": 14,
+   "days_vacant": 15,
    "next_arrival": "2027-01-07",
    "last_inspection": "2026-11-04",
    "last_inspector": "Front Desk Colony"
@@ -765,7 +765,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-28",
-   "days_vacant": 2,
+   "days_vacant": 3,
    "next_arrival": "2027-01-04",
    "last_inspection": "2026-11-01",
    "last_inspector": "Front Desk Colony"
@@ -778,7 +778,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-28",
-   "days_vacant": 2,
+   "days_vacant": 3,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-11-05",
    "last_inspector": "Front Desk Colony"
@@ -804,7 +804,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-30",
-   "days_vacant": 30,
+   "days_vacant": 31,
    "next_arrival": "2027-02-28",
    "last_inspection": "2026-10-24",
    "last_inspector": "McGlinchey Glenn"
@@ -817,7 +817,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-08-28",
-   "days_vacant": 124,
+   "days_vacant": 125,
    "next_arrival": "2027-03-01",
    "last_inspection": "2026-08-30",
    "last_inspector": "Sierra Mesa Juan"
@@ -828,9 +828,9 @@
    "area": "Lakewood Ranch Vacation Rentals",
    "community": null,
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": "2026-10-31",
-   "days_vacant": null,
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-01",
    "last_inspection": null,
    "last_inspector": null
@@ -854,9 +854,9 @@
    "area": "Lakewood Ranch Vacation Rentals",
    "community": null,
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": "2026-11-11",
-   "days_vacant": null,
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-11-14",
    "last_inspector": "McGlinchey Glenn"
@@ -882,9 +882,9 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-30",
-   "days_vacant": 0,
+   "days_vacant": 1,
    "next_arrival": "2027-01-08",
-   "last_inspection": "2026-08-06",
+   "last_inspection": "2026-12-31",
    "last_inspector": "Banks Jen"
   },
   {
@@ -895,7 +895,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-04-05",
-   "days_vacant": 269,
+   "days_vacant": 270,
    "next_arrival": "2027-01-01",
    "last_inspection": null,
    "last_inspector": null
@@ -908,7 +908,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-23",
-   "days_vacant": 7,
+   "days_vacant": 8,
    "next_arrival": "2027-01-22",
    "last_inspection": "2026-12-26",
    "last_inspector": "Moritz Matt"
@@ -921,7 +921,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-02",
-   "days_vacant": 28,
+   "days_vacant": 29,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-12-07",
    "last_inspector": "Moritz Matt"
@@ -934,7 +934,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-30",
-   "days_vacant": 30,
+   "days_vacant": 31,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-05-15",
    "last_inspector": "Sierra Mesa Juan"
@@ -973,7 +973,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-14",
-   "days_vacant": 46,
+   "days_vacant": 47,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-11-17",
    "last_inspector": "Moritz Matt"
@@ -985,8 +985,8 @@
    "community": "River Strand",
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": "2026-10-16",
-   "days_vacant": 75,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-02-01",
    "last_inspection": "2026-04-23",
    "last_inspector": null
@@ -999,7 +999,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-04-03",
-   "days_vacant": 271,
+   "days_vacant": 272,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-04-24",
    "last_inspector": "Matthews Travis"
@@ -1012,7 +1012,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-03",
-   "days_vacant": 27,
+   "days_vacant": 28,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-12-04",
    "last_inspector": "Moritz Matt"
@@ -1038,7 +1038,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-30",
-   "days_vacant": 0,
+   "days_vacant": 1,
    "next_arrival": "2027-02-01",
    "last_inspection": "2026-12-06",
    "last_inspector": "McGlinchey Glenn"
@@ -1064,7 +1064,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-23",
-   "days_vacant": 37,
+   "days_vacant": 38,
    "next_arrival": "2027-01-03",
    "last_inspection": "2026-11-24",
    "last_inspector": "Matthews Travis"
@@ -1075,9 +1075,9 @@
    "area": "Ellenton Vacation Rentals",
    "community": null,
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": "2026-01-01",
-   "days_vacant": null,
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-01",
    "last_inspection": null,
    "last_inspector": null
@@ -1091,7 +1091,7 @@
    "occupied_now": true,
    "last_checkout": "2026-12-11",
    "days_vacant": null,
-   "next_arrival": "2027-01-16",
+   "next_arrival": "2027-01-03",
    "last_inspection": "2026-12-12",
    "last_inspector": "Monteforte Gavin"
   },
@@ -1103,7 +1103,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-08-31",
-   "days_vacant": 121,
+   "days_vacant": 122,
    "next_arrival": "2027-01-31",
    "last_inspection": "2026-10-30",
    "last_inspector": "Matthews Travis"
@@ -1116,7 +1116,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-02",
-   "days_vacant": 28,
+   "days_vacant": 29,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-12-04",
    "last_inspector": "McGlinchey Glenn"
@@ -1129,7 +1129,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-09-15",
-   "days_vacant": 106,
+   "days_vacant": 107,
    "next_arrival": "2027-02-01",
    "last_inspection": "2026-12-04",
    "last_inspector": "Inspections Gulf Coast"
@@ -1142,7 +1142,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-05-03",
-   "days_vacant": 241,
+   "days_vacant": 242,
    "next_arrival": "2027-01-31",
    "last_inspection": "2026-05-19",
    "last_inspector": "Randall Cararese"
@@ -1181,7 +1181,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-29",
-   "days_vacant": 31,
+   "days_vacant": 32,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-05-18",
    "last_inspector": null
@@ -1194,7 +1194,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-30",
-   "days_vacant": 0,
+   "days_vacant": 1,
    "next_arrival": "2027-02-01",
    "last_inspection": "2026-12-30",
    "last_inspector": "Sierra Mesa Juan"
@@ -1257,9 +1257,9 @@
    "area": "Lakewood Ranch Vacation Rentals",
    "community": null,
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": "2026-12-07",
-   "days_vacant": null,
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-12-07",
    "last_inspector": "McGlinchey Glenn"
@@ -1298,7 +1298,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-29",
-   "days_vacant": 31,
+   "days_vacant": 32,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-11-06",
    "last_inspector": "Randall Cararese"
@@ -1322,9 +1322,9 @@
    "area": "Siesta Key Vacation Rentals",
    "community": "Gulf & Bay Club Bayside",
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": "2026-12-30",
-   "days_vacant": null,
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-12-30",
    "last_inspector": "Randall Cararese"
@@ -1337,7 +1337,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-13",
-   "days_vacant": 17,
+   "days_vacant": 18,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-12-14",
    "last_inspector": "Moritz Matt"
@@ -1374,9 +1374,9 @@
    "area": "Siesta Key Vacation Rentals",
    "community": "Gulf & Bay Club Bayside",
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": "2026-12-26",
-   "days_vacant": null,
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-12-26",
    "last_inspector": "Sierra Mesa Juan"
@@ -1389,7 +1389,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-14",
-   "days_vacant": 46,
+   "days_vacant": 47,
    "next_arrival": "2027-03-27",
    "last_inspection": "2026-11-14",
    "last_inspector": "Monteforte Gavin"
@@ -1402,7 +1402,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-18",
-   "days_vacant": 12,
+   "days_vacant": 13,
    "next_arrival": "2027-01-09",
    "last_inspection": "2026-11-24",
    "last_inspector": "Randall Cararese"
@@ -1414,8 +1414,8 @@
    "community": "Gulf & Bay Club Bayside",
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": "2026-11-30",
-   "days_vacant": 30,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-11-21",
    "last_inspector": "Randall Cararese"
@@ -1454,7 +1454,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-03",
-   "days_vacant": 27,
+   "days_vacant": 28,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-12-03",
    "last_inspector": "Randall Cararese"
@@ -1467,7 +1467,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-29",
-   "days_vacant": 31,
+   "days_vacant": 32,
    "next_arrival": "2028-02-05",
    "last_inspection": "2026-11-29",
    "last_inspector": "Monteforte Gavin"
@@ -1480,7 +1480,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-23",
-   "days_vacant": 7,
+   "days_vacant": 8,
    "next_arrival": "2027-01-23",
    "last_inspection": "2026-12-23",
    "last_inspector": "Randall Cararese"
@@ -1493,7 +1493,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-14",
-   "days_vacant": 16,
+   "days_vacant": 17,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-11-28",
    "last_inspector": "Randall Cararese"
@@ -1520,7 +1520,7 @@
    "occupied_now": true,
    "last_checkout": "2026-12-19",
    "days_vacant": null,
-   "next_arrival": "2027-01-01",
+   "next_arrival": "2027-01-10",
    "last_inspection": "2026-12-19",
    "last_inspector": "McGlinchey Glenn"
   },
@@ -1558,7 +1558,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-27",
-   "days_vacant": 3,
+   "days_vacant": 4,
    "next_arrival": "2027-01-05",
    "last_inspection": "2026-11-24",
    "last_inspector": "Randall Cararese"
@@ -1610,7 +1610,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-15",
-   "days_vacant": 15,
+   "days_vacant": 16,
    "next_arrival": "2027-01-03",
    "last_inspection": "2026-11-28",
    "last_inspector": "Randall Cararese"
@@ -1636,7 +1636,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-26",
-   "days_vacant": 4,
+   "days_vacant": 5,
    "next_arrival": "2027-02-06",
    "last_inspection": "2026-12-26",
    "last_inspector": "Sierra Mesa Juan"
@@ -1675,7 +1675,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-11",
-   "days_vacant": 19,
+   "days_vacant": 20,
    "next_arrival": "2027-02-06",
    "last_inspection": "2026-12-12",
    "last_inspector": "Randall Cararese"
@@ -1714,7 +1714,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-05",
-   "days_vacant": 25,
+   "days_vacant": 26,
    "next_arrival": "2027-02-26",
    "last_inspection": "2026-12-08",
    "last_inspector": "Randall Cararese"
@@ -1727,7 +1727,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-10",
-   "days_vacant": 20,
+   "days_vacant": 21,
    "next_arrival": "2027-01-30",
    "last_inspection": "2026-12-09",
    "last_inspector": "Randall Cararese"
@@ -1753,7 +1753,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-26",
-   "days_vacant": 4,
+   "days_vacant": 5,
    "next_arrival": "2027-01-09",
    "last_inspection": "2026-12-26",
    "last_inspector": "Sierra Mesa Juan"
@@ -1766,7 +1766,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-30",
-   "days_vacant": 0,
+   "days_vacant": 1,
    "next_arrival": "2027-01-23",
    "last_inspection": "2026-11-16",
    "last_inspector": "Moritz Matt"
@@ -1831,7 +1831,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-19",
-   "days_vacant": 11,
+   "days_vacant": 12,
    "next_arrival": "2027-01-16",
    "last_inspection": "2026-12-01",
    "last_inspector": "Randall Cararese"
@@ -1870,7 +1870,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-10-12",
-   "days_vacant": 79,
+   "days_vacant": 80,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-10-12",
    "last_inspector": "McGlinchey Glenn"
@@ -1895,8 +1895,8 @@
    "community": "Sabal Harbour",
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": "2026-12-17",
-   "days_vacant": 13,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-19",
    "last_inspection": "2026-12-18",
    "last_inspector": "McGlinchey Glenn"
@@ -1907,10 +1907,10 @@
    "area": "Lakewood Ranch Vacation Rentals",
    "community": "Lakewood Ranch",
    "status": "Active",
-   "occupied_now": false,
+   "occupied_now": true,
    "last_checkout": "2026-11-30",
-   "days_vacant": 30,
-   "next_arrival": "2026-12-31",
+   "days_vacant": null,
+   "next_arrival": "2027-02-01",
    "last_inspection": null,
    "last_inspector": null
   },
@@ -1922,7 +1922,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-30",
-   "days_vacant": 0,
+   "days_vacant": 1,
    "next_arrival": "2027-02-01",
    "last_inspection": "2026-11-02",
    "last_inspector": "Moritz Matt"
@@ -1948,7 +1948,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-06-28",
-   "days_vacant": 185,
+   "days_vacant": 186,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-10-20",
    "last_inspector": "Matthews Travis"
@@ -1987,7 +1987,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-29",
-   "days_vacant": 1,
+   "days_vacant": 2,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-12-29",
    "last_inspector": "Smith Jeff"
@@ -2000,7 +2000,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-25",
-   "days_vacant": 35,
+   "days_vacant": 36,
    "next_arrival": "2027-01-31",
    "last_inspection": "2026-11-27",
    "last_inspector": "Moritz Matt"
@@ -2026,7 +2026,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-03",
-   "days_vacant": 27,
+   "days_vacant": 28,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-12-03",
    "last_inspector": "Banks Jen"
@@ -2052,7 +2052,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-01",
-   "days_vacant": 59,
+   "days_vacant": 60,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-11-02",
    "last_inspector": "McGlinchey Glenn"
@@ -2065,7 +2065,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-10",
-   "days_vacant": 20,
+   "days_vacant": 21,
    "next_arrival": null,
    "last_inspection": "2026-12-11",
    "last_inspector": "Moritz Matt"
@@ -2078,7 +2078,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-26",
-   "days_vacant": 4,
+   "days_vacant": 5,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-12-16",
    "last_inspector": "Banks Jen"
@@ -2091,7 +2091,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-10-31",
-   "days_vacant": 60,
+   "days_vacant": 61,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-05-01",
    "last_inspector": "Santana Angel"
@@ -2102,9 +2102,9 @@
    "area": "Longboat Key Vacation Rentals",
    "community": null,
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": null,
-   "days_vacant": null,
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-05-01",
    "last_inspection": null,
    "last_inspector": null
@@ -2117,7 +2117,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-15",
-   "days_vacant": 15,
+   "days_vacant": 16,
    "next_arrival": "2027-02-01",
    "last_inspection": "2026-11-01",
    "last_inspector": "Inspections Gulf Coast"
@@ -2143,7 +2143,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-09-27",
-   "days_vacant": 94,
+   "days_vacant": 95,
    "next_arrival": "2027-02-01",
    "last_inspection": "2026-09-21",
    "last_inspector": "Sierra Mesa Juan"
@@ -2156,7 +2156,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-04-07",
-   "days_vacant": 267,
+   "days_vacant": 268,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-04-15",
    "last_inspector": "Randall Cararese"
@@ -2169,7 +2169,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-17",
-   "days_vacant": 13,
+   "days_vacant": 14,
    "next_arrival": "2027-02-01",
    "last_inspection": "2026-12-18",
    "last_inspector": "McGlinchey Glenn"
@@ -2195,7 +2195,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-09",
-   "days_vacant": 21,
+   "days_vacant": 22,
    "next_arrival": "2027-03-01",
    "last_inspection": "2026-12-11",
    "last_inspector": "Moritz Matt"
@@ -2206,9 +2206,9 @@
    "area": "Port Charlotte Vacation Rentals",
    "community": null,
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": "2026-11-13",
-   "days_vacant": null,
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-11-13",
    "last_inspector": "Matthews Travis"
@@ -2219,9 +2219,9 @@
    "area": "Sarasota Vacation Rentals",
    "community": "Heritage Oaks",
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": "2026-10-31",
-   "days_vacant": null,
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-11-01",
    "last_inspector": "McGlinchey Glenn"
@@ -2272,8 +2272,8 @@
    "community": null,
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": "2026-11-28",
-   "days_vacant": 32,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-11-18",
    "last_inspector": "Moritz Matt"
@@ -2285,10 +2285,10 @@
    "community": "Lakewood Ranch",
    "status": "Active",
    "occupied_now": true,
-   "last_checkout": "2026-09-30",
+   "last_checkout": "2026-12-31",
    "days_vacant": null,
-   "next_arrival": "2026-12-31",
-   "last_inspection": "2026-10-01",
+   "next_arrival": "2027-04-01",
+   "last_inspection": "2026-12-31",
    "last_inspector": "Moritz Matt"
   },
   {
@@ -2298,8 +2298,8 @@
    "community": null,
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": "2026-08-04",
-   "days_vacant": 148,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-15",
    "last_inspection": "2026-09-15",
    "last_inspector": "Matthews Travis"
@@ -2338,7 +2338,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-03-07",
-   "days_vacant": 298,
+   "days_vacant": 299,
    "next_arrival": null,
    "last_inspection": null,
    "last_inspector": null
@@ -2403,7 +2403,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-05-03",
-   "days_vacant": 241,
+   "days_vacant": 242,
    "next_arrival": null,
    "last_inspection": "2026-05-12",
    "last_inspector": "Sierra Mesa Juan"
@@ -2414,9 +2414,9 @@
    "area": "Punta Gorda Vacation Rentals",
    "community": "Deep Creek",
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": "2026-11-10",
-   "days_vacant": null,
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-11-10",
    "last_inspector": "Matthews Travis"
@@ -2427,10 +2427,10 @@
    "area": "Longboat Key Vacation Rentals",
    "community": "Pelican Harbour",
    "status": "Active",
-   "occupied_now": false,
+   "occupied_now": true,
    "last_checkout": "2026-09-29",
-   "days_vacant": 92,
-   "next_arrival": "2026-12-31",
+   "days_vacant": null,
+   "next_arrival": "2027-02-01",
    "last_inspection": "2026-09-22",
    "last_inspector": "Sierra Mesa Juan"
   },
@@ -2442,7 +2442,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-09",
-   "days_vacant": 21,
+   "days_vacant": 22,
    "next_arrival": "2027-02-14",
    "last_inspection": "2026-12-11",
    "last_inspector": "Moritz Matt"
@@ -2468,7 +2468,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-03-31",
-   "days_vacant": 274,
+   "days_vacant": 275,
    "next_arrival": "2027-01-01",
    "last_inspection": null,
    "last_inspector": null
@@ -2479,9 +2479,9 @@
    "area": "Lakewood Ranch Vacation Rentals",
    "community": null,
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": "2026-11-18",
-   "days_vacant": null,
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-11-21",
    "last_inspector": "Matthews Travis"
@@ -2506,8 +2506,8 @@
    "community": null,
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": null,
-   "days_vacant": null,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-01",
    "last_inspection": null,
    "last_inspector": null
@@ -2533,7 +2533,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-18",
-   "days_vacant": 12,
+   "days_vacant": 13,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-12-24",
    "last_inspector": "Moritz Matt"
@@ -2546,7 +2546,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-09-24",
-   "days_vacant": 97,
+   "days_vacant": 98,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-05-12",
    "last_inspector": "Cabrera Yuli"
@@ -2598,7 +2598,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-19",
-   "days_vacant": 11,
+   "days_vacant": 12,
    "next_arrival": "2027-04-03",
    "last_inspection": "2026-12-19",
    "last_inspector": "Urroz Cesar"
@@ -2611,7 +2611,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-27",
-   "days_vacant": 3,
+   "days_vacant": 4,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-12-19",
    "last_inspector": "Urroz Cesar"
@@ -2624,7 +2624,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-26",
-   "days_vacant": 4,
+   "days_vacant": 5,
    "next_arrival": null,
    "last_inspection": "2026-12-26",
    "last_inspector": "Urroz Cesar"
@@ -2637,7 +2637,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-22",
-   "days_vacant": 8,
+   "days_vacant": 9,
    "next_arrival": "2027-01-08",
    "last_inspection": "2026-12-15",
    "last_inspector": "Garcia Kyle"
@@ -2675,11 +2675,11 @@
    "community": "Sandalfoot Beachfront Condominiums",
    "status": "Active",
    "occupied_now": true,
-   "last_checkout": "2026-12-17",
+   "last_checkout": "2026-12-31",
    "days_vacant": null,
-   "next_arrival": "2026-12-31",
-   "last_inspection": "2026-12-18",
-   "last_inspector": "Garcia Kyle"
+   "next_arrival": "2027-01-14",
+   "last_inspection": "2026-12-31",
+   "last_inspector": "Inspections Gulf Coast"
   },
   {
    "id": 899073,
@@ -2714,11 +2714,11 @@
    "community": "Sandalfoot Beachfront Condominiums",
    "status": "Active",
    "occupied_now": true,
-   "last_checkout": "2026-12-20",
+   "last_checkout": "2026-12-31",
    "days_vacant": null,
-   "next_arrival": "2026-12-31",
-   "last_inspection": "2026-12-20",
-   "last_inspector": "Armstrong Norman"
+   "next_arrival": "2027-01-06",
+   "last_inspection": "2026-12-31",
+   "last_inspector": "Garcia Kyle"
   },
   {
    "id": 899076,
@@ -2780,7 +2780,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-20",
-   "days_vacant": 10,
+   "days_vacant": 11,
    "next_arrival": "2027-01-15",
    "last_inspection": "2026-12-20",
    "last_inspector": "Urroz Cesar"
@@ -2793,7 +2793,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-27",
-   "days_vacant": 3,
+   "days_vacant": 4,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-12-27",
    "last_inspector": "Urroz Cesar"
@@ -2831,9 +2831,9 @@
    "community": "Sandalfoot Beachfront Condominiums",
    "status": "Active",
    "occupied_now": true,
-   "last_checkout": "2026-12-12",
+   "last_checkout": "2026-12-31",
    "days_vacant": null,
-   "next_arrival": "2026-12-31",
+   "next_arrival": "2027-01-10",
    "last_inspection": "2026-12-12",
    "last_inspector": "Urroz Cesar"
   },
@@ -2858,7 +2858,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-13",
-   "days_vacant": 17,
+   "days_vacant": 18,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-12-10",
    "last_inspector": "Garcia Kyle"
@@ -2934,10 +2934,10 @@
    "area": "Sanibel Island Vacation Rentals",
    "community": "Sandalfoot Beachfront Condominiums",
    "status": "Active",
-   "occupied_now": false,
+   "occupied_now": true,
    "last_checkout": "2026-12-30",
-   "days_vacant": 0,
-   "next_arrival": "2026-12-31",
+   "days_vacant": null,
+   "next_arrival": "2027-03-06",
    "last_inspection": "2026-11-29",
    "last_inspector": "Armstrong Norman"
   },
@@ -2974,8 +2974,8 @@
    "community": "Sandalfoot Beachfront Condominiums",
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": "2026-12-12",
-   "days_vacant": 18,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-11-30",
    "last_inspector": "Armstrong Norman"
@@ -3001,7 +3001,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-01",
-   "days_vacant": 29,
+   "days_vacant": 30,
    "next_arrival": "2027-01-17",
    "last_inspection": "2026-11-09",
    "last_inspector": "Dallman Autumn"
@@ -3014,10 +3014,10 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-28",
-   "days_vacant": 2,
+   "days_vacant": 3,
    "next_arrival": "2027-01-01",
-   "last_inspection": "2026-12-17",
-   "last_inspector": "Garcia Kyle"
+   "last_inspection": "2026-12-28",
+   "last_inspector": "Armstrong Norman"
   },
   {
    "id": 899118,
@@ -3066,7 +3066,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-18",
-   "days_vacant": 12,
+   "days_vacant": 13,
    "next_arrival": "2027-01-19",
    "last_inspection": "2026-12-18",
    "last_inspector": "Calderon Greg"
@@ -3105,7 +3105,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-25",
-   "days_vacant": 5,
+   "days_vacant": 6,
    "next_arrival": "2027-01-09",
    "last_inspection": "2026-12-12",
    "last_inspector": "Garcia Kyle"
@@ -3118,7 +3118,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-26",
-   "days_vacant": 4,
+   "days_vacant": 5,
    "next_arrival": "2027-01-09",
    "last_inspection": "2026-12-26",
    "last_inspector": "Calderon Greg"
@@ -3183,7 +3183,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-20",
-   "days_vacant": 10,
+   "days_vacant": 11,
    "next_arrival": "2027-01-09",
    "last_inspection": "2026-12-20",
    "last_inspector": "Urroz Cesar"
@@ -3287,7 +3287,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-30",
-   "days_vacant": 0,
+   "days_vacant": 1,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-11-28",
    "last_inspector": "Banks Jen"
@@ -3300,7 +3300,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-10-25",
-   "days_vacant": 66,
+   "days_vacant": 67,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-09-01",
    "last_inspector": "Banks Jen"
@@ -3313,7 +3313,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-27",
-   "days_vacant": 3,
+   "days_vacant": 4,
    "next_arrival": "2027-03-01",
    "last_inspection": "2026-11-24",
    "last_inspector": "Moritz Matt"
@@ -3324,9 +3324,9 @@
    "area": "Bonita Springs Vacation Rentals",
    "community": null,
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": "2026-12-10",
-   "days_vacant": null,
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-02-01",
    "last_inspection": "2026-12-15",
    "last_inspector": "Banks Jen"
@@ -3338,8 +3338,8 @@
    "community": "Beachplace",
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": null,
-   "days_vacant": null,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-01",
    "last_inspection": null,
    "last_inspector": null
@@ -3365,7 +3365,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-07-01",
-   "days_vacant": 182,
+   "days_vacant": 183,
    "next_arrival": "2027-01-01",
    "last_inspection": null,
    "last_inspector": null
@@ -3378,7 +3378,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-03-07",
-   "days_vacant": 298,
+   "days_vacant": 299,
    "next_arrival": null,
    "last_inspection": null,
    "last_inspector": null
@@ -3391,7 +3391,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-08-30",
-   "days_vacant": 122,
+   "days_vacant": 123,
    "next_arrival": null,
    "last_inspection": "2026-08-31",
    "last_inspector": "Sierra Mesa Juan"
@@ -3404,7 +3404,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-21",
-   "days_vacant": 9,
+   "days_vacant": 10,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-12-24",
    "last_inspector": "Randall Cararese"
@@ -3417,7 +3417,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-27",
-   "days_vacant": 3,
+   "days_vacant": 4,
    "next_arrival": "2027-04-01",
    "last_inspection": "2026-05-12",
    "last_inspector": "Sierra Mesa Juan"
@@ -3482,7 +3482,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-26",
-   "days_vacant": 4,
+   "days_vacant": 5,
    "next_arrival": "2027-01-06",
    "last_inspection": "2026-12-26",
    "last_inspector": "Johnson Michelle"
@@ -3493,9 +3493,9 @@
    "area": "Sanibel Island Vacation Rentals",
    "community": null,
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": "2026-12-26",
-   "days_vacant": null,
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-11",
    "last_inspection": "2026-12-26",
    "last_inspector": "Johnson Michelle"
@@ -3508,7 +3508,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-12",
-   "days_vacant": 18,
+   "days_vacant": 19,
    "next_arrival": "2027-01-16",
    "last_inspection": "2026-12-12",
    "last_inspector": "Johnson Michelle"
@@ -3522,7 +3522,7 @@
    "occupied_now": true,
    "last_checkout": "2026-12-26",
    "days_vacant": null,
-   "next_arrival": "2027-01-05",
+   "next_arrival": "2027-01-02",
    "last_inspection": "2026-12-26",
    "last_inspector": "Johnson Michelle"
   },
@@ -3599,7 +3599,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-25",
-   "days_vacant": 5,
+   "days_vacant": 6,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-12-12",
    "last_inspector": "Johnson Michelle"
@@ -3612,7 +3612,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-26",
-   "days_vacant": 4,
+   "days_vacant": 5,
    "next_arrival": "2027-01-02",
    "last_inspection": "2026-12-26",
    "last_inspector": "Johnson Michelle"
@@ -3651,7 +3651,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-26",
-   "days_vacant": 4,
+   "days_vacant": 5,
    "next_arrival": "2027-01-14",
    "last_inspection": "2026-12-21",
    "last_inspector": "McCartney Michelle"
@@ -3690,7 +3690,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-15",
-   "days_vacant": 15,
+   "days_vacant": 16,
    "next_arrival": "2027-01-08",
    "last_inspection": "2026-12-02",
    "last_inspector": "McCartney Michelle"
@@ -3703,7 +3703,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-03-07",
-   "days_vacant": 298,
+   "days_vacant": 299,
    "next_arrival": "2027-01-09",
    "last_inspection": null,
    "last_inspector": null
@@ -3716,7 +3716,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-04",
-   "days_vacant": 26,
+   "days_vacant": 27,
    "next_arrival": "2027-01-03",
    "last_inspection": "2026-11-28",
    "last_inspector": "Moritz Matt"
@@ -3729,7 +3729,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-09",
-   "days_vacant": 51,
+   "days_vacant": 52,
    "next_arrival": "2027-02-01",
    "last_inspection": "2026-11-10",
    "last_inspector": "Matthews Travis"
@@ -3755,7 +3755,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-21",
-   "days_vacant": 39,
+   "days_vacant": 40,
    "next_arrival": "2027-02-01",
    "last_inspection": "2026-12-05",
    "last_inspector": "McGlinchey Glenn"
@@ -3768,7 +3768,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-21",
-   "days_vacant": 39,
+   "days_vacant": 40,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-11-21",
    "last_inspector": "Matthews Travis"
@@ -3781,7 +3781,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-20",
-   "days_vacant": 40,
+   "days_vacant": 41,
    "next_arrival": "2027-01-23",
    "last_inspection": "2026-11-20",
    "last_inspector": "Matthews Travis"
@@ -3794,7 +3794,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-10-10",
-   "days_vacant": 81,
+   "days_vacant": 82,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-10-12",
    "last_inspector": "Moritz Matt"
@@ -3833,7 +3833,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-09-30",
-   "days_vacant": 91,
+   "days_vacant": 92,
    "next_arrival": "2027-01-05",
    "last_inspection": null,
    "last_inspector": null
@@ -3846,7 +3846,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-27",
-   "days_vacant": 3,
+   "days_vacant": 4,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-12-30",
    "last_inspector": "Randall Cararese"
@@ -3872,7 +3872,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-24",
-   "days_vacant": 6,
+   "days_vacant": 7,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-05-14",
    "last_inspector": "Randall Cararese"
@@ -3883,9 +3883,9 @@
    "area": "Longboat Key Vacation Rentals",
    "community": "Longboat Terrace",
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": "2026-05-30",
-   "days_vacant": null,
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-06-02",
    "last_inspector": "Santana Angel"
@@ -3911,7 +3911,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-22",
-   "days_vacant": 8,
+   "days_vacant": 9,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-12-24",
    "last_inspector": "McGlinchey Glenn"
@@ -3924,10 +3924,10 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-25",
-   "days_vacant": 5,
+   "days_vacant": 6,
    "next_arrival": "2027-01-01",
-   "last_inspection": "2026-10-30",
-   "last_inspector": "Matthews Travis"
+   "last_inspection": "2026-12-30",
+   "last_inspector": "Sierra Mesa Juan"
   },
   {
    "id": 1178377,
@@ -3948,9 +3948,9 @@
    "area": "Sarasota Vacation Rentals",
    "community": null,
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": "2026-07-31",
-   "days_vacant": null,
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-01",
    "last_inspection": null,
    "last_inspector": null
@@ -3963,7 +3963,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-30",
-   "days_vacant": 0,
+   "days_vacant": 1,
    "next_arrival": "2027-02-01",
    "last_inspection": "2026-10-02",
    "last_inspector": "Moritz Matt"
@@ -3974,9 +3974,9 @@
    "area": "Lakewood Ranch Vacation Rentals",
    "community": "Lakewood Ranch",
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": "2026-11-30",
-   "days_vacant": null,
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-11-30",
    "last_inspector": "Moritz Matt"
@@ -4015,7 +4015,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-07-25",
-   "days_vacant": 158,
+   "days_vacant": 159,
    "next_arrival": "2027-04-04",
    "last_inspection": "2026-10-08",
    "last_inspector": "Moritz Matt"
@@ -4027,9 +4027,9 @@
    "community": null,
    "status": "Active",
    "occupied_now": true,
-   "last_checkout": "2026-10-31",
+   "last_checkout": "2026-12-31",
    "days_vacant": null,
-   "next_arrival": "2026-12-31",
+   "next_arrival": "2027-05-01",
    "last_inspection": "2026-11-07",
    "last_inspector": "Matthews Travis"
   },
@@ -4041,7 +4041,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-06-14",
-   "days_vacant": 199,
+   "days_vacant": 200,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-06-19",
    "last_inspector": "Santana Angel"
@@ -4054,7 +4054,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-10-30",
-   "days_vacant": 61,
+   "days_vacant": 62,
    "next_arrival": "2027-02-01",
    "last_inspection": "2026-07-01",
    "last_inspector": "Randall Cararese"
@@ -4067,7 +4067,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-30",
-   "days_vacant": 0,
+   "days_vacant": 1,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-12-14",
    "last_inspector": "Moritz Matt"
@@ -4119,7 +4119,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-01",
-   "days_vacant": 29,
+   "days_vacant": 30,
    "next_arrival": "2027-02-01",
    "last_inspection": "2026-12-01",
    "last_inspector": "McGlinchey Glenn"
@@ -4132,7 +4132,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-20",
-   "days_vacant": 10,
+   "days_vacant": 11,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-12-23",
    "last_inspector": "McGlinchey Glenn"
@@ -4145,7 +4145,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-30",
-   "days_vacant": 30,
+   "days_vacant": 31,
    "next_arrival": "2027-10-29",
    "last_inspection": "2026-11-30",
    "last_inspector": "McGlinchey Glenn"
@@ -4197,7 +4197,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-03",
-   "days_vacant": 27,
+   "days_vacant": 28,
    "next_arrival": null,
    "last_inspection": null,
    "last_inspector": null
@@ -4221,9 +4221,9 @@
    "area": "Venice Vacation Rentals",
    "community": "Yacht Club Apartments",
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": "2026-12-28",
-   "days_vacant": null,
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-06-27",
    "last_inspection": "2026-11-06",
    "last_inspector": "Matthews Travis"
@@ -4236,7 +4236,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-30",
-   "days_vacant": 0,
+   "days_vacant": 1,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-12-23",
    "last_inspector": "Matthews Travis"
@@ -4250,7 +4250,7 @@
    "occupied_now": true,
    "last_checkout": "2026-12-30",
    "days_vacant": null,
-   "next_arrival": "2027-01-30",
+   "next_arrival": "2027-01-20",
    "last_inspection": "2026-12-17",
    "last_inspector": "Matthews Travis"
   },
@@ -4261,8 +4261,8 @@
    "community": "Yacht Club Apartments",
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": "2026-11-20",
-   "days_vacant": 40,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-08",
    "last_inspection": null,
    "last_inspector": null
@@ -4275,7 +4275,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-19",
-   "days_vacant": 11,
+   "days_vacant": 12,
    "next_arrival": "2027-01-16",
    "last_inspection": "2026-09-11",
    "last_inspector": "Matthews Travis"
@@ -4288,7 +4288,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-03",
-   "days_vacant": 27,
+   "days_vacant": 28,
    "next_arrival": "2027-01-23",
    "last_inspection": null,
    "last_inspector": null
@@ -4301,7 +4301,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-03",
-   "days_vacant": 27,
+   "days_vacant": 28,
    "next_arrival": "2027-01-23",
    "last_inspection": null,
    "last_inspector": null
@@ -4314,7 +4314,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-20",
-   "days_vacant": 40,
+   "days_vacant": 41,
    "next_arrival": "2027-01-14",
    "last_inspection": null,
    "last_inspector": null
@@ -4327,7 +4327,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-03",
-   "days_vacant": 27,
+   "days_vacant": 28,
    "next_arrival": "2027-02-01",
    "last_inspection": null,
    "last_inspector": null
@@ -4340,8 +4340,8 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-29",
-   "days_vacant": 1,
-   "next_arrival": "2026-12-31",
+   "days_vacant": 2,
+   "next_arrival": "2027-04-03",
    "last_inspection": null,
    "last_inspector": null
   },
@@ -4366,7 +4366,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-03-31",
-   "days_vacant": 274,
+   "days_vacant": 275,
    "next_arrival": "2027-02-01",
    "last_inspection": null,
    "last_inspector": null
@@ -4379,7 +4379,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-08",
-   "days_vacant": 22,
+   "days_vacant": 23,
    "next_arrival": "2028-02-01",
    "last_inspection": null,
    "last_inspector": null
@@ -4392,7 +4392,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-04-20",
-   "days_vacant": 254,
+   "days_vacant": 255,
    "next_arrival": null,
    "last_inspection": null,
    "last_inspector": null
@@ -4418,7 +4418,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-06-07",
-   "days_vacant": 206,
+   "days_vacant": 207,
    "next_arrival": "2027-01-31",
    "last_inspection": null,
    "last_inspector": null
@@ -4431,7 +4431,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-06-09",
-   "days_vacant": 204,
+   "days_vacant": 205,
    "next_arrival": null,
    "last_inspection": null,
    "last_inspector": null
@@ -4443,9 +4443,9 @@
    "community": "Yacht Club Apartments",
    "status": "Active",
    "occupied_now": true,
-   "last_checkout": "2026-07-07",
+   "last_checkout": "2026-12-31",
    "days_vacant": null,
-   "next_arrival": "2026-12-31",
+   "next_arrival": "2027-01-01",
    "last_inspection": null,
    "last_inspector": null
   },
@@ -4457,7 +4457,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-22",
-   "days_vacant": 38,
+   "days_vacant": 39,
    "next_arrival": "2027-01-01",
    "last_inspection": null,
    "last_inspector": null
@@ -4470,7 +4470,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-17",
-   "days_vacant": 43,
+   "days_vacant": 44,
    "next_arrival": "2027-01-01",
    "last_inspection": null,
    "last_inspector": null
@@ -4483,7 +4483,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-21",
-   "days_vacant": 39,
+   "days_vacant": 40,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-07-18",
    "last_inspector": "Matthews Travis"
@@ -4496,7 +4496,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-17",
-   "days_vacant": 43,
+   "days_vacant": 44,
    "next_arrival": "2027-01-07",
    "last_inspection": "2026-11-17",
    "last_inspector": "Matthews Travis"
@@ -4509,7 +4509,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-10-31",
-   "days_vacant": 60,
+   "days_vacant": 61,
    "next_arrival": "2027-01-24",
    "last_inspection": null,
    "last_inspector": null
@@ -4521,9 +4521,9 @@
    "community": "Yacht Club Apartments",
    "status": "Active",
    "occupied_now": true,
-   "last_checkout": "2026-12-01",
+   "last_checkout": "2026-12-31",
    "days_vacant": null,
-   "next_arrival": "2026-12-31",
+   "next_arrival": "2027-04-03",
    "last_inspection": null,
    "last_inspector": null
   },
@@ -4534,9 +4534,9 @@
    "community": null,
    "status": "Active",
    "occupied_now": true,
-   "last_checkout": "2026-12-26",
+   "last_checkout": "2026-12-31",
    "days_vacant": null,
-   "next_arrival": "2026-12-31",
+   "next_arrival": "2027-01-01",
    "last_inspection": "2026-11-28",
    "last_inspector": "McGlinchey Glenn"
   },
@@ -4548,7 +4548,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-25",
-   "days_vacant": 5,
+   "days_vacant": 6,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-07-21",
    "last_inspector": "Sierra Mesa Juan"
@@ -4560,9 +4560,9 @@
    "community": "Gran Paradiso",
    "status": "Active",
    "occupied_now": true,
-   "last_checkout": "2026-12-17",
+   "last_checkout": "2026-12-31",
    "days_vacant": null,
-   "next_arrival": "2026-12-31",
+   "next_arrival": "2027-02-01",
    "last_inspection": "2026-12-17",
    "last_inspector": "Moritz Matt"
   },
@@ -4572,9 +4572,9 @@
    "area": "Sanibel Island Vacation Rentals",
    "community": null,
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": "2026-11-30",
-   "days_vacant": null,
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-01",
    "last_inspection": null,
    "last_inspector": null
@@ -4587,7 +4587,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-26",
-   "days_vacant": 4,
+   "days_vacant": 5,
    "next_arrival": null,
    "last_inspection": null,
    "last_inspector": null
@@ -4598,9 +4598,9 @@
    "area": "Siesta Key Vacation Rentals",
    "community": "Gulf & Bay Club Bayside",
    "status": "Active",
-   "occupied_now": true,
-   "last_checkout": "2026-12-01",
-   "days_vacant": null,
+   "occupied_now": false,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-11-07",
    "last_inspector": "Randall Cararese"
@@ -4612,8 +4612,8 @@
    "community": null,
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": "2026-04-26",
-   "days_vacant": 248,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-01",
    "last_inspection": "2026-04-28",
    "last_inspector": "Randall Cararese"
@@ -4639,7 +4639,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-12-27",
-   "days_vacant": 3,
+   "days_vacant": 4,
    "next_arrival": "2027-01-01",
    "last_inspection": null,
    "last_inspector": null
@@ -4652,7 +4652,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-09-18",
-   "days_vacant": 103,
+   "days_vacant": 104,
    "next_arrival": "2027-04-01",
    "last_inspection": "2026-07-03",
    "last_inspector": "Randall Cararese"
@@ -4664,8 +4664,8 @@
    "community": null,
    "status": "Active",
    "occupied_now": false,
-   "last_checkout": "2026-11-19",
-   "days_vacant": 41,
+   "last_checkout": "2026-12-31",
+   "days_vacant": 0,
    "next_arrival": "2027-01-31",
    "last_inspection": "2026-10-21",
    "last_inspector": "Matthews Travis"
@@ -4691,7 +4691,7 @@
    "status": "Active",
    "occupied_now": false,
    "last_checkout": "2026-11-30",
-   "days_vacant": 30,
+   "days_vacant": 31,
    "next_arrival": "2027-11-01",
    "last_inspection": "2026-10-31",
    "last_inspector": "McGlinchey Glenn"
